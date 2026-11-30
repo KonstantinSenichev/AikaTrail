@@ -23,7 +23,7 @@ The app and its [website](https://konstantinsenichev.github.io/AikaTrail/) are a
 - **Tags and groups**: see time by activity, by tag, or by same-name activities together.
 - **Insights**: day to all-time totals, trends, and timelines, with filters.
 - **Break reminders**: get a nudge after the worked time you set.
-- **CSV export**: export any date range for Numbers, Excel, or Google Sheets.
+- **Export and backup**: export any date range as CSV for Numbers, Excel, or Google Sheets, or back up and restore your data via Files.
 - **Private by design**: fully offline. No accounts, ads, or automatic data uploads.
 - **Made for every screen**: optimized for iPhone, iPhone Duo, and iPad.
 
