@@ -58,7 +58,6 @@ section { padding: 48px 0 0; }
 .hero h1 { font-size: clamp(30px, 4.4vw, 40px); font-weight: 800; margin: 0; }
 .hero .sub { color: rgba(255,255,255,.86); margin: 8px 0 0; font-size: 17px; max-width: 600px; }
 .hero .store { display: inline-block; margin-top: 18px; border-radius: 10px; }
-.hero .facts { color: rgba(255,255,255,.72); margin: 12px 0 0; font-size: 14px; max-width: 600px; }
 /* Badges are sized by height: Apple's localized badges differ in width but share a height. */
 .hero .store img { display: block; width: auto; height: 50px; }
 .hero .store:focus-visible { outline: 3px solid #9fd8b4; outline-offset: 3px; }
@@ -294,7 +293,6 @@ footer { padding: 32px 0 28px; color: var(--muted); font-size: 14px; text-align:
   .hero .sub { grid-column: 1 / -1; font-size: 15px; margin-top: 14px; }
   .hero .store { grid-column: 1 / -1; justify-self: start; margin-top: 14px; }
   .hero .store img { width: auto; height: 45px; }
-  .hero .facts { grid-column: 1 / -1; font-size: 13px; margin-top: 10px; }
   .features { grid-template-columns: 1fr 1fr; gap: 10px; }
   .faq-cols { grid-template-columns: 1fr; }
   .feature { padding: 12px 14px; }
