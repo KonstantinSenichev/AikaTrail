@@ -250,6 +250,22 @@
   if (!openFromHash()) selectSet(tabs[0]);
   window.addEventListener("hashchange", openFromHash);
 
+  // A link to a question (#export) opens its answer, also in browsers that don't expand <details> themselves.
+  function openQuestion() {
+    const el = location.hash.length > 1 && document.getElementById(location.hash.slice(1));
+    if (el && el.tagName === "DETAILS") el.open = true;
+  }
+  openQuestion();
+  window.addEventListener("hashchange", openQuestion);
+  // Following a link to the question already in the address bar fires no hashchange, so open it here too.
+  document.addEventListener("click", e => {
+    // A modified click opens the link in a new tab or window, so this page stays as it is.
+    if (e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    const a = e.target.closest?.('a[href^="#"]');
+    const el = a && a.hash.length > 1 && document.getElementById(a.hash.slice(1));
+    if (el && el.tagName === "DETAILS") el.open = true;
+  });
+
   // Language menu: close it on a click outside or on Escape (focus returns to its button).
   const menu = document.querySelector(".lang");
   if (menu) {

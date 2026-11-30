@@ -3,14 +3,63 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AikaTrail: Time Tracker – Private Everyday Time Tracking</title>
-<meta name="description" content="AikaTrail, a simple, private time tracker for iPhone and iPad: features, answers to common questions, and how to get help.">
+<title>AikaTrail – Private Offline Time Tracker for iPhone and iPad</title>
+<meta name="description" content="AikaTrail is a simple, private time tracker for iPhone and iPad. Track activities offline, see where your time goes, and export sessions to CSV. No account or ads.">
+<link rel="canonical" href="https://konstantinsenichev.github.io/AikaTrail/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AikaTrail">
+<meta property="og:title" content="AikaTrail – Private Offline Time Tracker for iPhone and iPad">
+<meta property="og:description" content="AikaTrail is a simple, private time tracker for iPhone and iPad. Track activities offline, see where your time goes, and export sessions to CSV. No account or ads.">
+<meta property="og:url" content="https://konstantinsenichev.github.io/AikaTrail/">
+<meta property="og:image" content="https://konstantinsenichev.github.io/AikaTrail/images/full/ipad-pro-13-01-today.jpg">
+<meta property="og:image:width" content="2752">
+<meta property="og:image:height" content="2064">
+<meta property="og:image:alt" content="AikaTrail on iPad: the Today screen with activities and a running timer">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="fi_FI">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="images/favicon.png">
 <link rel="apple-touch-icon" href="images/app-icon.png">
 <link rel="alternate" hreflang="en" href="https://konstantinsenichev.github.io/AikaTrail/">
 <link rel="alternate" hreflang="fi" href="https://konstantinsenichev.github.io/AikaTrail/fi/">
 <link rel="alternate" hreflang="x-default" href="https://konstantinsenichev.github.io/AikaTrail/">
 <link rel="stylesheet" href="assets/site.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "MobileApplication",
+ "name": "AikaTrail: Time Tracker",
+ "alternateName": "AikaTrail",
+ "url": "https://konstantinsenichev.github.io/AikaTrail/",
+ "description": "AikaTrail is a simple, private time tracker for iPhone and iPad. Track activities offline, see where your time goes, and export sessions to CSV. No account or ads.",
+ "operatingSystem": "iOS 17.0 or later, iPadOS 17.0 or later",
+ "applicationCategory": "BusinessApplication",
+ "applicationSubCategory": "Time tracking",
+ "inLanguage": [
+  "en",
+  "fi"
+ ],
+ "installUrl": "https://apps.apple.com/app/id6830088450",
+ "sameAs": [
+  "https://apps.apple.com/app/id6830088450"
+ ],
+ "image": "https://konstantinsenichev.github.io/AikaTrail/images/app-icon.png",
+ "screenshot": "https://konstantinsenichev.github.io/AikaTrail/images/iphone-18-pro-max-01-today.jpg",
+ "featureList": [
+  "One-tap start, pause, resume, and stop",
+  "Tags and same-name activity groups",
+  "Insights from a day to all time, with trends and timelines",
+  "Break reminders",
+  "CSV export and backup and restore via Files",
+  "Fully offline, no account or ads",
+  "Optimized for iPhone, iPhone Duo, and iPad"
+ ],
+ "author": {
+  "@type": "Person",
+  "name": "Konstantin Senichev"
+ }
+}
+</script>
 </head>
 <body>
 
@@ -33,8 +82,9 @@
     <img class="app-icon" src="images/app-icon.png" alt="AikaTrail app icon" width="120" height="120">
     <div class="intro">
       <h1>AikaTrail: Time Tracker</h1>
-      <p class="sub">Private, offline, and made for iPhone, iPhone&nbsp;Duo, and iPad.</p>
+      <p class="sub">A private, offline time tracker for iPhone, iPhone&nbsp;Duo, and iPad that shows where your time goes.</p>
       <a class="store" href="https://apps.apple.com/app/id6830088450"><img src="images/app-store-badge.svg" alt="Download on the App Store" width="150" height="50"></a>
+      <p class="facts">Requires iOS&nbsp;17 or iPadOS&nbsp;17 or later · In English and Finnish · By Konstantin Senichev</p>
     </div>
     <div class="hero-shot" aria-hidden="true"><span class="device phone"><img src="images/iphone-18-pro-max-01-today.jpg" alt="" width="644" height="1400" decoding="async"></span></div>
   </div>
@@ -59,7 +109,7 @@
         </article>
         <article class="feature">
           <div class="head"><div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></div><h3>Insights</h3></div>
-          <p>Day to all-time totals, trends, and timelines, with filters.</p>
+          <p>Day to all-time totals, trends, and timelines, with filters. Up past midnight? <a href="#day-start">Start your day later</a>.</p>
         </article>
         <article class="feature">
           <div class="head"><div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a5 5 0 0 0-5 5v4l-2 3.5h14L17 12V8a5 5 0 0 0-5-5z"/><path d="M10 19.5a2 2 0 0 0 4 0"/></svg></div><h3>Break reminders</h3></div>
@@ -95,10 +145,10 @@
     <div class="viewer" id="viewer" role="tabpanel" aria-labelledby="tab-iphone" data-set="iphone">
       <div class="stage-row">
         <button type="button" class="nav" id="prev" aria-label="Previous screenshot">&#8249;</button>
-        <div class="stage"><button type="button" class="zoom" id="zoom"><span class="device phone" id="device"><img id="shot" alt="" decoding="async"></span></button></div>
+        <div class="stage"><button type="button" class="zoom" id="zoom" aria-label="Zoom: AikaTrail on iPhone: Time tracking, kept simple. Pick an activity. Start your session."><span class="device phone" id="device"><img id="shot" src="images/iphone-18-pro-max-01-today.jpg" alt="AikaTrail on iPhone: Time tracking, kept simple. Pick an activity. Start your session." decoding="async"></span></button></div>
         <button type="button" class="nav" id="next" aria-label="Next screenshot">&#8250;</button>
       </div>
-      <p class="caption" aria-live="polite"><strong id="cap-title"></strong><span id="cap-sub"></span><span class="count" id="cap-count"></span></p>
+      <p class="caption" aria-live="polite"><strong id="cap-title">Time tracking, kept simple.</strong><span id="cap-sub">Pick an activity. Start your session.</span><span class="count" id="cap-count">1 of 8</span></p>
       <div class="thumbs" id="thumbs" role="group" aria-label="Screenshots"></div>
     </div>
   </section>
@@ -116,41 +166,41 @@
       <h2>Questions and answers</h2>
       <div class="faq-cols">
         <div>
-      <details>
+      <details id="data">
         <summary>Where is my data stored? Does AikaTrail need an account?</summary>
         <p>AikaTrail stores your tracking data on your device and does not send it to the developer. It works fully offline and needs no account. Your device’s iCloud or computer backups may include app data, and you can back up, restore, export, or share your data whenever you choose. Read the <a href="privacy.html">privacy policy</a> for details.</p>
       </details>
-      <details>
+      <details id="start">
         <summary>How do I start tracking?</summary>
         <p>On Today, add an activity with a name and, if you like, tags, an icon, and a color. Select it and tap <strong>Start session</strong>. Use <strong>Pause</strong> and <strong>Resume</strong> for breaks; paused time isn’t counted. Stop the current session before switching activities.</p>
       </details>
-      <details>
+      <details id="tags">
         <summary>How do tags and activity groups work?</summary>
         <p>Tags are optional labels such as Study or Work. Several activities can share a name when their tags differ, for example Reading, Reading (Study), and Reading (Work). In Insights you can see time by activity, by tag, or with same-name activities grouped together, and filter by any activities and tags.</p>
       </details>
-      <details>
+      <details id="export">
         <summary>How do I export my data?</summary>
         <p>In Insights, tap <strong>Export data</strong>, choose the From and Through dates, and share or save the CSV file. You can choose local or UTC times, tags in one column or one column per tag, and one row per session or one row per worked stretch between pauses. The file opens in Numbers, Excel, or Google Sheets.</p>
       </details>
-      <details>
+      <details id="backup">
         <summary>How do I back up and restore my data?</summary>
         <p>In <strong>Settings › Data › Back up data</strong>, save a copy of your activities, tags, and sessions to Files, along with your <strong>Day starts at</strong> and <strong>Session reminders</strong> settings. A running session is not included. To bring a backup back on this or another device, for example after reinstalling the app or moving to a new phone, go to <strong>Settings › Data › Restore from backup</strong>. Before replacing anything, AikaTrail shows what the backup contains. Appearance, language, and Live Activity settings stay as they are on each device.</p>
       </details>
         </div>
         <div>
-      <details>
+      <details id="day-start">
         <summary>I work past midnight. Can my day start later?</summary>
         <p>Yes. In Settings, set <strong>Day starts at</strong> to any time up to 11:59 AM. Time tracked before it counts toward the previous day in Today, Insights, Your sessions, and Export.</p>
       </details>
-      <details>
+      <details id="reminders">
         <summary>How do session reminders work?</summary>
         <p>Tap the reminder line under Today’s timer and choose how much worked time should pass before you’re reminded. Reminders are local notifications from your device; paused time doesn’t count toward them.</p>
       </details>
-      <details>
+      <details id="archive">
         <summary>Can I hide an activity without losing its history?</summary>
         <p>Yes. Archive the activity or tag in <strong>Manage</strong>. It leaves Today but still counts in Insights and Export, and you can restore it any time. Deleting an activity removes it together with its sessions.</p>
       </details>
-      <details>
+      <details id="report">
         <summary>Something went wrong. How do I report it?</summary>
         <p>In Settings, tap <strong>Export diagnostics</strong> to save a small error log. It contains error events, codes, timestamps, and the app version and build, never activity names or your history. Attach it to your report together with a short description of what happened.</p>
       </details>
