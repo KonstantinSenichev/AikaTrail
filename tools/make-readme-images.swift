@@ -59,7 +59,7 @@ do {
 // Screenshot strip: the .phone frame from assets/site.css (screen radius .125 of the width,
 // a black bezel, a light and a dark ring, and a soft shadow), scaled to a 400 px screen.
 do {
-    let shots = ["01-today", "03-week", "04-tags", "07-dark"].map {
+    let shots = ["01-today", "02-sessions", "03-week", "07-dark"].map {
         load("images/full/iphone-18-pro-max-\($0).jpg")
     }
     let screenW: CGFloat = 400

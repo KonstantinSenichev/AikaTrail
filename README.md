@@ -13,7 +13,7 @@ AikaTrail helps you see where your time goes without accounts, ads, or clutter. 
 The app and its [website](https://konstantinsenichev.github.io/AikaTrail/) are available in English and Finnish ([suomeksi](https://konstantinsenichev.github.io/AikaTrail/fi/)).
 
 <p align="center">
-  <img src=".github/readme/iphone-screenshots.png" alt="AikaTrail on iPhone: the Today screen, weekly insights, time by tag, and dark mode" width="100%">
+  <img src=".github/readme/iphone-screenshots.png" alt="AikaTrail on iPhone: the Today screen, the Sessions tab with its month calendar, weekly insights, and dark mode" width="100%">
 </p>
 
 ## Why AikaTrail
@@ -21,6 +21,7 @@ The app and its [website](https://konstantinsenichev.github.io/AikaTrail/) are a
 - **Easy to use**: tap an activity and start. Pause, resume, or stop with one tap.
 - **Minimal, no bloat**: no account, no ads, no clutter. Just your time.
 - **Tags and groups**: see time by activity, by tag, or by same-name activities together.
+- **Sessions**: browse every session by day, with a month calendar, search, and the same filters as Insights. Tap a session to edit it, or swipe to delete it.
 - **Insights**: day to all-time totals, trends, and timelines, with filters.
 - **Break reminders**: get a nudge after the worked time you set.
 - **Export and backup**: export any date range as CSV for Numbers, Excel, or Google Sheets, or back up and restore your data via Files.
