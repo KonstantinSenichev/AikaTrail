@@ -48,6 +48,7 @@
  "featureList": [
   "One-tap start, pause, resume, and stop",
   "Tags and same-name activity groups",
+  "Sessions by day with a month calendar, search, and filters",
   "Insights from a day to all time, with trends and timelines",
   "Break reminders",
   "CSV export and backup and restore via Files",
@@ -171,7 +172,7 @@
       </details>
       <details id="tags">
         <summary>How do tags and activity groups work?</summary>
-        <p>Tags are optional labels such as Study or Work. Several activities can share a name when their tags differ, for example Reading, Reading (Study), and Reading (Work). In Insights you can see time by activity, by tag, or with same-name activities grouped together, and filter by any activities and tags.</p>
+        <p>Tags are optional labels such as Study or Work. Several activities can share a name when their tags differ, for example Reading, Reading (Study), and Reading (Work). In Insights you can see time by activity, by tag, or with same-name activities grouped together, and filter by activities and tags: a session is included when it has all of the chosen tags and, if you chose any activities, matches one of them. Sessions uses the same filter, and its search finds sessions by activity or tag name.</p>
       </details>
       <details id="export">
         <summary>How do I export my data?</summary>
@@ -185,7 +186,7 @@
         <div>
       <details id="day-start">
         <summary>I work past midnight. Can my day start later?</summary>
-        <p>Yes. In Settings, set <strong>Day starts at</strong> to any time up to 11:59 AM. Time tracked before it counts toward the previous day in Today, Insights, Your sessions, and Export.</p>
+        <p>Yes. In Settings, set <strong>Day starts at</strong> to any time up to 11:59 AM. Time tracked before it counts toward the previous day in Today, Sessions, Insights, and Export. Sessions lists each session, with its full length, under the day it started.</p>
       </details>
       <details id="reminders">
         <summary>How do session reminders work?</summary>
@@ -226,12 +227,13 @@
 </footer>
 
 <script>
-// The gallery's screenshots and texts. Each shot: [image name, frame class, title, subtitle].
+// The gallery's screenshots and texts. Each shot: [image name, frame class, title, subtitle, optional
+// description of the screen for its alt text].
 // Images come from tools/prepare-images.sh.
 window.GALLERY = {
   base: "images",
   text: {
-    alt: (device, title, sub) => `AikaTrail on ${device}: ${title} ${sub}`,
+    alt: (device, title, sub, desc) => desc ? `AikaTrail on ${device}: ${desc}.` : `AikaTrail on ${device}: ${title} ${sub}`,
     zoom: alt => `Zoom: ${alt}`,
     count: (n, total) => `${n} of ${total}`,
     thumb: (n, title) => `Show screenshot ${n}: ${title}`,
@@ -239,7 +241,8 @@ window.GALLERY = {
   sets: {
     iphone: { dir: "iphone-18-pro-max", label: "iPhone", shots: [
       ["01-today", "phone", "Time tracking, kept simple.", "Pick an activity. Start your session."],
-      ["02-recent", "phone", "See what you did today.", "Review your recent sessions at a glance."],
+      ["02-sessions", "phone", "Your sessions, easy to browse.", "Tap a day. Filter by activity or tag.",
+        "Sessions tab with a month calendar of colored activity dots above the day’s sessions"],
       ["03-week", "phone", "See where your time goes.", "Turn everyday tracking into clear insights."],
       ["04-tags", "phone", "Your activities. Your tags.", "See time by activity or by tag."],
       ["05-groups", "phone", "One activity. Every context.", "See same-name activities together or separately."],
@@ -249,7 +252,8 @@ window.GALLERY = {
     ]},
     duo: { dir: "iphone-duo", label: "iPhone Duo", shots: [
       ["01-today", "duo-folded", "Time tracking, kept simple.", "Folded: pick an activity and start."],
-      ["02-recent", "duo-folded", "See what you did today.", "Review your recent sessions at a glance."],
+      ["02-sessions", "duo-landscape", "Your sessions, easy to browse.", "Tap a day. Filter by activity or tag.",
+        "Sessions tab with a month calendar of colored activity dots beside the day’s sessions"],
       ["03-week", "duo-landscape", "See where your time goes.", "Open: tracked time beside the breakdown."],
       ["04-tags", "duo-landscape", "Your activities. Your tags.", "See time by activity or by tag."],
       ["05-groups", "duo-landscape", "One activity. Every context.", "See same-name activities together or separately."],
@@ -259,7 +263,8 @@ window.GALLERY = {
     ]},
     ipad: { dir: "ipad-pro-13", label: "iPad", shots: [
       ["01-today", "ipad-landscape", "Time tracking, kept simple.", "Pick an activity. Start your session."],
-      ["02-recent", "ipad-portrait", "See what you did today.", "Review your recent sessions at a glance."],
+      ["02-sessions", "ipad-portrait", "Your sessions, easy to browse.", "Tap a day. Filter by activity or tag.",
+        "Sessions tab with a month calendar of colored activity dots beside the day’s sessions"],
       ["03-week", "ipad-landscape", "See where your time goes.", "Turn everyday tracking into clear insights."],
       ["04-tags", "ipad-portrait", "Your activities. Your tags.", "See time by activity or by tag."],
       ["05-groups", "ipad-landscape", "One activity. Every context.", "See same-name activities together or separately."],

@@ -48,6 +48,7 @@
  "featureList": [
   "Aloitus, tauko, jatko ja lopetus yhdellä napautuksella",
   "Tunnisteet ja samannimisten tekemisten ryhmät",
+  "Jaksot päivittäin, kuukausikalenteri, haku ja suodattimet",
   "Tilastot päivästä koko historiaan, trendit ja aikajanat",
   "Jaksomuistutukset",
   "CSV-vienti sekä varmuuskopiointi ja palautus Tiedostot-apin kautta",
@@ -171,7 +172,7 @@
       </details>
       <details id="tags">
         <summary>Miten tunnisteet ja tekemisten ryhmät toimivat?</summary>
-        <p>Tunnisteet ovat valinnaisia merkintöjä, kuten Opiskelu tai Työ. Usealla tekemisellä voi olla sama nimi, kun niiden tunnisteet eroavat, esimerkiksi Lukeminen, Lukeminen (Opiskelu) ja Lukeminen (Työ). Tilastoissa näet, paljonko aikaa kuhunkin tekemiseen tai tunnisteeseen kului, ja samannimisten tekemisten yhteisajan. Voit rajata näkymän valitsemiisi tekemisiin ja tunnisteisiin.</p>
+        <p>Tunnisteet ovat valinnaisia merkintöjä, kuten Opiskelu tai Työ. Usealla tekemisellä voi olla sama nimi, kun niiden tunnisteet eroavat, esimerkiksi Lukeminen, Lukeminen (Opiskelu) ja Lukeminen (Työ). Tilastoissa näet, paljonko aikaa kuhunkin tekemiseen tai tunnisteeseen kului, ja samannimisten tekemisten yhteisajan. Voit rajata näkymän valitsemiisi tekemisiin ja tunnisteisiin: mukaan tulevat jaksot, joilla on kaikki valitut tunnisteet ja jotka kuuluvat johonkin valituista tekemisistä, jos valitsit tekemisiä. Jaksot-välilehdellä on sama suodatin, ja sen haulla löydät jaksot tekemisen tai tunnisteen nimellä.</p>
       </details>
       <details id="export">
         <summary>Miten vien tietoni?</summary>
@@ -185,7 +186,7 @@
         <div>
       <details id="day-start">
         <summary>Valvon usein yli puolenyön. Voiko päiväni alkaa myöhemmin?</summary>
-        <p>Kyllä. Avaa Asetukset ja valitse kohdassa <strong>Päivä alkaa</strong> kellonaika väliltä 0.00–11.59. Sitä aiemmin seurattu aika kirjataan edelliselle päivälle Tänään-näkymässä, Tilastoissa, Jaksosi-näkymässä ja viennissä.</p>
+        <p>Kyllä. Avaa Asetukset ja valitse kohdassa <strong>Päivä alkaa</strong> kellonaika väliltä 0.00–11.59. Sitä aiemmin seurattu aika kirjataan edelliselle päivälle Tänään-näkymässä, Jaksot-välilehdellä, Tilastoissa ja viennissä. Jaksot-välilehti näyttää jokaisen jakson koko pituudessaan sen päivän kohdalla, jona jakso alkoi.</p>
       </details>
       <details id="reminders">
         <summary>Miten jaksomuistutukset toimivat?</summary>
@@ -226,12 +227,13 @@
 </footer>
 
 <script>
-// The gallery's screenshots and texts, in Finnish. Each shot: [image name, frame class, title, subtitle].
+// The gallery's screenshots and texts, in Finnish. Each shot: [image name, frame class, title, subtitle, optional
+// description of the screen for its alt text].
 // Images come from tools/prepare-images.sh; the captions follow the Finnish App Store screenshots.
 window.GALLERY = {
   base: "../images",
   text: {
-    alt: (device, title, sub) => `Kuvakaappaus AikaTrailista (${device}). ${title} ${sub}`,
+    alt: (device, title, sub, desc) => `Kuvakaappaus AikaTrailista (${device}). ${desc ? desc + "." : `${title} ${sub}`}`,
     zoom: alt => `Suurenna kuva. ${alt}`,
     count: (n, total) => `${n}/${total}`,
     thumb: (n, title) => `Näytä kuva ${n}: ${title}`,
@@ -239,7 +241,8 @@ window.GALLERY = {
   sets: {
     iphone: { dir: "iphone-18-pro-max-fi", label: "iPhone", shots: [
       ["01-today", "phone", "Helppoa ajanseurantaa.", "Valitse tekeminen. Aloita seuranta."],
-      ["02-recent", "phone", "Näe, mitä teit tänään.", "Katso viimeisimmät jaksosi yhdellä silmäyksellä."],
+      ["02-sessions", "phone", "Selaa jaksojasi vaivatta.", "Napauta päivää. Suodata tekemisen tai tunnisteen mukaan.",
+        "Jaksot-välilehdellä kuukausikalenteri näkyy päivän jaksojen yläpuolella. Värilliset pisteet kuvaavat päivän tekemisiä"],
       ["03-week", "phone", "Näe, mihin aikasi kuluu.", "Seuraa arkeasi selkeiden tilastojen avulla."],
       ["04-tags", "phone", "Tekemisesi. Tunnisteesi.", "Tarkastele ajankäyttöäsi tekemisen tai tunnisteen mukaan."],
       ["05-groups", "phone", "Sama tekeminen. Eri tarkoitukset.", "Tarkastele samannimisiä tekemisiä yhdessä tai erikseen."],
@@ -249,7 +252,8 @@ window.GALLERY = {
     ]},
     duo: { dir: "iphone-duo-fi", label: "iPhone Duo", shots: [
       ["01-today", "duo-folded", "Helppoa ajanseurantaa.", "Suljettuna: valitse tekeminen ja aloita."],
-      ["02-recent", "duo-folded", "Näe, mitä teit tänään.", "Katso viimeisimmät jaksosi yhdellä silmäyksellä."],
+      ["02-sessions", "duo-landscape", "Selaa jaksojasi vaivatta.", "Napauta päivää. Suodata tekemisen tai tunnisteen mukaan.",
+        "Jaksot-välilehdellä kuukausikalenteri näkyy päivän jaksojen vieressä. Värilliset pisteet kuvaavat päivän tekemisiä"],
       ["03-week", "duo-landscape", "Näe, mihin aikasi kuluu.", "Avattuna: seurattu aika erittelyn vieressä."],
       ["04-tags", "duo-landscape", "Tekemisesi. Tunnisteesi.", "Tarkastele ajankäyttöäsi tekemisen tai tunnisteen mukaan."],
       ["05-groups", "duo-landscape", "Sama tekeminen. Eri tarkoitukset.", "Tarkastele samannimisiä tekemisiä yhdessä tai erikseen."],
@@ -259,7 +263,8 @@ window.GALLERY = {
     ]},
     ipad: { dir: "ipad-pro-13-fi", label: "iPad", shots: [
       ["01-today", "ipad-landscape", "Helppoa ajanseurantaa.", "Valitse tekeminen. Aloita seuranta."],
-      ["02-recent", "ipad-portrait", "Näe, mitä teit tänään.", "Katso viimeisimmät jaksosi yhdellä silmäyksellä."],
+      ["02-sessions", "ipad-portrait", "Selaa jaksojasi vaivatta.", "Napauta päivää. Suodata tekemisen tai tunnisteen mukaan.",
+        "Jaksot-välilehdellä kuukausikalenteri näkyy päivän jaksojen vieressä. Värilliset pisteet kuvaavat päivän tekemisiä"],
       ["03-week", "ipad-landscape", "Näe, mihin aikasi kuluu.", "Seuraa arkeasi selkeiden tilastojen avulla."],
       ["04-tags", "ipad-portrait", "Tekemisesi. Tunnisteesi.", "Tarkastele ajankäyttöäsi tekemisen tai tunnisteen mukaan."],
       ["05-groups", "ipad-landscape", "Sama tekeminen. Eri tarkoitukset.", "Tarkastele samannimisiä tekemisiä yhdessä tai erikseen."],

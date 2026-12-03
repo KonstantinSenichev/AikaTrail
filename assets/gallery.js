@@ -50,10 +50,10 @@
     index = Math.max(0, Math.min(set.shots.length - 1, i));
     syncHash();
     syncLanguageLinks();
-    const [file, frame, title, sub] = set.shots[index];
+    const [file, frame, title, sub, desc] = set.shots[index];
     device.className = "device " + frame;
     shot.src = src(set, file);
-    shot.alt = T.alt(set.label, title, sub);
+    shot.alt = T.alt(set.label, title, sub, desc);
     document.getElementById("zoom").setAttribute("aria-label", T.zoom(shot.alt));
     document.getElementById("cap-title").textContent = title;
     document.getElementById("cap-sub").textContent = sub;
