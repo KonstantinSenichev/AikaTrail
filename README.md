@@ -21,7 +21,7 @@ The app and its [website](https://konstantinsenichev.github.io/AikaTrail/) are a
 - **Easy to use**: tap an activity and start. Pause, resume, or stop with one tap.
 - **Minimal, no bloat**: no account, no ads, no clutter. Just your time.
 - **Tags and groups**: see time by activity, by tag, or by same-name activities together.
-- **Sessions**: browse every session by day, with a month calendar, search, and the same filters as Insights. Tap a session to edit it, or swipe to delete it.
+- **Sessions**: browse every session by day, with a month calendar, search, and the same filters as Insights. Tap + to add a session you forgot to track, tap a session to edit it, or swipe to delete it.
 - **Insights**: day to all-time totals, trends, and timelines, with filters.
 - **Break reminders**: get a nudge after the worked time you set.
 - **Export and backup**: export any date range as CSV for Numbers, Excel, or Google Sheets, or back up and restore your data via Files.
