@@ -15,23 +15,25 @@ TMP="$(mktemp -d)"
 trap 'rm -rf "$TMP"' EXIT
 mkdir -p "$TMP/full" "$TMP/thumbs"
 
-shrink() { # device raw-file longest-edge
-  local src="$APP/design/app-store/$1/raw/$2" name="$1-${2%.png}.jpg"
+shrink() { # language device raw-file longest-edge; the JPEG is named device[-fi|-sv]-shot.jpg
+  local suffix="-$1"; [[ "$1" == en ]] && suffix=""
+  local src="$APP/app-store/$1/$2/raw/$3" name="$2$suffix-${3%.png}.jpg"
   # sips only warns about a missing file, so check it here.
   [[ -f "$src" ]] || { echo "Missing capture: $src" >&2; exit 1; }
-  sips -s format jpeg -s formatOptions 78 -Z "$3" "$src" --out "$TMP/$name" >/dev/null
+  sips -s format jpeg -s formatOptions 78 -Z "$4" "$src" --out "$TMP/$name" >/dev/null
   # Full-resolution copy, loaded only in the zoomed view.
   sips -s format jpeg -s formatOptions 80 "$src" --out "$TMP/full/$name" >/dev/null
   # Thumbnail for the picker under the large screenshot.
   sips -Z 360 "$TMP/$name" --out "$TMP/thumbs/$name" >/dev/null
 }
 SHOTS="01-today 02-sessions 03-week 04-tags 05-groups 06-day 07-dark 08-export"
-# The English sets for index.html, the Finnish (-fi) sets for fi/index.html, the Swedish (-sv) sets for sv/index.html.
-for lang in "" -fi -sv; do
-  for f in $SHOTS; do shrink "iphone-18-pro-max$lang" "$f.png" 1400; done
-  shrink "iphone-duo$lang" 01-today.png 1400
-  for f in 02-sessions 03-week 04-tags 05-groups 06-day 07-dark 08-export; do shrink "iphone-duo$lang" "$f.png" 1800; done
-  for f in $SHOTS; do shrink "ipad-pro-13$lang" "$f.png" 1800; done
+# The English sets (app-store/en/) for index.html, the Finnish ones (app-store/fi/, named -fi) for
+# fi/index.html, the Swedish ones (app-store/sv/, named -sv) for sv/index.html.
+for lang in en fi sv; do
+  for f in $SHOTS; do shrink "$lang" iphone-18-pro-max "$f.png" 1400; done
+  shrink "$lang" iphone-duo 01-today.png 1400
+  for f in 02-sessions 03-week 04-tags 05-groups 06-day 07-dark 08-export; do shrink "$lang" iphone-duo "$f.png" 1800; done
+  for f in $SHOTS; do shrink "$lang" ipad-pro-13 "$f.png" 1800; done
 done
 cp "$APP/AikaTrailWidgets/Assets.xcassets/AppIconImage.imageset/AppIconImage@3x.png" "$TMP/app-icon.png"
 # Browser tab icon with the hero icon's rounded corners.
