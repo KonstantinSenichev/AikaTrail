@@ -10,7 +10,7 @@ Private, offline time tracking made for iPhone, iPhone Duo, and iPad.
 
 AikaTrail helps you see where your time goes without accounts, ads, or clutter. Tap an activity to start, pause for breaks, and stop when you're done. Your history stays on your device.
 
-The app and its [website](https://konstantinsenichev.github.io/AikaTrail/) are available in English and Finnish ([suomeksi](https://konstantinsenichev.github.io/AikaTrail/fi/)).
+The app and its [website](https://konstantinsenichev.github.io/AikaTrail/) are available in English, Finnish ([suomeksi](https://konstantinsenichev.github.io/AikaTrail/fi/)), and Swedish ([på svenska](https://konstantinsenichev.github.io/AikaTrail/sv/)).
 
 <p align="center">
   <img src=".github/readme/iphone-screenshots.png" alt="AikaTrail on iPhone: the Today screen, the Sessions tab with its month calendar, weekly insights, and dark mode" width="100%">

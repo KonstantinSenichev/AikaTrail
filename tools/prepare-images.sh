@@ -26,8 +26,8 @@ shrink() { # device raw-file longest-edge
   sips -Z 360 "$TMP/$name" --out "$TMP/thumbs/$name" >/dev/null
 }
 SHOTS="01-today 02-sessions 03-week 04-tags 05-groups 06-day 07-dark 08-export"
-# The English sets for index.html, the Finnish (-fi) sets for fi/index.html.
-for lang in "" -fi; do
+# The English sets for index.html, the Finnish (-fi) sets for fi/index.html, the Swedish (-sv) sets for sv/index.html.
+for lang in "" -fi -sv; do
   for f in $SHOTS; do shrink "iphone-18-pro-max$lang" "$f.png" 1400; done
   shrink "iphone-duo$lang" 01-today.png 1400
   for f in 02-sessions 03-week 04-tags 05-groups 06-day 07-dark 08-export; do shrink "iphone-duo$lang" "$f.png" 1800; done
