@@ -4,7 +4,7 @@
 
 # AikaTrail: Time Tracker
 
-Private, offline time tracking made for iPhone, iPhone Duo, and iPad.
+Free, private, offline time tracking made for iPhone, iPhone Duo, and iPad.
 
 <a href="https://apps.apple.com/app/id6830088450"><img src="images/app-store-badge.svg" alt="Download on the App Store" width="150"></a>
 
@@ -16,16 +16,23 @@ The app and its [website](https://konstantinsenichev.github.io/AikaTrail/) are a
   <img src=".github/readme/iphone-screenshots.png" alt="AikaTrail on iPhone: the Today screen, the Sessions tab with its month calendar, weekly insights, and dark mode" width="100%">
 </p>
 
+## Free and Premium
+
+AikaTrail 2.0 is free to download. Try Premium free for 30 days if you like. When the trial ends, you keep your data and settings and return to the free features without being charged. Premium is a one-time purchase with Family Sharing. There’s no subscription.
+
+If you bought AikaTrail before it became free, Premium is yours for life. If it’s missing, use **Settings › Premium › Restore purchases**.
+
 ## Why AikaTrail
 
 - **Easy to use**: tap an activity and start. Pause, resume, or stop with one tap.
 - **Minimal, no bloat**: no account, no ads, no clutter. Just your time.
 - **Tags and groups**: see time by activity, by tag, or by same-name activities together.
-- **Sessions**: browse every session by day, with a month calendar, search, and the same filters as Insights. Tap + to add a session you forgot to track, tap a session to edit it, or swipe to delete it.
-- **Insights**: day to all-time totals, trends, and timelines, with filters.
-- **Break reminders**: get a nudge after the worked time you set.
-- **Export and backup**: export any date range as CSV for Numbers, Excel, or Google Sheets, or back up and restore your data via Files.
-- **Private by design**: fully offline. No accounts, ads, or automatic data uploads.
+- **Sessions**: browse every session by day, with a month calendar, search, and free activity and tag filters. Tap + to add a session you forgot to track, tap a session to edit it, or swipe to delete it.
+- **Insights**: Day and Week are free. Premium adds Month, Year, All time, and Insights filters.
+- **Session reminders (Premium)**: get a nudge after the worked time you set.
+- **Export and backup**: export all completed sessions as JSON or back up and restore via Files for free. Premium adds CSV export for any date range.
+- **Live Activity (Premium)** shows your timer on the iPhone Lock Screen and in the Dynamic Island on supported models.
+- **Private by design**: track offline. No accounts, ads, or automatic data uploads.
 - **Made for every screen**: optimized for iPhone, iPhone Duo, and iPad.
 
 ## Privacy
