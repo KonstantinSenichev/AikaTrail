@@ -1,4 +1,4 @@
-// Screenshot gallery and language menu for index.html, fi/index.html, and sv/index.html. Each page sets
+// Screenshot gallery and language menu for all languages. Each page sets
 // window.GALLERY before loading this file: its image folder (base), its screenshot sets, and the gallery's own texts.
 // Icons, device frames, and layout are original to this site; it loads no external fonts, scripts, or styles.
 (() => {

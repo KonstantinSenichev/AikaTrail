@@ -15,7 +15,7 @@ TMP="$(mktemp -d)"
 trap 'rm -rf "$TMP"' EXIT
 mkdir -p "$TMP/full" "$TMP/thumbs"
 
-shrink() { # language device raw-file longest-edge; the JPEG is named device[-fi|-sv]-shot.jpg
+shrink() { # language device raw-file longest-edge; the JPEG is named device[-language]-shot.jpg
   local suffix="-$1"; [[ "$1" == en ]] && suffix=""
   local src="$APP/app-store/$1/$2/raw/$3" name="$2$suffix-${3%.png}.jpg"
   # sips only warns about a missing file, so check it here.
@@ -27,9 +27,8 @@ shrink() { # language device raw-file longest-edge; the JPEG is named device[-fi
   sips -Z 360 "$TMP/$name" --out "$TMP/thumbs/$name" >/dev/null
 }
 SHOTS="01-today 02-sessions 03-week 04-tags 05-groups 06-day 07-dark 08-export"
-# The English sets (app-store/en/) for index.html, the Finnish ones (app-store/fi/, named -fi) for
-# fi/index.html, the Swedish ones (app-store/sv/, named -sv) for sv/index.html.
-for lang in en fi sv; do
+# English filenames have no suffix. Other pages use their language code.
+for lang in en fi sv de es; do
   for f in $SHOTS; do shrink "$lang" iphone-18-pro-max "$f.png" 1400; done
   shrink "$lang" iphone-duo 01-today.png 1400
   for f in 02-sessions 03-week 04-tags 05-groups 06-day 07-dark 08-export; do shrink "$lang" iphone-duo "$f.png" 1800; done
