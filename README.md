@@ -10,7 +10,11 @@ Free, private, offline time tracking made for iPhone, iPhone Duo, and iPad.
 
 AikaTrail helps you see where your time goes without accounts, ads, or clutter. Tap an activity to start, pause for breaks, and stop when you're done. Your history stays on your device.
 
-The app and its [website](https://konstantinsenichev.github.io/AikaTrail/) are available in English, Finnish ([suomeksi](https://konstantinsenichev.github.io/AikaTrail/fi/)), Swedish ([på svenska](https://konstantinsenichev.github.io/AikaTrail/sv/)), German ([Deutsch](https://konstantinsenichev.github.io/AikaTrail/de/)), and Spanish ([español](https://konstantinsenichev.github.io/AikaTrail/es/)).
+## Languages
+
+AikaTrail 2.1 adds German and Spanish. In the app, go to **Settings › Language** to choose a language or select **System** to follow your device’s language.
+
+Browse the website, screenshots, and FAQs in [English](https://konstantinsenichev.github.io/AikaTrail/), [Suomi](https://konstantinsenichev.github.io/AikaTrail/fi/), [Svenska](https://konstantinsenichev.github.io/AikaTrail/sv/), [Deutsch](https://konstantinsenichev.github.io/AikaTrail/de/), or [Español](https://konstantinsenichev.github.io/AikaTrail/es/).
 
 <p align="center">
   <img src=".github/readme/iphone-screenshots.png" alt="AikaTrail on iPhone: the Today screen, the Sessions tab with its month calendar, weekly insights, and dark mode" width="100%">
@@ -18,7 +22,7 @@ The app and its [website](https://konstantinsenichev.github.io/AikaTrail/) are a
 
 ## Free and Premium
 
-AikaTrail 2.0 is free to download. Try Premium free for 30 days if you like. When the trial ends, you keep your data and settings and return to the free features without being charged. Premium is a one-time purchase with Family Sharing. There’s no subscription.
+AikaTrail is free to download. Try Premium free for 30 days if you like. When the trial ends, you keep your data and settings and return to the free features without being charged. Premium is a one-time purchase with Family Sharing. There’s no subscription.
 
 If you bought AikaTrail before it became free, Premium is yours for life. If it’s missing, use **Settings › Premium › Restore purchases**.
 
