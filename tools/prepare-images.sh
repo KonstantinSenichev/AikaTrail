@@ -1,6 +1,6 @@
 #!/bin/bash
 # Makes the site's web-sized screenshots from the raw App Store captures in the app repository.
-# The Lock Screen shots (reminder, Live Activity) are left out: they show Apple's wallpaper.
+# The Lock Screen shot (10-reminder) is left out: it shows Apple's wallpaper.
 # Usage: tools/prepare-images.sh [path to the app repository] (from anywhere; the default is
 # ../productivity-tracker next to this repository). Frames are drawn by CSS in assets/site.css.
 # Everything is built in a temporary folder first and replaces images/ only when every
@@ -26,12 +26,12 @@ shrink() { # language device raw-file longest-edge; the JPEG is named device[-la
   # Thumbnail for the picker under the large screenshot.
   sips -Z 360 "$TMP/$name" --out "$TMP/thumbs/$name" >/dev/null
 }
-SHOTS="01-today 02-sessions 03-week 04-tags 05-groups 06-day 07-dark 08-export"
+SHOTS="01-today 02-sessions 03-week 04-tags 05-groups 06-day 07-dark 08-export 09-share"
 # English filenames have no suffix. Other pages use their language code.
 for lang in en fi sv de es; do
   for f in $SHOTS; do shrink "$lang" iphone-18-pro-max "$f.png" 1400; done
   shrink "$lang" iphone-duo 01-today.png 1400
-  for f in 02-sessions 03-week 04-tags 05-groups 06-day 07-dark 08-export; do shrink "$lang" iphone-duo "$f.png" 1800; done
+  for f in 02-sessions 03-week 04-tags 05-groups 06-day 07-dark 08-export 09-share; do shrink "$lang" iphone-duo "$f.png" 1800; done
   for f in $SHOTS; do shrink "$lang" ipad-pro-13 "$f.png" 1800; done
 done
 cp "$APP/AikaTrailWidgets/Assets.xcassets/AppIconImage.imageset/AppIconImage@3x.png" "$TMP/app-icon.png"

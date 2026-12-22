@@ -59,7 +59,7 @@
   "Aloitus, tauko, jatko ja lopetus yhdellä napautuksella",
   "Tunnisteet ja samannimisten tekemisten ryhmät",
   "Jaksot päivittäin, kuukausikalenteri, haku ja suodattimet sekä käsin lisättävät jaksot",
-  "Päivän ja viikon tilastot ilmaiseksi",
+  "Päivän ja viikon tilastot ja niiden jakaminen kuvana ilmaiseksi",
   "Premium lisää kuukauden, vuoden ja koko ajan tilastot, tilastojen suodattimet, CSV-viennin ja jaksomuistutukset. iPhonessa Live Activity näyttää ajanoton lukitusnäytöllä ja tuetuissa malleissa myös Dynamic Islandissa.",
   "Ilmainen JSON-vienti, varmuuskopiointi ja palautus",
   "Ajanseuranta ilman verkkoyhteyttä, tiliä tai mainoksia",
@@ -118,7 +118,7 @@
         </article>
         <article class="feature">
           <div class="head"><div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></div><h3>Tilastot</h3></div>
-          <p>Päivän ja viikon tilastot ovat ilmaisia. Premiumilla saat pidemmät aikavälit ja suodattimet. Valvotko yli puolenyön? <a href="#day-start">Aloita päiväsi myöhemmin</a>.</p>
+          <p>Päivän ja viikon tilastot ovat ilmaisia, ja voit <a href="#share-insights">jakaa ne kuvana</a>. Premiumilla saat pidemmät aikavälit ja suodattimet. Valvotko yli puolenyön? <a href="#day-start">Aloita päiväsi myöhemmin</a>.</p>
         </article>
         <article class="feature">
           <div class="head"><div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a5 5 0 0 0-5 5v4l-2 3.5h14L17 12V8a5 5 0 0 0-5-5z"/><path d="M10 19.5a2 2 0 0 0 4 0"/></svg></div><h3>Jaksomuistutukset (Premium)</h3></div>
@@ -157,7 +157,7 @@
         <div class="stage"><button type="button" class="zoom" id="zoom" aria-label="Suurenna kuva. Kuvakaappaus AikaTrailista (iPhone). Helppoa ajanseurantaa. Valitse tekeminen. Aloita seuranta."><span class="device phone" id="device"><img id="shot" src="../images/iphone-18-pro-max-fi-01-today.jpg" alt="Kuvakaappaus AikaTrailista (iPhone). Helppoa ajanseurantaa. Valitse tekeminen. Aloita seuranta." decoding="async"></span></button></div>
         <button type="button" class="nav" id="next" aria-label="Seuraava kuva">&#8250;</button>
       </div>
-      <p class="caption" aria-live="polite"><strong id="cap-title">Helppoa ajanseurantaa.</strong><span id="cap-sub">Valitse tekeminen. Aloita seuranta.</span><span class="count" id="cap-count">1/8</span></p>
+      <p class="caption" aria-live="polite"><strong id="cap-title">Helppoa ajanseurantaa.</strong><span id="cap-sub">Valitse tekeminen. Aloita seuranta.</span><span class="count" id="cap-count">1/9</span></p>
       <div class="thumbs" id="thumbs" role="group" aria-label="Kuvat"></div>
     </div>
   </section>
@@ -177,7 +177,7 @@
         <div>
       <details id="premium">
         <summary>Mikä on ilmaista ja mitä Premium sisältää?</summary>
-        <p>Seuraa aikaa, järjestä tekemisiä ja tunnisteita, hae ja suodata jaksoja sekä katso päivän ja viikon tilastot. Myös JSON-vienti, varmuuskopiointi, palautus ja Päivä alkaa -asetus ovat aina ilmaisia.</p>
+        <p>Seuraa aikaa, järjestä tekemisiä ja tunnisteita, hae ja suodata jaksoja sekä katso päivän ja viikon tilastot ja jaa ne kuvana. Myös JSON-vienti, varmuuskopiointi, palautus ja Päivä alkaa -asetus ovat aina ilmaisia.</p>
         <p>Premium lisää kuukauden, vuoden ja koko ajan tilastot, tilastojen suodattimet, CSV-viennin ja jaksomuistutukset. iPhonessa Live Activity näyttää ajanoton lukitusnäytöllä ja tuetuissa malleissa myös Dynamic Islandissa.</p>
       </details>
       <details>
@@ -198,7 +198,11 @@
       </details>
       <details id="tags">
         <summary>Miten tunnisteet ja tekemisten ryhmät toimivat?</summary>
-        <p>Tunnisteet ovat valinnaisia merkintöjä, kuten Opiskelu tai Työ. Usealla tekemisellä voi olla sama nimi, kun niiden tunnisteet eroavat, esimerkiksi Lukeminen, Lukeminen (Opiskelu) ja Lukeminen (Työ). Tilastoissa näet, paljonko aikaa kuhunkin tekemiseen tai tunnisteeseen kului, ja samannimisten tekemisten yhteisajan. Premiumilla voit rajata näkymän valitsemiisi tekemisiin ja tunnisteisiin: mukaan tulevat jaksot, joilla on kaikki valitut tunnisteet ja jotka kuuluvat johonkin valituista tekemisistä, jos valitsit tekemisiä. Jaksot-välilehdellä sama suodatin on ilmainen, ja sen haulla löydät jaksot tekemisen tai tunnisteen nimellä.</p>
+        <p>Tunnisteet ovat valinnaisia merkintöjä, kuten Opiskelu tai Työ. Usealla tekemisellä voi olla sama nimi, kun niiden tunnisteet eroavat, esimerkiksi Lukeminen, Lukeminen (Opiskelu) ja Lukeminen (Työ). Tilastoissa näet, paljonko aikaa kuhunkin tekemiseen tai tunnisteeseen kului, ja samannimisten tekemisten yhteisajan. Premiumilla voit rajata näkymän valitsemiisi tekemisiin ja tunnisteisiin: mukaan tulevat jaksot, joilla on kaikki valitut tunnisteet ja jotka kuuluvat johonkin valituista tekemisistä, jos valitsit tekemisiä. Premiumilla voit myös valita kaikki ryhmässä näkyvät tekemiset kerralla napauttamalla Tilastoissa ryhmän kuvaketta tai nimeä. Jaksot-välilehdellä sama suodatin on ilmainen, ja sen haulla löydät jaksot tekemisen tai tunnisteen nimellä.</p>
+      </details>
+      <details id="share-insights">
+        <summary>Voinko jakaa tilastoni kuvana?</summary>
+        <p>Kyllä. Napauta Tilastoissa <strong>Jaa tilastot</strong> ja valitse yleiskatsaus tai erittely. Jos näkymässä on vain yksi tekeminen, voit nostaa sen esiin. Valitse muodoksi pystykuva, tarina tai neliö ja taustaksi Klassinen, Valkoinen tai Keskiyö. Päätä myös, näkyvätkö kuvassa päivämäärät, tunnisteet ja lisätilastot. Kuva luodaan laitteellasi, ja näet esikatselun ennen jakamista. Jokaisessa kuvassa on AikaTrailin vesileima. Päivän ja viikon tilastojen jakaminen on ilmaista. Premiumilla voit jakaa myös kuukauden, vuoden ja koko ajan tilastot sekä suodatetut näkymät.</p>
       </details>
         </div>
         <div>
@@ -208,7 +212,7 @@
       </details>
       <details id="backup">
         <summary>Miten varmuuskopioin ja palautan tietoni?</summary>
-        <p>Valitse <strong>Asetukset › Tiedot › Varmuuskopioi tiedot</strong>, niin tallennat Tiedostot-appiin kopion tekemisistä, tunnisteista ja jaksoista sekä <strong>Päivä alkaa</strong>&nbsp;- ja <strong>Jaksomuistutukset</strong>-asetuksista. Käynnissä oleva jakso ei tallennu varmuuskopioon. Voit tuoda kopion takaisin tälle tai toiselle laitteelle, esimerkiksi apin uudelleenasennuksen tai puhelimen vaihdon jälkeen, kohdasta <strong>Asetukset › Tiedot › Palauta varmuuskopiosta</strong>. Ennen tietojen korvaamista näet, mitä varmuuskopio sisältää. Ulkoasu, kieli ja Live Activity -asetukset pysyvät laitekohtaisina.</p>
+        <p>Valitse <strong>Asetukset › Tiedot › Varmuuskopioi tiedot</strong>, niin tallennat Tiedostot-appiin kopion tekemisistä, tunnisteista ja jaksoista sekä <strong>Päivä alkaa</strong>&nbsp;- ja <strong>Jaksomuistutukset</strong>-asetuksista. Käynnissä oleva jakso ei tallennu varmuuskopioon. Voit tuoda kopion takaisin tälle tai toiselle laitteelle, esimerkiksi apin uudelleenasennuksen tai puhelimen vaihdon jälkeen, kohdasta <strong>Asetukset › Tiedot › Palauta varmuuskopiosta</strong>. Ennen tietojen korvaamista näet, mitä varmuuskopio sisältää. Ulkoasun, kielen, Live Activityn ja tilastojen jakamisen asetukset pysyvät laitekohtaisina.</p>
       </details>
       <details id="day-start">
         <summary>Valvon usein yli puolenyön. Voiko päiväni alkaa myöhemmin?</summary>
@@ -271,6 +275,7 @@ window.GALLERY = {
         "Jaksot-välilehdellä kuukausikalenteri näkyy päivän jaksojen yläpuolella. Värilliset pisteet kuvaavat päivän tekemisiä"],
       ["03-week", "phone", "Näe, mihin aikasi kuluu.", "Seuraa arkeasi selkeiden tilastojen avulla."],
       ["04-tags", "phone", "Tekemisesi. Tunnisteesi.", "Tarkastele ajankäyttöäsi tekemisen tai tunnisteen mukaan."],
+      ["09-share", "phone", "Jaa tilastosi kuvana.", "Julkaise kuva somessa tai lähetä se ystävälle."],
       ["05-groups", "phone", "Sama tekeminen. Eri tarkoitukset.", "Tarkastele samannimisiä tekemisiä yhdessä tai erikseen."],
       ["06-day", "phone", "Löydä rytmisi.", "Katso, miten aikasi jakautui päivän aikana."],
       ["07-dark", "phone", "Aikasi pysyy omanasi.", "Toimii ilman verkkoyhteyttä. Tiedot pysyvät laitteellasi."],
@@ -282,6 +287,7 @@ window.GALLERY = {
         "Jaksot-välilehdellä kuukausikalenteri näkyy päivän jaksojen vieressä. Värilliset pisteet kuvaavat päivän tekemisiä"],
       ["03-week", "duo-landscape", "Näe, mihin aikasi kuluu.", "Avattuna: seurattu aika erittelyn vieressä."],
       ["04-tags", "duo-landscape", "Tekemisesi. Tunnisteesi.", "Tarkastele ajankäyttöäsi tekemisen tai tunnisteen mukaan."],
+      ["09-share", "duo-portrait", "Jaa tilastosi kuvana.", "Julkaise kuva somessa tai lähetä se ystävälle."],
       ["05-groups", "duo-landscape", "Sama tekeminen. Eri tarkoitukset.", "Tarkastele samannimisiä tekemisiä yhdessä tai erikseen."],
       ["06-day", "duo-landscape", "Löydä rytmisi.", "Päivän aikajana erittelyn vieressä."],
       ["07-dark", "duo-portrait", "Aikasi pysyy omanasi.", "Toimii ilman verkkoyhteyttä. Tiedot pysyvät laitteellasi."],
@@ -293,6 +299,7 @@ window.GALLERY = {
         "Jaksot-välilehdellä kuukausikalenteri näkyy päivän jaksojen vieressä. Värilliset pisteet kuvaavat päivän tekemisiä"],
       ["03-week", "ipad-landscape", "Näe, mihin aikasi kuluu.", "Seuraa arkeasi selkeiden tilastojen avulla."],
       ["04-tags", "ipad-portrait", "Tekemisesi. Tunnisteesi.", "Tarkastele ajankäyttöäsi tekemisen tai tunnisteen mukaan."],
+      ["09-share", "ipad-landscape", "Jaa tilastosi kuvana.", "Julkaise kuva somessa tai lähetä se ystävälle."],
       ["05-groups", "ipad-landscape", "Sama tekeminen. Eri tarkoitukset.", "Tarkastele samannimisiä tekemisiä yhdessä tai erikseen."],
       ["06-day", "ipad-portrait", "Löydä rytmisi.", "Katso, miten aikasi jakautui päivän aikana."],
       ["07-dark", "ipad-landscape", "Aikasi pysyy omanasi.", "Toimii ilman verkkoyhteyttä. Tiedot pysyvät laitteellasi."],

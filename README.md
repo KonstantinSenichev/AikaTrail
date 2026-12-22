@@ -12,7 +12,7 @@ AikaTrail helps you see where your time goes without accounts, ads, or clutter. 
 
 ## Languages
 
-AikaTrail 2.1 adds German and Spanish. In the app, go to **Settings › Language** to choose a language or select **System** to follow your device’s language.
+AikaTrail is available in English, Finnish, Swedish, German, and Spanish. In the app, go to **Settings › Language** to choose a language or select **System** to follow your device’s language.
 
 Browse the website, screenshots, and FAQs in [English](https://konstantinsenichev.github.io/AikaTrail/), [Suomi](https://konstantinsenichev.github.io/AikaTrail/fi/), [Svenska](https://konstantinsenichev.github.io/AikaTrail/sv/), [Deutsch](https://konstantinsenichev.github.io/AikaTrail/de/), or [Español](https://konstantinsenichev.github.io/AikaTrail/es/).
 
@@ -32,7 +32,8 @@ If you bought AikaTrail before it became free, Premium is yours for life. If it�
 - **Minimal, no bloat**: no account, no ads, no clutter. Just your time.
 - **Tags and groups**: see time by activity, by tag, or by same-name activities together.
 - **Sessions**: browse every session by day, with a month calendar, search, and free activity and tag filters. Tap + to add a session you forgot to track, tap a session to edit it, or swipe to delete it.
-- **Insights**: Day and Week are free. Premium adds Month, Year, All time, and Insights filters.
+- **Insights**: Day and Week are free. Premium adds Month, Year, All time, and Insights filters. With Premium, tap a group’s icon or name to select all its listed activities.
+- **Share Insights**: turn your day or week into an image for free, in portrait, story, or square format. The image is created on your device and carries the AikaTrail watermark. Premium adds longer periods and filtered views.
 - **Session reminders (Premium)**: get a nudge after the worked time you set.
 - **Export and backup**: export all completed sessions as JSON or back up and restore via Files for free. Premium adds CSV export for any date range.
 - **Live Activity (Premium)** shows your timer on the iPhone Lock Screen and in the Dynamic Island on supported models.

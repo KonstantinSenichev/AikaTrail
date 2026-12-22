@@ -59,7 +59,7 @@
   "Starta, pausa, fortsätt och stoppa med ett tryck",
   "Taggar och grupper av aktiviteter med samma namn",
   "Pass per dag med månadskalender, sökning och filter, och pass som läggs till för hand",
-  "Gratis statistik för dag och vecka",
+  "Gratis statistik för dag och vecka, även att dela som bild",
   "Med Premium får du statistik för månad, år och all tid, filter i Statistik, CSV-export och passpåminnelser. På iPhone visar en liveaktivitet timern på låsskärmen och på modeller som stöder det även i Dynamic Island.",
   "Gratis JSON-export, säkerhetskopiering och återställning",
   "Tidsspårning offline utan konto eller annonser",
@@ -118,7 +118,7 @@
         </article>
         <article class="feature">
           <div class="head"><div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></div><h3>Statistik</h3></div>
-          <p>Dag och vecka är gratis. Premium ger längre perioder och filter. Uppe efter midnatt? <a href="#day-start">Låt dagen börja senare</a>.</p>
+          <p>Dag och vecka är gratis, och du kan <a href="#share-insights">dela dem som bilder</a>. Premium ger längre perioder och filter. Uppe efter midnatt? <a href="#day-start">Låt dagen börja senare</a>.</p>
         </article>
         <article class="feature">
           <div class="head"><div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a5 5 0 0 0-5 5v4l-2 3.5h14L17 12V8a5 5 0 0 0-5-5z"/><path d="M10 19.5a2 2 0 0 0 4 0"/></svg></div><h3>Passpåminnelser (Premium)</h3></div>
@@ -157,7 +157,7 @@
         <div class="stage"><button type="button" class="zoom" id="zoom" aria-label="Förstora: AikaTrail på iPhone: Enkel tidsspårning. Välj en aktivitet. Starta ett pass."><span class="device phone" id="device"><img id="shot" src="../images/iphone-18-pro-max-sv-01-today.jpg" alt="AikaTrail på iPhone: Enkel tidsspårning. Välj en aktivitet. Starta ett pass." decoding="async"></span></button></div>
         <button type="button" class="nav" id="next" aria-label="Nästa bild">&#8250;</button>
       </div>
-      <p class="caption" aria-live="polite"><strong id="cap-title">Enkel tidsspårning.</strong><span id="cap-sub">Välj en aktivitet. Starta ett pass.</span><span class="count" id="cap-count">1 av 8</span></p>
+      <p class="caption" aria-live="polite"><strong id="cap-title">Enkel tidsspårning.</strong><span id="cap-sub">Välj en aktivitet. Starta ett pass.</span><span class="count" id="cap-count">1 av 9</span></p>
       <div class="thumbs" id="thumbs" role="group" aria-label="Bilder"></div>
     </div>
   </section>
@@ -177,7 +177,7 @@
         <div>
       <details id="premium">
         <summary>Vad är gratis och vad ingår i Premium?</summary>
-        <p>Spåra tid, ordna aktiviteter och taggar, sök och filtrera pass och se statistik för dag och vecka. JSON-export, säkerhetskopiering, återställning och inställningen Dagen börjar är också alltid gratis.</p>
+        <p>Spåra tid, ordna aktiviteter och taggar, sök och filtrera pass och se statistik för dag och vecka eller dela den som bild. JSON-export, säkerhetskopiering, återställning och inställningen Dagen börjar är också alltid gratis.</p>
         <p>Med Premium får du statistik för månad, år och all tid, filter i Statistik, CSV-export och passpåminnelser. På iPhone visar en liveaktivitet timern på låsskärmen och på modeller som stöder det även i Dynamic Island.</p>
       </details>
       <details>
@@ -198,7 +198,11 @@
       </details>
       <details id="tags">
         <summary>Hur fungerar taggar och grupper av aktiviteter?</summary>
-        <p>Taggar är valfria etiketter, till exempel Studier eller Arbete. Flera aktiviteter kan ha samma namn om deras taggar skiljer sig åt, till exempel Läsning, Läsning (Studier) och Läsning (Arbete). I Statistik kan du se tiden per aktivitet eller tagg, eller den sammanlagda tiden för aktiviteter med samma namn. Med Premium kan du filtrera på aktiviteter och taggar: ett pass tas med om det har alla valda taggar och, om du har valt aktiviteter, hör till någon av dem. På fliken Pass är samma filter gratis, och med sökningen där hittar du pass efter aktivitets- eller taggnamn.</p>
+        <p>Taggar är valfria etiketter, till exempel Studier eller Arbete. Flera aktiviteter kan ha samma namn om deras taggar skiljer sig åt, till exempel Läsning, Läsning (Studier) och Läsning (Arbete). I Statistik kan du se tiden per aktivitet eller tagg, eller den sammanlagda tiden för aktiviteter med samma namn. Med Premium kan du filtrera på aktiviteter och taggar: ett pass tas med om det har alla valda taggar och, om du har valt aktiviteter, hör till någon av dem. Med Premium kan du också trycka på en grupps ikon eller namn i Statistik för att välja alla aktiviteter som visas i gruppen. På fliken Pass är samma filter gratis, och med sökningen där hittar du pass efter aktivitets- eller taggnamn.</p>
+      </details>
+      <details id="share-insights">
+        <summary>Kan jag dela min statistik som en bild?</summary>
+        <p>Ja. Tryck på <strong>Dela statistik</strong> i Statistik och välj en översikt eller en fördelning. Om urvalet bara har en aktivitet kan du sätta den i fokus. Välj stående, händelse eller kvadrat som format och Klassisk, Vit eller Midnatt som bakgrund, och bestäm om datum, taggar och mer statistik ska visas. Bilden skapas på din enhet, och du ser en förhandsvisning innan du delar den. Alla bilder har AikaTrails vattenstämpel. Det är gratis att dela en dag eller vecka. Med Premium kan du även dela månad, år, all tid och filtrerade vyer.</p>
       </details>
         </div>
         <div>
@@ -208,7 +212,7 @@
       </details>
       <details id="backup">
         <summary>Hur säkerhetskopierar och återställer jag min data?</summary>
-        <p>Under <strong>Inställningar › Data › Säkerhetskopiera data</strong> sparar du en kopia av dina aktiviteter, taggar och pass i Filer, tillsammans med inställningarna <strong>Dagen börjar</strong> och <strong>Passpåminnelser</strong>. Ett pågående pass ingår inte. Du kan läsa in kopian igen på den här eller en annan enhet, till exempel efter att du installerat om appen eller bytt telefon, under <strong>Inställningar › Data › Återställ från säkerhetskopia</strong>. Innan något ersätts visar AikaTrail vad säkerhetskopian innehåller. Inställningarna för utseende, språk och Liveaktiviteter ingår inte och ändras inte när du återställer.</p>
+        <p>Under <strong>Inställningar › Data › Säkerhetskopiera data</strong> sparar du en kopia av dina aktiviteter, taggar och pass i Filer, tillsammans med inställningarna <strong>Dagen börjar</strong> och <strong>Passpåminnelser</strong>. Ett pågående pass ingår inte. Du kan läsa in kopian igen på den här eller en annan enhet, till exempel efter att du installerat om appen eller bytt telefon, under <strong>Inställningar › Data › Återställ från säkerhetskopia</strong>. Innan något ersätts visar AikaTrail vad säkerhetskopian innehåller. Inställningarna för utseende, språk, Liveaktivitet och Dela statistik ingår inte och ändras inte när du återställer.</p>
       </details>
       <details id="day-start">
         <summary>Jag är ofta uppe efter midnatt. Kan min dag börja senare?</summary>
@@ -271,6 +275,7 @@ window.GALLERY = {
         "Fliken Pass med en månadskalender ovanför dagens pass. Färgade prickar visar dagens aktiviteter"],
       ["03-week", "phone", "Se vart tiden tar vägen.", "Se vad du ägnar mest tid åt under veckan."],
       ["04-tags", "phone", "Dina aktiviteter. Dina taggar.", "Visa tiden per aktivitet eller tagg."],
+      ["09-share", "phone", "Dela din statistik som en bild.", "Lägg upp bilden i sociala medier eller skicka den till en vän."],
       ["05-groups", "phone", "Samma namn. Olika taggar.", "Se aktiviteter med samma namn tillsammans eller var för sig."],
       ["06-day", "phone", "Hitta din rytm.", "Se hur du fördelade din tid under dagen."],
       ["07-dark", "phone", "Din historik är privat.", "Dina pass sparas på din enhet. Fungerar offline och utan konto."],
@@ -282,6 +287,7 @@ window.GALLERY = {
         "Fliken Pass med en månadskalender bredvid dagens pass. Färgade prickar visar dagens aktiviteter"],
       ["03-week", "duo-landscape", "Se vart tiden tar vägen.", "Utfälld: spårad tid bredvid fördelningen."],
       ["04-tags", "duo-landscape", "Dina aktiviteter. Dina taggar.", "Visa tiden per aktivitet eller tagg."],
+      ["09-share", "duo-portrait", "Dela din statistik som en bild.", "Lägg upp bilden i sociala medier eller skicka den till en vän."],
       ["05-groups", "duo-landscape", "Samma namn. Olika taggar.", "Se aktiviteter med samma namn tillsammans eller var för sig."],
       ["06-day", "duo-landscape", "Hitta din rytm.", "Dagens tidslinje bredvid fördelningen."],
       ["07-dark", "duo-portrait", "Din historik är privat.", "Dina pass sparas på din enhet. Fungerar offline och utan konto."],
@@ -293,6 +299,7 @@ window.GALLERY = {
         "Fliken Pass med en månadskalender bredvid dagens pass. Färgade prickar visar dagens aktiviteter"],
       ["03-week", "ipad-landscape", "Se vart tiden tar vägen.", "Se vad du ägnar mest tid åt under veckan."],
       ["04-tags", "ipad-portrait", "Dina aktiviteter. Dina taggar.", "Visa tiden per aktivitet eller tagg."],
+      ["09-share", "ipad-landscape", "Dela din statistik som en bild.", "Lägg upp bilden i sociala medier eller skicka den till en vän."],
       ["05-groups", "ipad-landscape", "Samma namn. Olika taggar.", "Se aktiviteter med samma namn tillsammans eller var för sig."],
       ["06-day", "ipad-portrait", "Hitta din rytm.", "Se hur du fördelade din tid under dagen."],
       ["07-dark", "ipad-landscape", "Din historik är privat.", "Dina pass sparas på din enhet. Fungerar offline och utan konto."],

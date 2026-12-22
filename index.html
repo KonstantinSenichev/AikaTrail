@@ -59,7 +59,7 @@
   "One-tap start, pause, resume, and stop",
   "Tags and same-name activity groups",
   "Sessions by day with a month calendar, search, and filters, and sessions added by hand",
-  "Free Day and Week insights",
+  "Free Day and Week insights, with sharing as images",
   "Premium adds Month, Year, and All time insights, Insights filters, CSV export, and session reminders. On iPhone, a Live Activity shows your timer on the Lock Screen and in the Dynamic Island on supported models.",
   "Free JSON export, backup and restore",
   "Offline tracking without accounts or ads",
@@ -118,7 +118,7 @@
         </article>
         <article class="feature">
           <div class="head"><div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></div><h3>Insights</h3></div>
-          <p>Day and Week are free. Premium adds longer periods and filters. Up past midnight? <a href="#day-start">Start your day later</a>.</p>
+          <p>Day and Week are free, and you can <a href="#share-insights">share them as images</a>. Premium adds longer periods and filters. Up past midnight? <a href="#day-start">Start your day later</a>.</p>
         </article>
         <article class="feature">
           <div class="head"><div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a5 5 0 0 0-5 5v4l-2 3.5h14L17 12V8a5 5 0 0 0-5-5z"/><path d="M10 19.5a2 2 0 0 0 4 0"/></svg></div><h3>Session reminders (Premium)</h3></div>
@@ -157,7 +157,7 @@
         <div class="stage"><button type="button" class="zoom" id="zoom" aria-label="Zoom: AikaTrail on iPhone: Time tracking, kept simple. Pick an activity. Start your session."><span class="device phone" id="device"><img id="shot" src="images/iphone-18-pro-max-01-today.jpg" alt="AikaTrail on iPhone: Time tracking, kept simple. Pick an activity. Start your session." decoding="async"></span></button></div>
         <button type="button" class="nav" id="next" aria-label="Next screenshot">&#8250;</button>
       </div>
-      <p class="caption" aria-live="polite"><strong id="cap-title">Time tracking, kept simple.</strong><span id="cap-sub">Pick an activity. Start your session.</span><span class="count" id="cap-count">1 of 8</span></p>
+      <p class="caption" aria-live="polite"><strong id="cap-title">Time tracking, kept simple.</strong><span id="cap-sub">Pick an activity. Start your session.</span><span class="count" id="cap-count">1 of 9</span></p>
       <div class="thumbs" id="thumbs" role="group" aria-label="Screenshots"></div>
     </div>
   </section>
@@ -177,7 +177,7 @@
         <div>
       <details id="premium">
         <summary>What’s free, and what does Premium add?</summary>
-        <p>Track time, organize activities and tags, search and filter Sessions, and see Day and Week insights. JSON export, backup and restore, and a custom day start are always free too.</p>
+        <p>Track time, organize activities and tags, search and filter Sessions, and see Day and Week insights or share them as images. JSON export, backup and restore, and a custom day start are always free too.</p>
         <p>Premium adds Month, Year, and All time insights, Insights filters, CSV export, and session reminders. On iPhone, a Live Activity shows your timer on the Lock Screen and in the Dynamic Island on supported models.</p>
       </details>
       <details>
@@ -198,7 +198,11 @@
       </details>
       <details id="tags">
         <summary>How do tags and activity groups work?</summary>
-        <p>Tags are optional labels such as Study or Work. Several activities can share a name when their tags differ, for example Reading, Reading (Study), and Reading (Work). In Insights you can see time by activity, by tag, or with same-name activities grouped together, and with Premium you can filter by activities and tags: a session is included when it has all of the chosen tags and, if you chose any activities, matches one of them. Sessions offers the same filter for free, and its search finds sessions by activity or tag name.</p>
+        <p>Tags are optional labels such as Study or Work. Several activities can share a name when their tags differ, for example Reading, Reading (Study), and Reading (Work). In Insights you can see time by activity, by tag, or with same-name activities grouped together, and with Premium you can filter by activities and tags: a session is included when it has all of the chosen tags and, if you chose any activities, matches one of them. Premium also lets you tap a group’s icon or name in Insights to select every activity listed in it. Sessions offers the same filter for free, and its search finds sessions by activity or tag name.</p>
+      </details>
+      <details id="share-insights">
+        <summary>Can I share my Insights as an image?</summary>
+        <p>Yes. In Insights, tap <strong>Share Insights</strong> and choose an overview or a breakdown. When only one activity is in view, you can spotlight it. Pick portrait, story, or square format and a Classic, White, or Midnight background, and choose whether to show dates, tags, and extra stats. The image is created on your device, and you see a preview before you share it. Every image includes the AikaTrail watermark. Sharing a day or week is free. Premium adds months, years, all time, and filtered views.</p>
       </details>
         </div>
         <div>
@@ -208,7 +212,7 @@
       </details>
       <details id="backup">
         <summary>How do I back up and restore my data?</summary>
-        <p>In <strong>Settings › Data › Back up data</strong>, save a copy of your activities, tags, and sessions to Files, along with your <strong>Day starts at</strong> and <strong>Session reminders</strong> settings. A running session is not included. To bring a backup back on this or another device, for example after reinstalling the app or moving to a new phone, go to <strong>Settings › Data › Restore from backup</strong>. Before replacing anything, AikaTrail shows what the backup contains. Appearance, language, and Live Activity settings stay as they are on each device.</p>
+        <p>In <strong>Settings › Data › Back up data</strong>, save a copy of your activities, tags, and sessions to Files, along with your <strong>Day starts at</strong> and <strong>Session reminders</strong> settings. A running session is not included. To bring a backup back on this or another device, for example after reinstalling the app or moving to a new phone, go to <strong>Settings › Data › Restore from backup</strong>. Before replacing anything, AikaTrail shows what the backup contains. Appearance, language, Live Activity, and Share Insights settings stay as they are on each device.</p>
       </details>
       <details id="day-start">
         <summary>I work past midnight. Can my day start later?</summary>
@@ -271,6 +275,7 @@ window.GALLERY = {
         "Sessions tab with a month calendar of colored activity dots above the day’s sessions"],
       ["03-week", "phone", "See where your time goes.", "Turn everyday tracking into clear insights."],
       ["04-tags", "phone", "Your activities. Your tags.", "See time by activity or by tag."],
+      ["09-share", "phone", "Share your Insights as an image.", "Post it on social media or send it to a friend."],
       ["05-groups", "phone", "One activity. Every context.", "See same-name activities together or separately."],
       ["06-day", "phone", "Find your rhythm.", "See how your day unfolded."],
       ["07-dark", "phone", "Your time stays private.", "Track offline. Stored on your device."],
@@ -282,6 +287,7 @@ window.GALLERY = {
         "Sessions tab with a month calendar of colored activity dots beside the day’s sessions"],
       ["03-week", "duo-landscape", "See where your time goes.", "Open: tracked time beside the breakdown."],
       ["04-tags", "duo-landscape", "Your activities. Your tags.", "See time by activity or by tag."],
+      ["09-share", "duo-portrait", "Share your Insights as an image.", "Post it on social media or send it to a friend."],
       ["05-groups", "duo-landscape", "One activity. Every context.", "See same-name activities together or separately."],
       ["06-day", "duo-landscape", "Find your rhythm.", "The day timeline beside the breakdown."],
       ["07-dark", "duo-portrait", "Your time stays private.", "Track offline. Stored on your device."],
@@ -293,6 +299,7 @@ window.GALLERY = {
         "Sessions tab with a month calendar of colored activity dots beside the day’s sessions"],
       ["03-week", "ipad-landscape", "See where your time goes.", "Turn everyday tracking into clear insights."],
       ["04-tags", "ipad-portrait", "Your activities. Your tags.", "See time by activity or by tag."],
+      ["09-share", "ipad-landscape", "Share your Insights as an image.", "Post it on social media or send it to a friend."],
       ["05-groups", "ipad-landscape", "One activity. Every context.", "See same-name activities together or separately."],
       ["06-day", "ipad-portrait", "Find your rhythm.", "See how your day unfolded."],
       ["07-dark", "ipad-landscape", "Your time stays private.", "Track offline. Stored on your device."],

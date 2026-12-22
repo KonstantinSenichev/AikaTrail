@@ -22,12 +22,15 @@
   }
 
   // Shareable links: #duo or #ipad opens that set, #ipad-3 a given shot (#iphone works too).
+  // The number is the one in the image name (03-week is 3), so links keep working when shots are added or reordered.
   // Without such a hash the page opens as usual; browsing the gallery keeps the hash current.
   const HASH = /^#(iphone|duo|ipad)(?:-(\d+))?$/;
   let linking = false;
+  const shotNumber = shot => parseInt(shot[0], 10);
+  const shotHash = () => index ? `#${key}-${shotNumber(SHOTS[key].shots[index])}` : `#${key}`;
   function syncHash() {
     if (!linking) return;
-    const h = index ? `#${key}-${index + 1}` : `#${key}`;
+    const h = shotHash();
     if (location.hash !== h) history.replaceState(null, "", h);
   }
   // The language links keep the visitor's place: a section link (#faq) they followed, else the
@@ -36,7 +39,7 @@
   function languageHash() {
     const h = location.hash;
     if (h && !HASH.test(h) && SECTION.test(h) && document.getElementById(h.slice(1))) return h;
-    if (linking) return index ? `#${key}-${index + 1}` : `#${key}`;
+    if (linking) return shotHash();
     return HASH.test(h) ? h : "";
   }
   function syncLanguageLinks() {
@@ -243,7 +246,10 @@
     if (!m) return false;
     linking = false;
     selectSet(document.getElementById("tab-" + m[1]));
-    if (m[2]) show(Number(m[2]) - 1);
+    if (m[2]) {
+      const i = SHOTS[key].shots.findIndex(s => shotNumber(s) === Number(m[2]));
+      show(i >= 0 ? i : Number(m[2]) - 1);
+    }
     if (lightbox.open) syncLightbox();
     return true;
   }
