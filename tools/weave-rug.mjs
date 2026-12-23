@@ -3,8 +3,8 @@
 // The sessions are in tools/rug-weeks.json: [day of December 2026, minutes, activity]. They come from the
 // app repository's app-store/tools/prepare_data.py, run as of the date each language's captures use
 // (English and Finnish/Swedish 2026-12-16, German/Spanish 2026-12-18; "--now ...T11:15 --finished").
-// Usage: node tools/weave-rug.mjs (needs cwebp). Writes assets/rug/ and prints the band positions
-// (percent of the rug's length) that the pages' overlay markup uses.
+// Usage: node tools/weave-rug.mjs (needs cwebp). Writes assets/rug/ and prints the numbers the pages'
+// markup uses: the bands of the whole rug, and of the one-day strips phones show, in percent.
 import fs from "node:fs";
 import zlib from "node:zlib";
 import os from "node:os";
@@ -100,10 +100,10 @@ function weave({ bands, total }, length, across, stripMinutes) {
 }
 
 const crcTable = Array.from({ length: 256 }, (_, n) => { for (let i = 0; i < 8; i++) n = n & 1 ? 0xedb88320 ^ (n >>> 1) : n >>> 1; return n >>> 0; });
-function png(px, length, across, tall) {
-  const [w, h] = tall ? [across, length] : [length, across], raw = Buffer.alloc((w * 4 + 1) * h);
+function png(px, w, h) {
+  const raw = Buffer.alloc((w * 4 + 1) * h);
   for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) {
-    const from = (tall ? x * length + y : y * length + x) * 4, to = y * (w * 4 + 1) + 1 + x * 4;
+    const from = (y * w + x) * 4, to = y * (w * 4 + 1) + 1 + x * 4;
     for (let c = 0; c < 4; c++) raw[to + c] = Math.max(0, Math.min(255, px[from + c]));
   }
   const chunk = (type, data) => {
@@ -117,30 +117,38 @@ function png(px, length, across, tall) {
 }
 
 // Loose warp threads: they run under the rug and trail off where the week ends.
-function threads(tall) {
+function threads() {
   const n = 40, L = 1600, W = 400;
   let d = "";
   for (let i = 0; i < n; i++) {
     const at = (i + .5) * W / n, a = Math.sin(i * 2.1) * 4.2, b = Math.cos(i * 1.3) * 6.5;
-    const p = [[0, at], [L * .3, at + a], [L * .62, at - b], [L * (tall ? 1 - .06 * hash(i, 3) : 1), at + b]].map(([u, v]) => (tall ? [v, u] : [u, v]).map(z => +z.toFixed(1)).join(" "));
+    const p = [[0, at], [L * .3, at + a], [L * .62, at - b], [L, at + b]].map(q => q.map(z => +z.toFixed(1)).join(" "));
     d += `M${p[0]}C${p[1]} ${p[2]} ${p[3]}`;
   }
-  const [w, h] = tall ? [W, L] : [L, W];
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" preserveAspectRatio="none"><path d="${d}" transform="translate(${tall ? "2.5 0" : "0 2.5"})" fill="none" stroke="#0b1a15" stroke-opacity=".3" stroke-width="2.2" vector-effect="non-scaling-stroke"/><path d="${d}" fill="none" stroke="#f1eee4" stroke-width="2" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg>\n`;
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${L} ${W}" preserveAspectRatio="none"><path d="${d}" transform="translate(0 2.5)" fill="none" stroke="#0b1a15" stroke-opacity=".3" stroke-width="2.2" vector-effect="non-scaling-stroke"/><path d="${d}" fill="none" stroke="#f1eee4" stroke-width="2" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg>\n`;
 }
 
 fs.mkdirSync(outDir, { recursive: true });
-const layout = {};
+const layout = {}, r = v => +v.toFixed(2);
+// One day's strip: --d is its length beside the longest day's, --x and --k place the rug image behind it.
+function strips(spans) {
+  const days = [...new Set(spans.map(s => s.day))].map(day => {
+    const bands = spans.filter(s => s.day === day), start = bands[0].start;
+    return { day, bands, start, size: bands.at(-1).start + bands.at(-1).size - start };
+  });
+  const longest = Math.max(...days.map(d => d.size));
+  return days.map(({ day, bands, start, size }) => ({
+    day, d: r(size / longest), x: r(start / (100 - size) * 100), k: r(10000 / size),
+    bands: bands.map(b => ({ activity: b.activity, s: r((b.start - start) / size * 100), w: r(b.size / size * 100) })),
+  }));
+}
 for (const [name, week] of Object.entries(weeks)) {
   const p = plan(week);
-  layout[name] = p.spans;
-  for (const [file, length, across, strip, widths] of [[`week-${name}`, 2720, 720, 12, [2720, 1360]], [`week-${name}-tall`, 1500, 480, 18, [480]]]) {
-    const tall = file.endsWith("tall"), src = path.join(tmp, `${file}.png`);
-    fs.writeFileSync(src, png(weave(p, length, across, strip), length, across, tall));
-    for (const w of widths) execFileSync("cwebp", ["-quiet", "-q", "70", "-alpha_q", "90", "-resize", String(w), "0", src, "-o", path.join(outDir, `${file}${widths.length > 1 ? `-${w}` : ""}.webp`)]);
-  }
+  layout[name] = { rug: p.spans, strips: strips(p.spans) };
+  const src = path.join(tmp, `${name}.png`);
+  fs.writeFileSync(src, png(weave(p, 2720, 720, 12), 2720, 720));
+  for (const w of [2720, 1360]) execFileSync("cwebp", ["-quiet", "-q", "70", "-alpha_q", "90", "-resize", String(w), "0", src, "-o", path.join(outDir, `week-${name}-${w}.webp`)]);
 }
-fs.writeFileSync(path.join(outDir, "warp.svg"), threads(false));
-fs.writeFileSync(path.join(outDir, "warp-tall.svg"), threads(true));
+fs.writeFileSync(path.join(outDir, "warp.svg"), threads());
 fs.rmSync(tmp, { recursive: true });
 console.log(JSON.stringify(layout));

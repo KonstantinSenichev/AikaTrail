@@ -21,7 +21,7 @@ related_targets: ["fi/index.html","sv/index.html","de/index.html","es/index.html
 
 **STORY:** This shows where my time went; starting takes one tap; it stays on my device; tracking is free. Then get it from the App Store.
 
-**FIRST VIEWPORT:** Headline "See where your time goes" at up to 106px, top left; one sentence and the App Store badge to its right. Below, a rug running from the left edge, made from the sessions in the page's own screenshots, days labeled, its warp threads running off the right edge under a phone that shows the same week. Under it, five activity buttons with their totals: choosing one keeps its bands and fades the rest. On phones the rug hangs vertically beside the buttons.
+**FIRST VIEWPORT:** Headline "See where your time goes" at up to 106px, top left; one sentence and the App Store badge to its right. Below, a rug running from the left edge, made from the sessions in the page's own screenshots, days labeled, its warp threads running off the right edge under a phone that shows the same week. Under it, five activity buttons with their totals: choosing one keeps its bands and fades the rest. On phones a large phone follows the offer, in view without scrolling and cut off below its weekly summary; under the cut the same week continues as one woven strip per day, with the activity buttons above the strips.
 
 **FORM:** Finnish rag rug (räsymatto), position 3 of the grounded list. seed:aa2d713c64913d2a
 

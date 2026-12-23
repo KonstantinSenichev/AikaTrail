@@ -174,9 +174,10 @@ Times, totals, and counts use `tabular-nums`. Headings use `text-wrap: balance`,
 - **Rhythm:** bands have `clamp(64px, 9vw, 128px)` vertical padding; columns are separated by `--gap`.
 - **Bands:** mostly two uneven columns (6:7, 5:7, 7:5), with a crop on one side and text on the other.
 - **Opening:** headline and offer on top, the rug below from the left page edge to the phone at the right margin. Day labels, activity buttons, and the note follow the rug.
-- **1180px and below:** the offer moves under the headline; plans go to two columns.
+- **1180px and below:** the offer moves under the headline and the phone moves up beside both, overlapping the rug's warp threads; plans go to two columns.
 - **1000px and below:** two-column bands and the gallery stack.
-- **759px and below:** the rug hangs vertically from the left edge (31vw wide, 600px long) with days and buttons beside it. The opening phone is hidden.
+- **759px and below:** the phone follows the offer at 78vw (up to 340px), cut off at a line below its summary card (`--cut`, set per language). Under the line the same week continues as cloth: heading and one-sentence explanation, activity buttons without totals, one horizontal strip per day (`.by-day`), then the week's totals. From 620px the phone (38vw) stands beside the headline and offer. Never put days and activities side by side: they read as one table.
+- **Always:** the phone is in view without scrolling at every width, so the page reads as a mobile app at once. Check this on a 390×664 view, about what a phone browser shows.
 
 The Finnish, Swedish, German, and Spanish texts are longer than the English. Check all five pages at desktop, tablet, and phone widths after a layout change.
 
@@ -185,7 +186,7 @@ The Finnish, Swedish, German, and Spanish texts are longer than the English. Che
 Bands are flat. Only physical objects cast a shadow: the rug, device frames, the shared-image card, and the open language menu. Shadows are tinted with ink in light mode and black in dark mode; the card's is black in both. In dark mode, device frames also get a 1.5px #4a5a53 outline so they stay visible.
 
 ### Shadow Vocabulary
-- **Rug** (`drop-shadow(0 10px 10px rgba(var(--shade), .26))`): lies close to the floor. On phones, `6px 6px 8px` at .24.
+- **Rug** (`drop-shadow(0 10px 10px rgba(var(--shade), .26))`): lies close to the floor. Day strips on phones: `0 3px 3px` at .28.
 - **Device** (`0 22px 36px rgba(var(--shade), .34), 0 4px 10px rgba(var(--shade), .2)`): framed screenshots.
 - **Card** (`0 20px 36px rgba(0, 0, 0, .2)`): the shared Insights image.
 - **Menu** (`0 14px 30px rgba(var(--shade), .28)`): the open language menu.
@@ -194,7 +195,7 @@ Bands are flat. Only physical objects cast a shadow: the rug, device frames, the
 
 Bands and the rug have square corners. Buttons are gently rounded (7px), the menu 10px, swatches and the Premium tag 4px. Gallery step buttons are circles.
 
-Device frames are drawn in CSS around raw captures. Each frame class sets the screen ratio (`--a`), corner radius (`--r`), and bezel (`--b`). Corners on crops follow the app's own cards: the timeline crop uses `5.4% / 15.8%`, the share card 26px.
+Device frames are drawn in CSS around raw captures. Each frame class sets the screen ratio (`--a`), corner radius (`--r`), and bezel (`--b`). iPhone bezels are 2.4% of the screen width, so the frame stays thin at every size. Corners on crops follow the app's own cards: the timeline crop uses `5.4% / 15.8%`, the share card 26px.
 
 ## Components
 
@@ -205,7 +206,7 @@ There are three sample weeks: `en` for English, `fi` for Finnish and Swedish, `d
 
 **When the sample week in the screenshots changes:**
 1. Update `tools/rug-weeks.json`.
-2. Run `node tools/weave-rug.mjs` (needs `cwebp`). It rewrites `assets/rug/` and prints each week's band positions.
+2. Run `node tools/weave-rug.mjs` (needs `cwebp`). It rewrites `assets/rug/` and prints each week's band positions, for the whole rug and for the day strips phones show (`--d`, `--x`, `--k`, `--s`, `--w`).
 3. In all affected pages, update the band overlays (`--s`, `--w`, class) and the day labels. A label's `--s` is the start of that day's first band.
 4. Update the button totals, the `data-share` percentages, the button order (largest total first), and the note (session count and total time).
 5. Compare the numbers with the Week screenshot and the share card in each language.
