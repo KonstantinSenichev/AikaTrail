@@ -1,0 +1,29 @@
+# AikaTrail: Time Tracker
+
+> AikaTrail is a simple, private time tracker for iPhone, iPhone Duo, and iPad. Tap an activity, start a session, pause for breaks, and stop when you're done. Tracking works offline, with no account, ads, or analytics. Core tracking is free; Premium is a one-time purchase, not a subscription.
+
+Key facts:
+
+- Platforms: iPhone and iPad only.
+- Languages: English, Finnish, Swedish, German, and Spanish.
+- Free: time tracking; activities, tags, and groups; Sessions with calendar, search, filters, and sessions added by hand; Day and Week insights, also as images; JSON export; backup and restore; custom day start.
+- Premium: Month, Year, and All time insights; Insights filters; sharing longer periods and filtered views; CSV export for any date range; session reminders; and, on iPhone, a Live Activity on the Lock Screen and in the Dynamic Island on supported models.
+- Trial: optional and free for 30 days. When it ends, nothing is charged, the free features remain, and data and settings stay.
+- Purchase: one-time, with Family Sharing. The App Store shows the local price. People who bought AikaTrail before it became free have Premium for life.
+- Privacy: tracking data is stored on the device and is not sent to the developer. Device backups may include it, and people can export, share, or back it up themselves. The App Store handles the trial and purchases.
+- Limits: there is no sync between devices; backup and restore moves data. Every shared Insights image carries the AikaTrail watermark.
+- Made in Finland by an individual developer. Support: konsta.support@gmail.com
+
+## Links
+
+- [AikaTrail website](https://senichev.com/AikaTrail/): features, free and Premium comparison, and screenshots
+- [Questions and answers](https://senichev.com/AikaTrail/#faq): Premium and the trial, tracking, tags and groups, reminders, data storage, sharing, export, and backup
+- [App Store](https://apps.apple.com/app/id6830088450): download and local price
+- [Privacy policy](https://senichev.com/AikaTrail/privacy.html): how the app handles data (English only)
+
+## Optional
+
+- [Suomi](https://senichev.com/AikaTrail/fi/): the website in Finnish
+- [Svenska](https://senichev.com/AikaTrail/sv/): the website in Swedish
+- [Deutsch](https://senichev.com/AikaTrail/de/): the website in German
+- [Español](https://senichev.com/AikaTrail/es/): the website in Spanish
