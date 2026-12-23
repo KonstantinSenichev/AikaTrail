@@ -78,12 +78,12 @@
     viewer.dataset.set = key;
     viewer.setAttribute("aria-labelledby", tab.id);
     thumbs.innerHTML = "";
-    set.shots.forEach(([file, , title], j) => {
+    set.shots.forEach(([file, frame, title], j) => {
       const b = document.createElement("button");
       b.type = "button";
       b.className = "thumb";
       b.setAttribute("aria-label", T.thumb(j + 1, title));
-      b.innerHTML = `<img src="${src(set, file, "/thumbs")}" alt="" loading="lazy" decoding="async">`;
+      b.innerHTML = `<img class="${frame}" src="${src(set, file, "/thumbs")}" alt="" loading="lazy" decoding="async">`;
       b.addEventListener("click", () => show(j));
       thumbs.append(b);
     });

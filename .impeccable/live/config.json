@@ -1,0 +1,6 @@
+{
+  "files": ["index.html", "fi/index.html", "sv/index.html", "de/index.html", "es/index.html", "privacy.html"],
+  "insertBefore": "</body>",
+  "commentSyntax": "html",
+  "cspChecked": true
+}

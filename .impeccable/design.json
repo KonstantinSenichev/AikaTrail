@@ -1,0 +1,508 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-23T15:45:52.469Z",
+  "title": "Design System: AikaTrail website",
+  "extensions": {
+    "colorMeta": {
+      "floor": {
+        "role": "neutral",
+        "displayName": "Floor",
+        "canonical": "#cddbd3",
+        "tonalRamp": [
+          "oklch(15% 0.009 161)",
+          "oklch(27% 0.014 161)",
+          "oklch(38% 0.019 161)",
+          "oklch(50% 0.019 161)",
+          "oklch(61% 0.019 161)",
+          "oklch(73% 0.016 161)",
+          "oklch(84% 0.011 161)",
+          "oklch(95% 0.006 161)"
+        ]
+      },
+      "floor-dark": {
+        "role": "neutral",
+        "displayName": "Floor dark",
+        "canonical": "#14231e",
+        "tonalRamp": [
+          "oklch(15% 0.011 171)",
+          "oklch(27% 0.017 171)",
+          "oklch(38% 0.023 171)",
+          "oklch(50% 0.023 171)",
+          "oklch(61% 0.023 171)",
+          "oklch(73% 0.019 171)",
+          "oklch(84% 0.014 171)",
+          "oklch(95% 0.007 171)"
+        ]
+      },
+      "cloth": {
+        "role": "neutral",
+        "displayName": "Cloth",
+        "canonical": "#f3f7f4",
+        "tonalRamp": [
+          "oklch(15% 0.003 154)",
+          "oklch(27% 0.004 154)",
+          "oklch(38% 0.006 154)",
+          "oklch(50% 0.006 154)",
+          "oklch(61% 0.006 154)",
+          "oklch(73% 0.005 154)",
+          "oklch(84% 0.003 154)",
+          "oklch(95% 0.002 154)"
+        ]
+      },
+      "cloth-dark": {
+        "role": "neutral",
+        "displayName": "Cloth dark",
+        "canonical": "#1e312a",
+        "tonalRamp": [
+          "oklch(15% 0.014 169)",
+          "oklch(27% 0.021 169)",
+          "oklch(38% 0.028 169)",
+          "oklch(50% 0.028 169)",
+          "oklch(61% 0.028 169)",
+          "oklch(73% 0.024 169)",
+          "oklch(84% 0.017 169)",
+          "oklch(95% 0.008 169)"
+        ]
+      },
+      "ink": {
+        "role": "primary",
+        "displayName": "Ink",
+        "canonical": "#16302a",
+        "tonalRamp": [
+          "oklch(15% 0.017 177)",
+          "oklch(27% 0.026 177)",
+          "oklch(38% 0.034 177)",
+          "oklch(50% 0.034 177)",
+          "oklch(61% 0.034 177)",
+          "oklch(73% 0.029 177)",
+          "oklch(84% 0.021 177)",
+          "oklch(95% 0.010 177)"
+        ]
+      },
+      "ink-dark": {
+        "role": "primary",
+        "displayName": "Ink dark",
+        "canonical": "#e8f1eb",
+        "tonalRamp": [
+          "oklch(15% 0.006 157)",
+          "oklch(27% 0.009 157)",
+          "oklch(38% 0.012 157)",
+          "oklch(50% 0.012 157)",
+          "oklch(61% 0.012 157)",
+          "oklch(73% 0.011 157)",
+          "oklch(84% 0.007 157)",
+          "oklch(95% 0.004 157)"
+        ]
+      },
+      "ink-2": {
+        "role": "neutral",
+        "displayName": "Ink 2",
+        "canonical": "#38534a",
+        "tonalRamp": [
+          "oklch(15% 0.018 172)",
+          "oklch(27% 0.027 172)",
+          "oklch(38% 0.036 172)",
+          "oklch(50% 0.036 172)",
+          "oklch(61% 0.036 172)",
+          "oklch(73% 0.031 172)",
+          "oklch(84% 0.022 172)",
+          "oklch(95% 0.011 172)"
+        ]
+      },
+      "ink-2-dark": {
+        "role": "neutral",
+        "displayName": "Ink 2 dark",
+        "canonical": "#b0c4ba",
+        "tonalRamp": [
+          "oklch(15% 0.013 164)",
+          "oklch(27% 0.019 164)",
+          "oklch(38% 0.026 164)",
+          "oklch(50% 0.026 164)",
+          "oklch(61% 0.026 164)",
+          "oklch(73% 0.022 164)",
+          "oklch(84% 0.016 164)",
+          "oklch(95% 0.008 164)"
+        ]
+      },
+      "spruce": {
+        "role": "primary",
+        "displayName": "Spruce",
+        "canonical": "#1b3831",
+        "tonalRamp": [
+          "oklch(15% 0.019 176)",
+          "oklch(27% 0.028 176)",
+          "oklch(38% 0.038 176)",
+          "oklch(50% 0.038 176)",
+          "oklch(61% 0.038 176)",
+          "oklch(73% 0.032 176)",
+          "oklch(84% 0.023 176)",
+          "oklch(95% 0.011 176)"
+        ]
+      },
+      "spruce-dark": {
+        "role": "primary",
+        "displayName": "Spruce dark",
+        "canonical": "#0d1814",
+        "tonalRamp": [
+          "oklch(15% 0.009 170)",
+          "oklch(27% 0.013 170)",
+          "oklch(38% 0.018 170)",
+          "oklch(50% 0.018 170)",
+          "oklch(61% 0.018 170)",
+          "oklch(73% 0.015 170)",
+          "oklch(84% 0.011 170)",
+          "oklch(95% 0.005 170)"
+        ]
+      },
+      "on-spruce": {
+        "role": "neutral",
+        "displayName": "On spruce",
+        "canonical": "#eaf3ed",
+        "tonalRamp": [
+          "oklch(15% 0.006 157)",
+          "oklch(27% 0.009 157)",
+          "oklch(38% 0.012 157)",
+          "oklch(50% 0.012 157)",
+          "oklch(61% 0.012 157)",
+          "oklch(73% 0.011 157)",
+          "oklch(84% 0.007 157)",
+          "oklch(95% 0.004 157)"
+        ]
+      },
+      "peach": {
+        "role": "secondary",
+        "displayName": "Peach",
+        "canonical": "#ffc192",
+        "tonalRamp": [
+          "oklch(15% 0.047 58)",
+          "oklch(27% 0.071 58)",
+          "oklch(38% 0.094 58)",
+          "oklch(50% 0.094 58)",
+          "oklch(61% 0.094 58)",
+          "oklch(73% 0.080 58)",
+          "oklch(84% 0.056 58)",
+          "oklch(95% 0.028 58)"
+        ]
+      },
+      "take-blue": {
+        "role": "secondary",
+        "displayName": "Take blue",
+        "canonical": "#8fb4e2",
+        "tonalRamp": [
+          "oklch(15% 0.039 254)",
+          "oklch(27% 0.058 254)",
+          "oklch(38% 0.078 254)",
+          "oklch(50% 0.078 254)",
+          "oklch(61% 0.078 254)",
+          "oklch(73% 0.066 254)",
+          "oklch(84% 0.047 254)",
+          "oklch(95% 0.023 254)"
+        ]
+      },
+      "on-take-blue": {
+        "role": "secondary",
+        "displayName": "On take blue",
+        "canonical": "#14281f",
+        "tonalRamp": [
+          "oklch(15% 0.016 164)",
+          "oklch(27% 0.024 164)",
+          "oklch(38% 0.031 164)",
+          "oklch(50% 0.031 164)",
+          "oklch(61% 0.031 164)",
+          "oklch(73% 0.027 164)",
+          "oklch(84% 0.019 164)",
+          "oklch(95% 0.009 164)"
+        ]
+      },
+      "activity-writing": {
+        "role": "tertiary",
+        "displayName": "Activity writing",
+        "canonical": "#78a2d7",
+        "tonalRamp": [
+          "oklch(15% 0.045 255)",
+          "oklch(27% 0.068 255)",
+          "oklch(38% 0.091 255)",
+          "oklch(50% 0.091 255)",
+          "oklch(61% 0.091 255)",
+          "oklch(73% 0.077 255)",
+          "oklch(84% 0.054 255)",
+          "oklch(95% 0.027 255)"
+        ]
+      },
+      "activity-walking": {
+        "role": "tertiary",
+        "displayName": "Activity walking",
+        "canonical": "#7c82e1",
+        "tonalRamp": [
+          "oklch(15% 0.070 279)",
+          "oklch(27% 0.106 279)",
+          "oklch(38% 0.141 279)",
+          "oklch(50% 0.141 279)",
+          "oklch(61% 0.141 279)",
+          "oklch(73% 0.120 279)",
+          "oklch(84% 0.084 279)",
+          "oklch(95% 0.042 279)"
+        ]
+      },
+      "activity-guitar": {
+        "role": "tertiary",
+        "displayName": "Activity guitar",
+        "canonical": "#48bba3",
+        "tonalRamp": [
+          "oklch(15% 0.055 177)",
+          "oklch(27% 0.082 177)",
+          "oklch(38% 0.110 177)",
+          "oklch(50% 0.110 177)",
+          "oklch(61% 0.110 177)",
+          "oklch(73% 0.093 177)",
+          "oklch(84% 0.066 177)",
+          "oklch(95% 0.033 177)"
+        ]
+      },
+      "activity-yoga": {
+        "role": "tertiary",
+        "displayName": "Activity yoga",
+        "canonical": "#a0dfff",
+        "tonalRamp": [
+          "oklch(15% 0.039 231)",
+          "oklch(27% 0.058 231)",
+          "oklch(38% 0.078 231)",
+          "oklch(50% 0.078 231)",
+          "oklch(61% 0.078 231)",
+          "oklch(73% 0.066 231)",
+          "oklch(84% 0.047 231)",
+          "oklch(95% 0.023 231)"
+        ]
+      },
+      "activity-reading-work": {
+        "role": "tertiary",
+        "displayName": "Activity reading work",
+        "canonical": "#f6927d",
+        "tonalRamp": [
+          "oklch(15% 0.063 33)",
+          "oklch(27% 0.094 33)",
+          "oklch(38% 0.125 33)",
+          "oklch(50% 0.125 33)",
+          "oklch(61% 0.125 33)",
+          "oklch(73% 0.107 33)",
+          "oklch(84% 0.075 33)",
+          "oklch(95% 0.038 33)"
+        ]
+      },
+      "activity-reading": {
+        "role": "tertiary",
+        "displayName": "Activity reading",
+        "canonical": "#ffc192",
+        "tonalRamp": [
+          "oklch(15% 0.050 58)",
+          "oklch(27% 0.074 58)",
+          "oklch(38% 0.099 58)",
+          "oklch(50% 0.099 58)",
+          "oklch(61% 0.099 58)",
+          "oklch(73% 0.084 58)",
+          "oklch(84% 0.060 58)",
+          "oklch(95% 0.030 58)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Opening headline."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "One per band."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Plan names, question topics, contact."
+      },
+      "lead": {
+        "displayName": "Lead",
+        "purpose": "Paragraph under a headline."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Notes and answers."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Navigation."
+      }
+    },
+    "shadows": [
+      {
+        "name": "rug",
+        "value": "drop-shadow(0 10px 10px rgba(var(--shade), .26))",
+        "purpose": "The rug (CSS filter)."
+      },
+      {
+        "name": "device",
+        "value": "0 22px 36px rgba(var(--shade), .34), 0 4px 10px rgba(var(--shade), .2)",
+        "purpose": "Framed screenshots, light mode."
+      },
+      {
+        "name": "device-dark",
+        "value": "0 0 0 1.5px #4a5a53, 0 22px 36px rgba(0, 0, 0, .5)",
+        "purpose": "Framed screenshots, dark mode."
+      },
+      {
+        "name": "card",
+        "value": "0 20px 36px rgba(0, 0, 0, .2)",
+        "purpose": "Shared Insights image."
+      },
+      {
+        "name": "menu",
+        "value": "0 14px 30px rgba(var(--shade), .28)",
+        "purpose": "Open language menu."
+      }
+    ],
+    "motion": [
+      {
+        "name": "weave",
+        "value": "1.2s cubic-bezier(.16, 1, .3, 1)",
+        "purpose": "The last part of the week is woven in on load. Off with reduced motion."
+      },
+      {
+        "name": "band-fade",
+        "value": "opacity .28s ease-out",
+        "purpose": "Fades bands of other activities."
+      },
+      {
+        "name": "chevron",
+        "value": "transform .18s ease-out",
+        "purpose": "Question opens or closes."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "offer-stacks",
+        "value": "1180px"
+      },
+      {
+        "name": "columns-stack",
+        "value": "1000px"
+      },
+      {
+        "name": "rug-hangs",
+        "value": "759px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Email Button",
+      "kind": "button",
+      "refersTo": "button",
+      "description": "Solid action button in the contact section.",
+      "html": "<a class=\"ds-button\" href=\"#\">Email support</a>",
+      "css": ".ds-button { display: inline-flex; align-items: center; box-sizing: border-box; min-height: 48px; padding: 10px 20px; border-radius: 7px; background: var(--ink, #16302a); color: var(--floor, #cddbd3); font: 18px/1.55 system-ui, -apple-system, sans-serif; font-weight: 600; text-decoration: none; } .ds-button:hover, .ds-button:active { text-decoration: underline; } .ds-button:focus-visible { outline: 3px solid var(--focus, #16302a); outline-offset: 3px; }"
+    },
+    {
+      "name": "Activity Button",
+      "kind": "chip",
+      "refersTo": "activity-button",
+      "description": "Shows one activity in the rug. The second one is pressed.",
+      "html": "<div class=\"ds-picks\"><button type=\"button\" class=\"ds-pick\" aria-pressed=\"false\"><span class=\"ds-dye ds-write\"></span><b>Writing</b> <span>15 hr 54 min</span></button><button type=\"button\" class=\"ds-pick\" aria-pressed=\"true\"><span class=\"ds-dye ds-read\"></span><b>Reading</b> <span>14 hr 15 min</span></button></div>",
+      "css": ".ds-picks { display: flex; flex-wrap: wrap; gap: 6px; } .ds-pick { display: flex; align-items: center; gap: 6px; min-height: 44px; padding: 8px 9px 8px 8px; border: 0; border-radius: 7px; background: var(--cloth, #f3f7f4); color: var(--ink, #16302a); font: 18px/1.55 system-ui, -apple-system, sans-serif; font-size: 16px; line-height: 1.2; font-variant-numeric: tabular-nums; cursor: pointer; } .ds-pick:hover, .ds-pick:active { box-shadow: inset 0 0 0 2px var(--line, rgba(22,48,42,.26)); } .ds-pick[aria-pressed=\"true\"] { background: var(--ink, #16302a); color: var(--floor, #cddbd3); } .ds-pick:focus-visible { outline: 3px solid var(--focus, #16302a); outline-offset: 3px; } .ds-dye { width: 20px; height: 20px; border-radius: 4px; } .ds-write { background: #78a2d7; } .ds-read { background: linear-gradient(90deg, #f6927d 50%, #ffc192 50%); }"
+    },
+    {
+      "name": "Language Menu",
+      "kind": "nav",
+      "refersTo": "language-menu",
+      "description": "Native disclosure in the top bar; works without scripts.",
+      "html": "<details class=\"ds-lang\" open><summary>English</summary><ul><li><a href=\"#\" aria-current=\"page\">English</a></li><li><a href=\"#\">Suomi</a></li></ul></details>",
+      "css": ".ds-lang { font: 18px/1.55 system-ui, -apple-system, sans-serif; color: var(--ink, #16302a); width: 190px; } .ds-lang summary { display: flex; align-items: center; min-height: 44px; font-size: 16px; font-weight: 500; cursor: pointer; list-style: none; } .ds-lang summary::-webkit-details-marker { display: none; } .ds-lang summary:hover { text-decoration: underline; } .ds-lang ul { margin: 4px 0 0; padding: 6px; list-style: none; background: var(--cloth, #f3f7f4); border-radius: 10px; box-shadow: 0 14px 30px rgba(var(--shade, 22, 48, 42), .28); } .ds-lang a { display: flex; align-items: center; min-height: 44px; box-sizing: border-box; padding: 6px 12px; border-radius: 6px; color: inherit; font-size: 17px; text-decoration: none; } .ds-lang a:hover, .ds-lang a:active { background: var(--floor, #cddbd3); } .ds-lang a[aria-current=\"page\"] { font-weight: 700; } .ds-lang summary:focus-visible { outline: 3px solid var(--focus, #16302a); outline-offset: 3px; } .ds-lang a:focus-visible { outline: 3px solid var(--focus, #16302a); outline-offset: -3px; }"
+    },
+    {
+      "name": "Gallery Steps",
+      "kind": "button",
+      "refersTo": "gallery-step",
+      "description": "Previous and next screenshot. The first is disabled at the start.",
+      "html": "<div class=\"ds-steps\"><button type=\"button\" class=\"ds-step\" aria-label=\"Previous screenshot\" disabled><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M15 5l-7 7 7 7\"/></svg></button><button type=\"button\" class=\"ds-step\" aria-label=\"Next screenshot\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M9 5l7 7-7 7\"/></svg></button></div>",
+      "css": ".ds-steps { display: flex; gap: 10px; } .ds-step { width: 48px; height: 48px; padding: 0; display: grid; place-items: center; border: 0; border-radius: 50%; background: var(--ink, #16302a); color: var(--floor, #cddbd3); cursor: pointer; } .ds-step svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; } .ds-step:disabled { background: none; color: var(--ink-2, #38534a); box-shadow: inset 0 0 0 1.5px var(--line, rgba(22,48,42,.26)); cursor: default; } .ds-step:focus-visible { outline: 3px solid var(--focus, #16302a); outline-offset: 3px; }"
+    },
+    {
+      "name": "Device Tabs",
+      "kind": "nav",
+      "description": "Switches the gallery between devices.",
+      "html": "<div class=\"ds-switch\" role=\"tablist\"><button type=\"button\" role=\"tab\" aria-selected=\"true\">iPhone</button><button type=\"button\" role=\"tab\" aria-selected=\"false\">iPad</button></div>",
+      "css": ".ds-switch { display: flex; gap: 24px; } .ds-switch button { min-height: 44px; padding: 8px 0 7px; border: 0; border-bottom: 3px solid transparent; background: none; color: var(--ink-2, #38534a); font: 18px/1.55 system-ui, -apple-system, sans-serif; font-weight: 600; cursor: pointer; } .ds-switch button:hover, .ds-switch button:active { color: var(--ink, #16302a); } .ds-switch button[aria-selected=\"true\"] { color: var(--ink, #16302a); border-color: currentColor; } .ds-switch button:focus-visible { outline: 3px solid var(--focus, #16302a); outline-offset: 3px; }"
+    },
+    {
+      "name": "Question",
+      "kind": "custom",
+      "description": "Native disclosure in a ruled column.",
+      "html": "<details class=\"ds-question\"><summary>How do I start tracking?</summary><p>On Today, select an activity and tap Start session.</p></details>",
+      "css": ".ds-question { font: 18px/1.55 system-ui, -apple-system, sans-serif; color: var(--ink, #16302a); border-top: 1px solid var(--line, rgba(22,48,42,.26)); border-bottom: 1px solid var(--line, rgba(22,48,42,.26)); } .ds-question summary { display: flex; justify-content: space-between; gap: 20px; padding: 17px 4px 17px 0; font-size: 19px; font-weight: 600; line-height: 1.35; letter-spacing: -.01em; cursor: pointer; list-style: none; } .ds-question summary::-webkit-details-marker { display: none; } .ds-question summary::after { content: \"\"; flex: none; width: 9px; height: 9px; margin-top: 6px; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: rotate(45deg); transition: transform .18s ease-out; } .ds-question[open] summary::after { transform: translateY(5px) rotate(-135deg); } .ds-question summary:hover, .ds-question summary:active { text-decoration: underline; text-decoration-thickness: 1px; } .ds-question p { margin: 0; padding-bottom: 20px; max-width: 42em; } .ds-question summary:focus-visible { outline: 3px solid var(--focus, #16302a); outline-offset: 3px; } @media (prefers-reduced-motion: reduce) { .ds-question summary::after { transition: none; } }"
+    },
+    {
+      "name": "Premium Tag",
+      "kind": "chip",
+      "description": "Follows the name of a paid feature.",
+      "html": "<strong class=\"ds-feature\">Session reminders <span class=\"ds-premium\">Premium</span></strong>",
+      "css": ".ds-feature { font: 18px/1.55 system-ui, -apple-system, sans-serif; font-size: 19px; font-weight: 700; color: var(--ink, #16302a); } .ds-premium { margin-left: 4px; padding: 1px 6px; border: 1px solid currentColor; border-radius: 4px; font-size: 14px; font-weight: 600; white-space: nowrap; }"
+    },
+    {
+      "name": "Rug Bands",
+      "kind": "custom",
+      "description": "Flat stand-in for the woven image: bands sized by minutes, cotton between days. The site uses the generated WebP.",
+      "html": "<div class=\"ds-rug\" role=\"img\" aria-label=\"Woven week\"><i style=\"flex:60;background:#f4f3ee\"></i><i style=\"flex:80;background:#6e72da\"></i><i style=\"flex:40;background:#8fd6fb\"></i><i style=\"flex:45;background:#ffb57a\"></i><i style=\"flex:40;background:#5f8fd0\"></i><i style=\"flex:65;background:#36ae95\"></i><i style=\"flex:35;background:#ffb57a\"></i><i style=\"flex:34;background:#f4f3ee\"></i><i style=\"flex:35;background:#6e72da\"></i><i style=\"flex:115;background:#5f8fd0\"></i><i style=\"flex:45;background:#f2826b\"></i></div>",
+      "css": ".ds-rug { display: flex; height: 160px; filter: drop-shadow(0 10px 10px rgba(var(--shade, 22, 48, 42), .26)); } .ds-rug i { display: block; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "A woven week",
+    "overview": "A tracked week is a Finnish rag rug on a painted floor. Every band is one session, as wide as its minutes. Undyed cotton separates the days, and loose warp threads run on where the week ends.\n\nThe page around the rug is plain: a pale green floor, deep spruce text, and sections that are broad flat bands across the page. Color comes from the app, and real app screens sit directly on the bands. In dark mode the floor turns deep green; the rug, screenshots, and colored bands stay the same.\n\nOne stylesheet, `assets/site.css`, serves the five language pages and `privacy.html`. There is no build step.",
+    "keyCharacteristics": [
+      "One woven image made from real sample data, not decoration.",
+      "Full-width color bands instead of card grids.",
+      "The visitor's system font, large and tight in headings.",
+      "Light and dark follow the system setting."
+    ],
+    "rules": [
+      {
+        "name": "The App Colors Rule",
+        "body": "Band colors come from the app's activity colors. If the app changes one, update the swatch in `site.css` and the dye in `weave-rug.mjs`, then weave again. Do not invent new accents.",
+        "section": "colors"
+      },
+      {
+        "name": "The 4.5 Rule",
+        "body": "Text contrast is at least 4.5:1 in light and dark. The lowest pair now is second ink on floor in light mode, 5.9:1. A band with fixed colors also sets its own `--focus`.",
+        "section": "colors"
+      },
+      {
+        "name": "The System Font Rule",
+        "body": "System font only. No font files, no `@font-face`, no named webfonts.",
+        "section": "typography"
+      },
+      {
+        "name": "The One Motion Rule",
+        "body": "The page has one motion moment: the last part of the week is woven in on load (1.2s, `cubic-bezier(.16, 1, .3, 1)`). It is off with reduced motion. The only other transitions are state feedback, the band fade (.28s) and the question chevron (.18s), and reduced motion turns those off too.",
+        "section": "motion"
+      }
+    ],
+    "dos": [
+      "Do change all five language pages together, with the same structure, section IDs, and localized screenshots.",
+      "Do check light and dark after any color change, and keep text at 4.5:1 or better.",
+      "Do keep the rug true to the data: one band per session, width from its minutes.",
+      "Do use real app captures, and recheck `.crop` numbers whenever they change.",
+      "Do add new sections as full-width bands using the existing margins, gaps, and colors.",
+      "Do put new motion behind `prefers-reduced-motion`."
+    ],
+    "donts": [
+      "Don't make third-party requests: no external fonts, scripts, styles, images, or analytics.",
+      "Don't add font files.",
+      "Don't add a second entrance or scroll animation.",
+      "Don't edit files in `assets/rug/` by hand; change the data or the script and weave again.",
+      "Don't put section content in grids of icon cards.",
+      "Don't use the rug texture as general decoration. It appears at the opening and as the footer hem."
+    ]
+  },
+  "designMdFingerprint": {
+    "algorithm": "sha256",
+    "normalization": "lf-v1",
+    "digest": "b935b32e8a3f24359af02ab4feda25774f3658321e908f8907c382d04cdf3720"
+  }
+}

@@ -70,190 +70,261 @@
 </head>
 <body>
 
-<header class="hero">
-  <div class="wrap topbar">
-    <nav class="sections" aria-label="Tällä sivulla">
-      <a href="#screenshots">Kuvat</a>
-      <a href="#faq">Kysymykset</a>
-      <a href="#contact">Tuki</a>
-    </nav>
-    <details class="lang">
-      <summary aria-label="Kieli: suomi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span>Suomi</span></summary>
-      <ul>
-        <li><a href="../" hreflang="en" lang="en">English</a></li>
-        <li><a href="./" hreflang="fi" lang="fi" aria-current="page">Suomi</a></li>
-        <li><a href="../sv/" hreflang="sv" lang="sv">Svenska</a></li>
-        <li><a href="../de/" hreflang="de" lang="de">Deutsch</a></li>
-        <li><a href="../es/" hreflang="es" lang="es">Español</a></li>
-      </ul>
-    </details>
-  </div>
-  <div class="wrap hero-main">
-    <img class="app-icon" src="../images/app-icon.png" alt="AikaTrailin kuvake" width="120" height="120">
-    <div class="intro">
-      <h1>AikaTrail: ajanseuranta</h1>
-      <p class="sub">Seuraa aikaasi ilmaiseksi ja yksityisesti ilman verkkoyhteyttä iPhonella, iPhone&nbsp;Duolla ja iPadilla.<br>Kokeile Premiumia ilmaiseksi 30 päivää. Kertaosto ilman tilausta.</p>
-      <a class="store" href="https://apps.apple.com/app/id6830088450"><img src="../images/app-store-badge-fi.svg" alt="Lataa App Storesta" width="179" height="50"></a>
-    </div>
-    <div class="hero-shot" aria-hidden="true"><span class="device phone"><img src="../images/iphone-18-pro-max-fi-01-today.jpg" alt="" width="644" height="1400" decoding="async"></span></div>
-  </div>
+<header class="top">
+  <a class="brand" href="./" aria-current="page"><img src="../images/app-icon.png" alt="" width="36" height="36"><span>AikaTrail: ajanseuranta</span></a>
+  <nav class="sections" aria-label="Tällä sivulla">
+  <a href="#screenshots">Kuvat</a>
+  <a href="#faq">Kysymykset</a>
+  <a href="#contact">Tuki</a>
+  </nav>
+  <details class="lang">
+    <summary aria-label="Kieli: suomi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span>Suomi</span></summary>
+    <ul>
+      <li><a href="../" hreflang="en" lang="en">English</a></li>
+      <li><a href="./" hreflang="fi" lang="fi" aria-current="page">Suomi</a></li>
+      <li><a href="../sv/" hreflang="sv" lang="sv">Svenska</a></li>
+      <li><a href="../de/" hreflang="de" lang="de">Deutsch</a></li>
+      <li><a href="../es/" hreflang="es" lang="es">Español</a></li>
+    </ul>
+  </details>
 </header>
 
 <main>
-  <section id="features">
-    <div class="wrap">
-      <h2>Miksi AikaTrail?</h2>
-      <div class="features">
-        <article class="feature">
-          <div class="head"><div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5M9 2h6"/></svg></div><h3>Helppokäyttöinen</h3></div>
-          <p>Valitse tekeminen ja napauta <strong>Aloita jakso</strong>. Pidä tauko, jatka tai lopeta yhdellä napautuksella.</p>
-        </article>
-        <article class="feature">
-          <div class="head"><div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14"/></svg></div><h3>Pelkistetty</h3></div>
-          <p>Ei tiliä, ei mainoksia, ei turhaa.</p>
-        </article>
-        <article class="feature">
-          <div class="head"><div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12V4a1 1 0 0 1 1-1h8l9 9-9 9-9-9z"/><circle cx="8" cy="8" r="1.5"/></svg></div><h3>Tunnisteet ja ryhmät</h3></div>
-          <p>Näe aika tekemisittäin tai tunnisteittain ja samannimisten tekemisten yhteisaika.</p>
-        </article>
-        <article class="feature">
-          <div class="head"><div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></div><h3>Tilastot</h3></div>
-          <p>Päivän ja viikon tilastot ovat ilmaisia, ja voit <a href="#share-insights">jakaa ne kuvana</a>. Premiumilla saat pidemmät aikavälit ja suodattimet. Valvotko yli puolenyön? <a href="#day-start">Aloita päiväsi myöhemmin</a>.</p>
-        </article>
-        <article class="feature">
-          <div class="head"><div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a5 5 0 0 0-5 5v4l-2 3.5h14L17 12V8a5 5 0 0 0-5-5z"/><path d="M10 19.5a2 2 0 0 0 4 0"/></svg></div><h3>Jaksomuistutukset (Premium)</h3></div>
-          <p>Saat muistutuksen, kun tehtyä aikaa on kertynyt valitsemasi määrä.</p>
-        </article>
-        <article class="feature">
-          <div class="head"><div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg></div><h3>Vienti ja varmuuskopiointi</h3></div>
-          <p>Vie tiedot JSON-muodossa, varmuuskopioi ja palauta ilmaiseksi. Premiumilla voit viedä valitsemasi aikavälin CSV-muodossa.</p>
-        </article>
-        <article class="feature">
-          <div class="head"><div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></div><h3>Tietosi pysyvät laitteellasi</h3></div>
-          <p>Seuraa aikaa ilman verkkoyhteyttä. Ei tiliä, mainoksia eikä automaattista tietojen lähetystä.</p>
-        </article>
-        <article class="feature">
-          <div class="head"><div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="2" y="5" width="8" height="15" rx="2"/><rect x="12" y="3" width="10" height="17" rx="2"/></svg></div><h3>Jokaiselle näytölle</h3></div>
-          <p>Suunniteltu iPhonelle, iPhone Duolle ja iPadille.</p>
-        </article>
+  <section class="opening">
+    <div class="pitch">
+      <h1>Näe, mihin<br>aikasi kuluu</h1>
+      <div class="offer">
+        <p>Valitse tekeminen ja aloita. AikaTrail seuraa aikaasi yksityisesti ja ilman verkkoyhteyttä iPhonella, iPhone&nbsp;Duolla ja iPadilla.</p>
+        <a class="store" href="https://apps.apple.com/app/id6830088450"><img src="../images/app-store-badge-fi.svg" alt="Lataa App Storesta" width="179" height="50"></a>
+        <p class="price">Perusseuranta on ilmaista. Premium on kertaosto, ja voit kokeilla sitä ilmaiseksi 30 päivää.</p>
       </div>
+    </div>
+
+    <!-- The week in this page's own screenshots, woven by tools/weave-rug.mjs. Each <i> covers one session's
+         band (start and size in percent), so choosing an activity can fade the others. -->
+    <div class="week">
+      <div class="loom">
+        <div class="rug" id="rug">
+          <picture>
+            <source media="(max-width: 759px)" srcset="../assets/rug/week-fi-tall.webp" width="480" height="1500">
+            <img src="../assets/rug/week-fi-2720.webp" srcset="../assets/rug/week-fi-1360.webp 1360w, ../assets/rug/week-fi-2720.webp 2720w" sizes="80vw" alt="Kudottu matto, jossa on värillinen raita jokaiselle esimerkkiviikon jaksolle" width="2720" height="720" fetchpriority="high">
+          </picture>
+          <div class="bands" aria-hidden="true"><i class="walk" style="--s:2.058%;--w:1.2%"></i><i class="write" style="--s:3.258%;--w:3.944%"></i><i class="read-work" style="--s:7.202%;--w:1.543%"></i><i class="write" style="--s:8.745%;--w:2.915%"></i><i class="read-work" style="--s:11.66%;--w:1.2%"></i><i class="yoga" style="--s:12.86%;--w:1.372%"></i><i class="guitar" style="--s:14.232%;--w:1.715%"></i><i class="read" style="--s:15.947%;--w:1.543%"></i><i class="walk" style="--s:18.656%;--w:0.686%"></i><i class="write" style="--s:19.342%;--w:3.772%"></i><i class="read-work" style="--s:23.114%;--w:2.058%"></i><i class="read-work" style="--s:25.171%;--w:1.886%"></i><i class="yoga" style="--s:27.058%;--w:0.857%"></i><i class="guitar" style="--s:27.915%;--w:0.857%"></i><i class="read" style="--s:28.772%;--w:1.372%"></i><i class="walk" style="--s:31.31%;--w:1.543%"></i><i class="write" style="--s:32.853%;--w:3.601%"></i><i class="read-work" style="--s:36.454%;--w:1.372%"></i><i class="write" style="--s:37.826%;--w:2.743%"></i><i class="read-work" style="--s:40.569%;--w:1.543%"></i><i class="yoga" style="--s:42.112%;--w:1.372%"></i><i class="guitar" style="--s:43.484%;--w:1.2%"></i><i class="read" style="--s:44.684%;--w:1.029%"></i><i class="walk" style="--s:46.879%;--w:1.715%"></i><i class="write" style="--s:48.594%;--w:3.429%"></i><i class="read-work" style="--s:52.023%;--w:1.543%"></i><i class="write" style="--s:53.567%;--w:3.086%"></i><i class="read-work" style="--s:56.653%;--w:1.372%"></i><i class="yoga" style="--s:58.025%;--w:0.686%"></i><i class="guitar" style="--s:58.711%;--w:0.857%"></i><i class="read" style="--s:59.568%;--w:1.543%"></i><i class="walk" style="--s:62.277%;--w:1.372%"></i><i class="write" style="--s:63.649%;--w:3.601%"></i><i class="read-work" style="--s:67.25%;--w:1.543%"></i><i class="write" style="--s:68.793%;--w:2.881%"></i><i class="read-work" style="--s:71.674%;--w:1.372%"></i><i class="yoga" style="--s:73.045%;--w:0.514%"></i><i class="guitar" style="--s:73.56%;--w:1.372%"></i><i class="read" style="--s:74.931%;--w:1.715%"></i><i class="walk" style="--s:77.812%;--w:2.058%"></i><i class="yoga" style="--s:79.87%;--w:1.543%"></i><i class="read" style="--s:81.413%;--w:2.401%"></i><i class="write" style="--s:83.813%;--w:1.372%"></i><i class="guitar" style="--s:85.185%;--w:1.2%"></i><i class="read" style="--s:86.385%;--w:1.543%"></i><i class="walk" style="--s:89.095%;--w:2.16%"></i><i class="yoga" style="--s:91.255%;--w:0.857%"></i><i class="write" style="--s:92.112%;--w:1.715%"></i><i class="guitar" style="--s:93.827%;--w:2.058%"></i><i class="read" style="--s:95.885%;--w:2.058%"></i></div>
+        </div>
+        <ol class="days" aria-hidden="true"><li style="--s:2.058%">ma 7.</li><li style="--s:18.656%">ti 8.</li><li style="--s:31.31%">ke 9.</li><li style="--s:46.879%">to 10.</li><li style="--s:62.277%">pe 11.</li><li style="--s:77.812%">la 12.</li><li style="--s:89.095%">su 13.</li></ol>
+      </div>
+      <div class="legend">
+        <div class="picks" id="picks" role="group" aria-label="Näytä yksi tekeminen">
+          <button type="button" aria-pressed="false" data-activity="write" data-share="Kirjoittaminen: 37 % seuratusta ajasta"><span class="dye write"></span><b>Kirjoittaminen</b> <span>16 h 4 min</span></button>
+          <button type="button" aria-pressed="false" data-activity="read" data-share="Lukeminen: 32 % seuratusta ajasta"><span class="dye read"></span><b>Lukeminen</b> <span>13 h 55 min</span></button>
+          <button type="button" aria-pressed="false" data-activity="walk" data-share="Kävely: 12 % seuratusta ajasta"><span class="dye walk"></span><b>Kävely</b> <span>5 h 13 min</span></button>
+          <button type="button" aria-pressed="false" data-activity="guitar" data-share="Kitara: 11 % seuratusta ajasta"><span class="dye guitar"></span><b>Kitara</b> <span>4 h 30 min</span></button>
+          <button type="button" aria-pressed="false" data-activity="yoga" data-share="Jooga: 8 % seuratusta ajasta"><span class="dye yoga"></span><b>Jooga</b> <span>3 h 30 min</span></button>
+        </div>
+        <p class="note" id="week-note" aria-live="polite">Esimerkkiviikko: 50 jaksoa, 43 h 12 min. Jokainen raita on yksi jakso. Mitä pidempi jakso, sitä leveämpi raita. Valitse tekeminen, niin näet vain sen jaksot.</p>
+      </div>
+      <div class="hero-phone"><span class="device phone"><img src="../images/iphone-18-pro-max-fi-03-week.jpg" srcset="../images/iphone-18-pro-max-fi-03-week.jpg 644w, ../images/full/iphone-18-pro-max-fi-03-week.jpg 1320w" sizes="300px" alt="iPhonen Tilastot-näkymä: sama viikko tekemisittäin ja päivittäin" width="644" height="1400" decoding="async"></span></div>
     </div>
   </section>
 
-  <section id="screenshots" aria-labelledby="shots-title">
-    <div class="wrap">
-      <div class="section-head">
+  <div id="features">
+    <section class="band track">
+      <span class="crop timer" style="--x: 92; --y: 400; --w: 1136; --h: 806"><img src="../images/iphone-18-pro-max-fi-01-today.jpg" srcset="../images/iphone-18-pro-max-fi-01-today.jpg 644w, ../images/full/iphone-18-pro-max-fi-01-today.jpg 1320w" sizes="(max-width: 520px) 100vw, 480px" alt="Tänään-näkymä: Lukeminen on käynnissä, 27 minuuttia, painikkeet Tauko ja Lopeta jakso" width="644" height="1400" decoding="async" loading="lazy"></span>
+      <div class="copy">
+        <h2>Helppoa ajanseurantaa</h2>
+        <p class="lead">Valitse tekeminen ja napauta <strong>Aloita jakso</strong>. Pidä tauko, jatka tai lopeta yhdellä napautuksella. Taukoja ei lasketa seurattuun aikaan.</p>
+        <dl class="notes">
+          <div><dt>Unohditko aloittaa?</dt><dd>Lisää jakso jälkikäteen Jaksot-välilehdellä. Unohditko lopettaa? Korjaa päättymisaika.</dd></div>
+          <div><dt>Jaksomuistutukset <span class="premium">Premium</span></dt><dd>Saat muistutuksen, kun tehtyä aikaa on kertynyt valitsemasi määrä.</dd></div>
+          <div><dt>Lukitusnäytöllä <span class="premium">Premium</span></dt><dd>iPhonessa Live Activity näyttää ajanoton lukitusnäytöllä ja tuetuissa malleissa myös Dynamic Islandissa.</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="band rhythm">
+      <div class="copy">
+        <h2>Löydä rytmisi</h2>
+        <p class="lead">Katso, miten aikasi jakautui päivän aikana. Jokainen jakso näkyy aikajanalla omalla paikallaan, ja tauot näkyvät aukkoina.</p>
+      </div>
+      <span class="crop timeline" style="--x: 82; --y: 1798; --w: 1156; --h: 396"><img src="../images/iphone-18-pro-max-fi-06-day.jpg" srcset="../images/iphone-18-pro-max-fi-06-day.jpg 644w, ../images/full/iphone-18-pro-max-fi-06-day.jpg 1320w" sizes="(max-width: 1100px) 100vw, 760px" alt="Oma rytmisi Tilastoissa: päivän jaksot värillisinä palkkeina aikajanalla" width="644" height="1400" decoding="async" loading="lazy"></span>
+      <dl class="notes across">
+        <div><dt>Päivä ja viikko ilmaiseksi</dt><dd>Erittele aikasi tekemisen tai tunnisteen mukaan. Premium lisää kuukauden, vuoden ja koko ajan tilastot sekä suodattimet.</dd></div>
+        <div><dt>Sama nimi, eri tunnisteet</dt><dd>Työhön liittyvällä ja omaksi iloksi lukemisella voi olla sama nimi. <a href="#tags">Tarkastele niitä yhdessä tai erikseen</a>.</dd></div>
+        <div><dt>Valvotko yli puolenyön?</dt><dd>Valitse <a href="#day-start">Päivä alkaa</a> -asetuksessa kellonaika väliltä 0.00–11.59. Sitä aiemmin seurattu aika lasketaan edelliseen päivään.</dd></div>
+      </dl>
+    </section>
+
+    <section class="band take">
+      <div class="copy">
+        <h2>Ota tietosi mukaan</h2>
+        <dl class="notes">
+          <div><dt>Jaa</dt><dd>Tee päivästäsi tai viikostasi <a href="#share-insights">jaettava kuva</a> pysty-, tarina- tai neliömuodossa. Kuva luodaan laitteellasi, ja siinä on AikaTrailin vesileima.</dd></div>
+          <div><dt>Vie</dt><dd><a href="#export">Vie</a> kaikki päättyneet jaksot ilmaiseksi JSON-muodossa. Premiumilla voit viedä valitsemasi aikavälin CSV-muodossa.</dd></div>
+          <div><dt>Varmuuskopioi</dt><dd>Tallenna <a href="#backup">varmuuskopio</a> Tiedostot-appiin ja palauta se tälle tai toiselle laitteelle. Tietoja ei synkronoida laitteiden välillä.</dd></div>
+        </dl>
+      </div>
+      <span class="crop card" style="--x: 62; --y: 514; --w: 1196; --h: 1496"><img src="../images/iphone-18-pro-max-fi-09-share.jpg" srcset="../images/iphone-18-pro-max-fi-09-share.jpg 644w, ../images/full/iphone-18-pro-max-fi-09-share.jpg 1320w" sizes="(max-width: 759px) 90vw, 480px" alt="Jaa tilastot -toiminnolla tehty kuva: viikon kokonaisaika ja erittely tekemisittäin" width="644" height="1400" decoding="async" loading="lazy"></span>
+    </section>
+
+    <section class="band private">
+      <h2>Aikasi pysyy omanasi</h2>
+      <div>
+        <p class="lead">Ei tiliä, ei mainoksia, ei analytiikkaa. Historiasi pysyy laitteellasi, ellet itse jaa, vie tai varmuuskopioi sitä, eikä sitä lähetetä kehittäjälle.</p>
+        <p><a href="../privacy.html" hreflang="en">Lue tietosuojakäytäntö (englanniksi)</a></p>
+      </div>
+    </section>
+  </div>
+
+  <section class="band plans">
+    <h2>Ilmainen ja Premium</h2>
+    <div class="plan"><h3>Aina ilmaista</h3>
+      <ul>
+        <li>Ajanseuranta</li>
+        <li>Tekemiset, tunnisteet ja ryhmät</li>
+        <li>Jaksot, kalenteri, haku ja suodattimet</li>
+        <li>Päivän ja viikon tilastot, myös kuvina</li>
+        <li>JSON-vienti</li>
+        <li>Varmuuskopiointi ja palautus</li>
+        <li>Oma päivän alkamisaika</li>
+      </ul>
+    </div>
+    <div class="plan"><h3>Premium</h3>
+      <ul>
+        <li>Kuukauden, vuoden ja koko ajan tilastot</li>
+        <li>Tilastojen suodattimet</li>
+        <li>Pidempien aikavälien ja suodatettujen näkymien jakaminen</li>
+        <li>Valitsemasi aikavälin CSV-vienti</li>
+        <li>Jaksomuistutukset</li>
+        <li>Live Activity ja Dynamic Island iPhonessa</li>
+      </ul>
+    </div>
+    <div class="terms">
+      <p>Kokeile Premiumia ilmaiseksi 30 päivää. Kun kokeilu päättyy, sinulta ei veloiteta mitään, ja tietosi ja asetuksesi säilyvät. Kertaostolla saat Premiumin pysyvästi, ja voit jakaa sen Perhejaolla. Ei tilausta.</p>
+      <p>Ostitko AikaTrailin ennen kuin siitä tuli ilmainen? <a href="#restore-purchases">Premium on jo sinun</a>.</p>
+    </div>
+  </section>
+
+  <section class="band gallery" id="screenshots" aria-labelledby="shots-title">
+    <div class="gallery-head">
       <h2 id="shots-title">Näin AikaTrail toimii eri laitteilla</h2>
       <div class="switch" role="tablist" aria-label="Laite">
         <button role="tab" id="tab-iphone" aria-controls="viewer" aria-selected="true">iPhone</button>
         <button role="tab" id="tab-duo" aria-controls="viewer" aria-selected="false" tabindex="-1">iPhone Duo</button>
         <button role="tab" id="tab-ipad" aria-controls="viewer" aria-selected="false" tabindex="-1">iPad</button>
       </div>
-      </div>
     </div>
     <div class="viewer" id="viewer" role="tabpanel" aria-labelledby="tab-iphone" data-set="iphone">
-      <div class="stage-row">
-        <button type="button" class="nav" id="prev" aria-label="Edellinen kuva">&#8249;</button>
-        <div class="stage"><button type="button" class="zoom" id="zoom" aria-label="Suurenna kuva. Kuvakaappaus AikaTrailista (iPhone). Helppoa ajanseurantaa. Valitse tekeminen. Aloita seuranta."><span class="device phone" id="device"><img id="shot" src="../images/iphone-18-pro-max-fi-01-today.jpg" alt="Kuvakaappaus AikaTrailista (iPhone). Helppoa ajanseurantaa. Valitse tekeminen. Aloita seuranta." decoding="async"></span></button></div>
-        <button type="button" class="nav" id="next" aria-label="Seuraava kuva">&#8250;</button>
+      <div class="stage"><button type="button" class="zoom" id="zoom" aria-label="Suurenna kuva. Kuvakaappaus AikaTrailista (iPhone). Helppoa ajanseurantaa. Valitse tekeminen. Aloita seuranta."><span class="device phone" id="device"><img id="shot" src="../images/iphone-18-pro-max-fi-01-today.jpg" alt="Kuvakaappaus AikaTrailista (iPhone). Helppoa ajanseurantaa. Valitse tekeminen. Aloita seuranta." decoding="async"></span></button></div>
+      <div class="side">
+        <p class="caption" aria-live="polite"><strong id="cap-title">Helppoa ajanseurantaa.</strong><span id="cap-sub">Valitse tekeminen. Aloita seuranta.</span><span class="count" id="cap-count">1/9</span></p>
+        <div class="steps">
+          <button type="button" class="nav" id="prev" aria-label="Edellinen kuva"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+          <button type="button" class="nav" id="next" aria-label="Seuraava kuva"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+        </div>
+        <div class="thumbs" id="thumbs" role="group" aria-label="Kuvat"></div>
       </div>
-      <p class="caption" aria-live="polite"><strong id="cap-title">Helppoa ajanseurantaa.</strong><span id="cap-sub">Valitse tekeminen. Aloita seuranta.</span><span class="count" id="cap-count">1/9</span></p>
-      <div class="thumbs" id="thumbs" role="group" aria-label="Kuvat"></div>
     </div>
   </section>
 
   <dialog class="lightbox" id="lightbox" aria-label="Kuva">
     <div class="device phone" id="lb-device"><img id="lb-img" alt=""></div>
     <p class="lb-caption" id="lb-caption" aria-live="polite"></p>
-    <button type="button" class="lb-btn lb-close" id="lb-close" aria-label="Sulje">&#10005;</button>
-    <button type="button" class="lb-btn lb-prev" id="lb-prev" aria-label="Edellinen kuva">&#8249;</button>
-    <button type="button" class="lb-btn lb-next" id="lb-next" aria-label="Seuraava kuva">&#8250;</button>
+    <button type="button" class="lb-btn lb-close" id="lb-close" aria-label="Sulje"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    <button type="button" class="lb-btn lb-prev" id="lb-prev" aria-label="Edellinen kuva"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <button type="button" class="lb-btn lb-next" id="lb-next" aria-label="Seuraava kuva"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
   </dialog>
 
-  <section id="faq">
-    <div class="wrap">
-      <h2>Kysymyksiä ja vastauksia</h2>
-      <div class="faq-cols">
-        <div>
-      <details id="premium">
-        <summary>Mikä on ilmaista ja mitä Premium sisältää?</summary>
-        <p>Seuraa aikaa, järjestä tekemisiä ja tunnisteita, hae ja suodata jaksoja sekä katso päivän ja viikon tilastot ja jaa ne kuvana. Myös JSON-vienti, varmuuskopiointi, palautus ja Päivä alkaa -asetus ovat aina ilmaisia.</p>
-        <p>Premium lisää kuukauden, vuoden ja koko ajan tilastot, tilastojen suodattimet, CSV-viennin ja jaksomuistutukset. iPhonessa Live Activity näyttää ajanoton lukitusnäytöllä ja tuetuissa malleissa myös Dynamic Islandissa.</p>
-      </details>
-      <details>
-        <summary>Miten 30 päivän kokeilu toimii?</summary>
-        <p id="trial">Voit aloittaa maksuttoman kokeilun kohdasta <strong>Asetukset › Premium</strong>. Kun 30 päivää on kulunut, palaat automaattisesti ilmaisversioon. Sinulta ei veloiteta mitään, ja tietosi ja asetuksesi säilyvät. Kertaostolla saat Premiumin pysyvästi käyttöösi. Voit jakaa sen Perhejaolla. Näet paikallisen hinnan App Storessa.</p>
-      </details>
-      <details id="restore-purchases">
-        <summary>Ostin jo AikaTrailin. Pitääkö minun maksaa uudelleen?</summary>
-        <p>Et. Jos ostit AikaTrailin ennen kuin siitä tuli ilmainen, Premium kuuluu sinulle pysyvästi ilman lisämaksua. Jos se ei näy, valitse <strong>Asetukset › Premium › Palauta ostot</strong> tai <a href="#contact">ota yhteyttä tukeen</a>.</p>
-      </details>
-      <details id="data">
-        <summary>Mihin tietoni tallennetaan? Tarvitsenko tilin?</summary>
-        <p>AikaTrail tallentaa seurantatietosi laitteellesi eikä lähetä niitä kehittäjälle. Ajanseuranta toimii ilman verkkoyhteyttä tai tiliä. Kokeilu ja ostot hoituvat App Storen kautta. Jos varmuuskopioit laitteesi iCloudiin tai tietokoneelle, varmuuskopio voi sisältää myös apin tietoja. Voit myös itse varmuuskopioida, palauttaa, viedä tai jakaa tietosi. Lue lisää <a href="../privacy.html" hreflang="en">tietosuojakäytännöstä</a> (englanniksi).</p>
-      </details>
-      <details id="start">
-        <summary>Miten aloitan seurannan?</summary>
-        <p>Lisää tekeminen Tänään-näkymään ja anna sille nimi. Halutessasi voit lisätä tunnisteita sekä valita kuvakkeen ja värin. Valitse tekeminen ja napauta <strong>Aloita jakso</strong>. Pidä tauko napauttamalla <strong>Tauko</strong> ja jatka napauttamalla <strong>Jatka</strong>. Taukoja ei lasketa. Lopeta käynnissä oleva jakso ennen kuin vaihdat tekemistä. Unohditko aloittaa jakson? Lisää se käsin Jaksot-välilehdellä napauttamalla <strong>+</strong> (iPadilla ja avatulla iPhone Duolla <strong>Lisää jakso</strong> kalenterin alla).</p>
-      </details>
-      <details id="tags">
-        <summary>Miten tunnisteet ja tekemisten ryhmät toimivat?</summary>
-        <p>Tunnisteet ovat valinnaisia merkintöjä, kuten Opiskelu tai Työ. Usealla tekemisellä voi olla sama nimi, kun niiden tunnisteet eroavat, esimerkiksi Lukeminen, Lukeminen (Opiskelu) ja Lukeminen (Työ). Tilastoissa näet, paljonko aikaa kuhunkin tekemiseen tai tunnisteeseen kului, ja samannimisten tekemisten yhteisajan. Premiumilla voit rajata näkymän valitsemiisi tekemisiin ja tunnisteisiin: mukaan tulevat jaksot, joilla on kaikki valitut tunnisteet ja jotka kuuluvat johonkin valituista tekemisistä, jos valitsit tekemisiä. Premiumilla voit myös valita kaikki ryhmässä näkyvät tekemiset kerralla napauttamalla Tilastoissa ryhmän kuvaketta tai nimeä. Jaksot-välilehdellä sama suodatin on ilmainen, ja sen haulla löydät jaksot tekemisen tai tunnisteen nimellä.</p>
-      </details>
-      <details id="share-insights">
-        <summary>Voinko jakaa tilastoni kuvana?</summary>
-        <p>Kyllä. Napauta Tilastoissa <strong>Jaa tilastot</strong> ja valitse yleiskatsaus tai erittely. Jos näkymässä on vain yksi tekeminen, voit nostaa sen esiin. Valitse muodoksi pystykuva, tarina tai neliö ja taustaksi Klassinen, Valkoinen tai Keskiyö. Päätä myös, näkyvätkö kuvassa päivämäärät, tunnisteet ja lisätilastot. Kuva luodaan laitteellasi, ja näet esikatselun ennen jakamista. Jokaisessa kuvassa on AikaTrailin vesileima. Päivän ja viikon tilastojen jakaminen on ilmaista. Premiumilla voit jakaa myös kuukauden, vuoden ja koko ajan tilastot sekä suodatetut näkymät.</p>
-      </details>
-        </div>
-        <div>
-      <details id="export">
-        <summary>Miten vien tietoni?</summary>
-        <p>Napauta Tilastoissa <strong>Vie tiedot</strong>. Valitse JSON, niin voit viedä kaikki päättyneet jaksot ilmaiseksi tekemisten nimineen, tunnisteineen ja taukoineen. Premiumilla voit valita CSV-muodon. Valitse alku- ja loppupäivä ja jaa tai tallenna CSV-tiedosto. Valitse paikallinen aika tai UTC-aika. Voit koota tunnisteet yhteen sarakkeeseen tai antaa jokaiselle oman sarakkeen. Jakso voi olla yhdellä rivillä tai jaettuna taukojen kohdalta usealle riville. Tiedoston voi avata Numbersissa, Excelissä tai Google Sheetsissä. CSV-tiedoston kiinteät sarakeotsikot ovat englanniksi kaikilla apin kielillä, mutta tekemisten ja tunnisteiden nimiä ei käännetä.</p>
-      </details>
-      <details id="backup">
-        <summary>Miten varmuuskopioin ja palautan tietoni?</summary>
-        <p>Valitse <strong>Asetukset › Tiedot › Varmuuskopioi tiedot</strong>, niin tallennat Tiedostot-appiin kopion tekemisistä, tunnisteista ja jaksoista sekä <strong>Päivä alkaa</strong>&nbsp;- ja <strong>Jaksomuistutukset</strong>-asetuksista. Käynnissä oleva jakso ei tallennu varmuuskopioon. Voit tuoda kopion takaisin tälle tai toiselle laitteelle, esimerkiksi apin uudelleenasennuksen tai puhelimen vaihdon jälkeen, kohdasta <strong>Asetukset › Tiedot › Palauta varmuuskopiosta</strong>. Ennen tietojen korvaamista näet, mitä varmuuskopio sisältää. Ulkoasun, kielen, Live Activityn ja tilastojen jakamisen asetukset pysyvät laitekohtaisina.</p>
-      </details>
-      <details id="day-start">
-        <summary>Valvon usein yli puolenyön. Voiko päiväni alkaa myöhemmin?</summary>
-        <p>Kyllä. Avaa Asetukset ja valitse kohdassa <strong>Päivä alkaa</strong> kellonaika väliltä 0.00–11.59. Sitä aiemmin seurattu aika kirjataan edelliselle päivälle Tänään-näkymässä, Jaksot-välilehdellä, Tilastoissa ja viennissä. Jaksot-välilehti näyttää jokaisen jakson koko pituudessaan sen päivän kohdalla, jona jakso alkoi.</p>
-      </details>
-      <details id="reminders">
-        <summary>Miten jaksomuistutukset toimivat?</summary>
-        <p>Jos käytössäsi on Premium, napauta Tänään-näkymässä ajanoton alla olevaa muistutusriviä ja valitse, kuinka paljon tehtyä aikaa pitää kertyä ennen muistutusta. Muistutukset ovat laitteesi paikallisia ilmoituksia. Taukoja ei lasketa tehtyyn aikaan.</p>
-      </details>
-      <details id="archive">
-        <summary>Voinko piilottaa tekemisen menettämättä sen historiaa?</summary>
-        <p>Kyllä. Arkistoi tekeminen tai tunniste <strong>Hallitse</strong>-näkymässä. Se poistuu Tänään-näkymästä, mutta sen tiedot näkyvät yhä Tilastoissa ja tulevat mukaan vientiin, ja voit palauttaa sen milloin tahansa. Jos poistat tekemisen, myös sen jaksot poistetaan.</p>
-      </details>
-      <details id="report">
-        <summary>Jokin meni vikaan. Miten ilmoitan siitä?</summary>
-        <p>Napauta Asetuksissa <strong>Vie diagnostiikka</strong>, niin voit tallentaa pienen, englanninkielisen virhelokin. Se sisältää virhetapahtumat, virhekoodit, aikaleimat sekä apin version ja käännösnumeron, mutta ei tekemisten nimiä eikä jaksohistoriaasi. Liitä virheloki ilmoitukseesi ja kerro lyhyesti, mitä tapahtui.</p>
-      </details>
-        </div>
+  <section class="band faq" id="faq">
+    <h2>Kysymyksiä ja vastauksia</h2>
+    <div class="topic">
+      <h3>Premium</h3>
+      <div class="answers">
+        <details id="premium">
+          <summary>Mikä on ilmaista ja mitä Premium sisältää?</summary>
+          <p>Seuraa aikaa, järjestä tekemisiä ja tunnisteita, hae ja suodata jaksoja sekä katso päivän ja viikon tilastot ja jaa ne kuvana. Myös JSON-vienti, varmuuskopiointi, palautus ja Päivä alkaa -asetus ovat aina ilmaisia.</p>
+          <p>Premium lisää kuukauden, vuoden ja koko ajan tilastot, tilastojen suodattimet, CSV-viennin ja jaksomuistutukset. iPhonessa Live Activity näyttää ajanoton lukitusnäytöllä ja tuetuissa malleissa myös Dynamic Islandissa.</p>
+        </details>
+        <details>
+          <summary>Miten 30 päivän kokeilu toimii?</summary>
+          <p id="trial">Voit aloittaa maksuttoman kokeilun kohdasta <strong>Asetukset › Premium</strong>. Kun 30 päivää on kulunut, palaat automaattisesti ilmaisversioon. Sinulta ei veloiteta mitään, ja tietosi ja asetuksesi säilyvät. Kertaostolla saat Premiumin pysyvästi käyttöösi. Voit jakaa sen Perhejaolla. Näet paikallisen hinnan App Storessa.</p>
+        </details>
+        <details id="restore-purchases">
+          <summary>Ostin jo AikaTrailin. Pitääkö minun maksaa uudelleen?</summary>
+          <p>Et. Jos ostit AikaTrailin ennen kuin siitä tuli ilmainen, Premium kuuluu sinulle pysyvästi ilman lisämaksua. Jos se ei näy, valitse <strong>Asetukset › Premium › Palauta ostot</strong> tai <a href="#contact">ota yhteyttä tukeen</a>.</p>
+        </details>
       </div>
-      <div class="get-app">
-        <p>Haluatko kokeilla AikaTrailia?</p>
-        <a class="store" href="https://apps.apple.com/app/id6830088450"><img src="../images/app-store-badge-fi.svg" alt="Lataa App Storesta" width="179" height="50"></a>
+    </div>
+    <div class="topic">
+      <h3>Seuranta</h3>
+      <div class="answers">
+        <details id="start">
+          <summary>Miten aloitan seurannan?</summary>
+          <p>Lisää tekeminen Tänään-näkymään ja anna sille nimi. Halutessasi voit lisätä tunnisteita sekä valita kuvakkeen ja värin. Valitse tekeminen ja napauta <strong>Aloita jakso</strong>. Pidä tauko napauttamalla <strong>Tauko</strong> ja jatka napauttamalla <strong>Jatka</strong>. Taukoja ei lasketa. Lopeta käynnissä oleva jakso ennen kuin vaihdat tekemistä. Unohditko aloittaa jakson? Lisää se käsin Jaksot-välilehdellä napauttamalla <strong>+</strong> (iPadilla ja avatulla iPhone Duolla <strong>Lisää jakso</strong> kalenterin alla).</p>
+        </details>
+        <details id="tags">
+          <summary>Miten tunnisteet ja tekemisten ryhmät toimivat?</summary>
+          <p>Tunnisteet ovat valinnaisia merkintöjä, kuten Opiskelu tai Työ. Usealla tekemisellä voi olla sama nimi, kun niiden tunnisteet eroavat, esimerkiksi Lukeminen, Lukeminen (Opiskelu) ja Lukeminen (Työ). Tilastoissa näet, paljonko aikaa kuhunkin tekemiseen tai tunnisteeseen kului, ja samannimisten tekemisten yhteisajan. Premiumilla voit rajata näkymän valitsemiisi tekemisiin ja tunnisteisiin: mukaan tulevat jaksot, joilla on kaikki valitut tunnisteet ja jotka kuuluvat johonkin valituista tekemisistä, jos valitsit tekemisiä. Premiumilla voit myös valita kaikki ryhmässä näkyvät tekemiset kerralla napauttamalla Tilastoissa ryhmän kuvaketta tai nimeä. Jaksot-välilehdellä sama suodatin on ilmainen, ja sen haulla löydät jaksot tekemisen tai tunnisteen nimellä.</p>
+        </details>
+        <details id="day-start">
+          <summary>Valvon usein yli puolenyön. Voiko päiväni alkaa myöhemmin?</summary>
+          <p>Kyllä. Avaa Asetukset ja valitse kohdassa <strong>Päivä alkaa</strong> kellonaika väliltä 0.00–11.59. Sitä aiemmin seurattu aika kirjataan edelliselle päivälle Tänään-näkymässä, Jaksot-välilehdellä, Tilastoissa ja viennissä. Jaksot-välilehti näyttää jokaisen jakson koko pituudessaan sen päivän kohdalla, jona jakso alkoi.</p>
+        </details>
+        <details id="reminders">
+          <summary>Miten jaksomuistutukset toimivat?</summary>
+          <p>Jos käytössäsi on Premium, napauta Tänään-näkymässä ajanoton alla olevaa muistutusriviä ja valitse, kuinka paljon tehtyä aikaa pitää kertyä ennen muistutusta. Muistutukset ovat laitteesi paikallisia ilmoituksia. Taukoja ei lasketa tehtyyn aikaan.</p>
+        </details>
+        <details id="archive">
+          <summary>Voinko piilottaa tekemisen menettämättä sen historiaa?</summary>
+          <p>Kyllä. Arkistoi tekeminen tai tunniste <strong>Hallitse</strong>-näkymässä. Se poistuu Tänään-näkymästä, mutta sen tiedot näkyvät yhä Tilastoissa ja tulevat mukaan vientiin, ja voit palauttaa sen milloin tahansa. Jos poistat tekemisen, myös sen jaksot poistetaan.</p>
+        </details>
       </div>
-      <div class="contact" id="contact">
-        <div class="contact-copy">
-          <h3>Ota yhteyttä tukeen</h3>
-          <p>Lähetä kysymys, ilmoita ongelmasta tai jaa ideasi.</p>
-          <p>Kerro viestissäsi laitteesi malli ja iOS- tai iPadOS-versio.</p>
-        </div>
-        <a class="button" href="mailto:konsta.support@gmail.com?subject=AikaTrail-tuki">Lähetä sähköpostia</a>
+    </div>
+    <div class="topic">
+      <h3>Tietosi</h3>
+      <div class="answers">
+        <details id="data">
+          <summary>Mihin tietoni tallennetaan? Tarvitsenko tilin?</summary>
+          <p>AikaTrail tallentaa seurantatietosi laitteellesi eikä lähetä niitä kehittäjälle. Ajanseuranta toimii ilman verkkoyhteyttä tai tiliä. Kokeilu ja ostot hoituvat App Storen kautta. Jos varmuuskopioit laitteesi iCloudiin tai tietokoneelle, varmuuskopio voi sisältää myös apin tietoja. Voit myös itse varmuuskopioida, palauttaa, viedä tai jakaa tietosi. Lue lisää <a href="../privacy.html" hreflang="en">tietosuojakäytännöstä</a> (englanniksi).</p>
+        </details>
+        <details id="share-insights">
+          <summary>Voinko jakaa tilastoni kuvana?</summary>
+          <p>Kyllä. Napauta Tilastoissa <strong>Jaa tilastot</strong> ja valitse yleiskatsaus tai erittely. Jos näkymässä on vain yksi tekeminen, voit nostaa sen esiin. Valitse muodoksi pystykuva, tarina tai neliö ja taustaksi Klassinen, Valkoinen tai Keskiyö. Päätä myös, näkyvätkö kuvassa päivämäärät, tunnisteet ja lisätilastot. Kuva luodaan laitteellasi, ja näet esikatselun ennen jakamista. Jokaisessa kuvassa on AikaTrailin vesileima. Päivän ja viikon tilastojen jakaminen on ilmaista. Premiumilla voit jakaa myös kuukauden, vuoden ja koko ajan tilastot sekä suodatetut näkymät.</p>
+        </details>
+        <details id="export">
+          <summary>Miten vien tietoni?</summary>
+          <p>Napauta Tilastoissa <strong>Vie tiedot</strong>. Valitse JSON, niin voit viedä kaikki päättyneet jaksot ilmaiseksi tekemisten nimineen, tunnisteineen ja taukoineen. Premiumilla voit valita CSV-muodon. Valitse alku- ja loppupäivä ja jaa tai tallenna CSV-tiedosto. Valitse paikallinen aika tai UTC-aika. Voit koota tunnisteet yhteen sarakkeeseen tai antaa jokaiselle oman sarakkeen. Jakso voi olla yhdellä rivillä tai jaettuna taukojen kohdalta usealle riville. Tiedoston voi avata Numbersissa, Excelissä tai Google Sheetsissä. CSV-tiedoston kiinteät sarakeotsikot ovat englanniksi kaikilla apin kielillä, mutta tekemisten ja tunnisteiden nimiä ei käännetä.</p>
+        </details>
+        <details id="backup">
+          <summary>Miten varmuuskopioin ja palautan tietoni?</summary>
+          <p>Valitse <strong>Asetukset › Tiedot › Varmuuskopioi tiedot</strong>, niin tallennat Tiedostot-appiin kopion tekemisistä, tunnisteista ja jaksoista sekä <strong>Päivä alkaa</strong>&nbsp;- ja <strong>Jaksomuistutukset</strong>-asetuksista. Käynnissä oleva jakso ei tallennu varmuuskopioon. Voit tuoda kopion takaisin tälle tai toiselle laitteelle, esimerkiksi apin uudelleenasennuksen tai puhelimen vaihdon jälkeen, kohdasta <strong>Asetukset › Tiedot › Palauta varmuuskopiosta</strong>. Ennen tietojen korvaamista näet, mitä varmuuskopio sisältää. Ulkoasun, kielen, Live Activityn ja tilastojen jakamisen asetukset pysyvät laitekohtaisina.</p>
+        </details>
+        <details id="report">
+          <summary>Jokin meni vikaan. Miten ilmoitan siitä?</summary>
+          <p>Napauta Asetuksissa <strong>Vie diagnostiikka</strong>, niin voit tallentaa pienen, englanninkielisen virhelokin. Se sisältää virhetapahtumat, virhekoodit, aikaleimat sekä apin version ja käännösnumeron, mutta ei tekemisten nimiä eikä jaksohistoriaasi. Liitä virheloki ilmoitukseesi ja kerro lyhyesti, mitä tapahtui.</p>
+        </details>
       </div>
+    </div>
+  </section>
+
+  <section class="band closing">
+    <div class="get-app">
+      <h2>Haluatko kokeilla AikaTrailia?</h2>
+      <a class="store" href="https://apps.apple.com/app/id6830088450"><img src="../images/app-store-badge-fi.svg" alt="Lataa App Storesta" width="179" height="50"></a>
+    </div>
+    <div class="contact" id="contact">
+      <h3>Ota yhteyttä tukeen</h3>
+      <p>Lähetä kysymys, ilmoita ongelmasta tai jaa ideasi.</p>
+      <p>Kerro viestissäsi laitteesi malli ja iOS- tai iPadOS-versio.</p>
+      <a class="button" href="mailto:konsta.support@gmail.com?subject=AikaTrail-tuki">Lähetä sähköpostia</a>
     </div>
   </section>
 </main>
 
 <footer>
-  <div class="wrap">
-    AikaTrail ei lähetä seurantatietojasi automaattisesti kehittäjälle.<br>
-    <a href="../privacy.html" hreflang="en">Tietosuojakäytäntö (englanniksi)</a><br>
-    Tehty Suomessa · iPhone ja iPad ovat Apple Inc:n tavaramerkkejä.
-  </div>
+  <div class="hem" aria-hidden="true"></div>
+  <p>AikaTrail ei lähetä seurantatietojasi automaattisesti kehittäjälle.</p>
+  <p><a href="../privacy.html" hreflang="en">Tietosuojakäytäntö (englanniksi)</a></p>
+  <p>Tehty Suomessa · iPhone ja iPad ovat Apple Inc:n tavaramerkkejä.</p>
 </footer>
 
 <script>
@@ -309,5 +380,6 @@ window.GALLERY = {
 };
 </script>
 <script src="../assets/gallery.js"></script>
+<script src="../assets/week.js"></script>
 </body>
 </html>
