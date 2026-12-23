@@ -130,7 +130,7 @@ h1 { font-size: clamp(46px, 7.1vw, 106px); font-weight: 700; line-height: .98; l
 .dye.read { background: linear-gradient(90deg, #f6927d 50%, #ffc192 50%); }
 .note { margin-top: 14px; font-size: 16px; color: var(--ink-2); max-width: 60em; }
 .hero-phone { position: absolute; right: var(--m); top: calc(var(--rug) / 2); transform: translateY(-50%); width: var(--pw); }
-.hero-phone .device { --bwf: calc(var(--pw) / 1.048); --bhf: 2000px; display: block; }
+.hero-phone .device { --bwf: calc(var(--pw) / 1.04); --bhf: 2000px; display: block; }
 
 /* Bands: each section is one broad stripe across the page. */
 .band { padding: clamp(64px, 9vw, 128px) var(--m); }
@@ -180,11 +180,12 @@ h1 { font-size: clamp(46px, 7.1vw, 106px); font-weight: 700; line-height: .98; l
 .viewer {
   --bhf: min(660px, calc(var(--vh) * .8));
   display: grid; grid-template-columns: minmax(0, 1fr) min(400px, 36%); gap: var(--gap); align-items: center; margin-top: 40px;
+  overflow-anchor: none; /* or the browser scrolls the page to follow a shot of another height */
 }
-/* The screenshot is sized from the column it stands in, less the widest bezel on both sides. The focus outline
+/* The screenshot is sized from the column it stands in, less the bezel on both sides. The focus outline
    (11px out) uses the page margin and the column gap. */
 .stage { container-type: inline-size; position: relative; min-height: calc(var(--bhf) + 28px); display: flex; align-items: center; justify-content: center; }
-.stage .device { --bwf: min(800px, calc(100cqw - 26px)); }
+.stage .device { --bwf: min(800px, calc(100cqw / 1.04)); }
 .zoom { position: relative; display: block; padding: 0; border: 0; background: none; cursor: zoom-in; border-radius: 24px; }
 .zoom .device { display: block; }
 .zoom:focus-visible { outline-offset: 8px; }
@@ -192,7 +193,7 @@ h1 { font-size: clamp(46px, 7.1vw, 106px); font-weight: 700; line-height: .98; l
 .caption strong { display: block; font-size: clamp(26px, 2.5vw, 36px); line-height: 1.12; letter-spacing: -.025em; text-wrap: balance; }
 .caption span { display: block; margin-top: 10px; font-size: 19px; line-height: 1.4; }
 .caption .count { font-size: 16px; color: var(--ink-2); font-variant-numeric: tabular-nums; }
-.steps { display: flex; gap: 10px; }
+.steps { display: flex; gap: 10px; touch-action: manipulation; }
 .nav, .lb-btn { width: 48px; height: 48px; padding: 0; display: grid; place-items: center; border-radius: 50%; border: 0; cursor: pointer; }
 .nav { background: var(--ink); color: var(--floor); }
 .nav svg, .lb-btn svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
@@ -207,9 +208,10 @@ h1 { font-size: clamp(46px, 7.1vw, 106px); font-weight: 700; line-height: .98; l
 .viewer[data-set="iphone"] .thumbs { max-width: 300px; }
 
 /* Device frames (drawn around the raw simulator captures). --a is width / height,
-   --r the screen corner radius as a share of the width, --b the bezel. */
+   --r the screen corner radius and --b the bezel as shares of the width, so a frame looks equally thin at
+   every size. No bezel is over 2%: widths that leave room for the frame divide by 1.04. */
 .device {
-  --a: .46; --r: .12; --b: 10px;
+  --a: .46; --r: .12; --b: calc(var(--sw) * .02);
   --sw: min(var(--bwf), calc(var(--bhf) * var(--a)));
   padding: var(--b); background: #0b0b0c;
   border-radius: calc(var(--sw) * var(--r) + var(--b));
@@ -219,13 +221,13 @@ h1 { font-size: clamp(46px, 7.1vw, 106px); font-weight: 700; line-height: .98; l
   display: block; width: var(--sw); max-width: none; height: auto; aspect-ratio: var(--a);
   border-radius: calc(var(--sw) * var(--r)); background: #000;
 }
-.phone { --a: .46; --r: .125; --b: calc(var(--sw) * .024); }
-.duo-folded { --a: .687; --r: .08; --b: 9px; }
-.duo-portrait { --a: .703; --r: .05; --b: 10px; }
-.duo-landscape { --a: 1.42; --r: .036; --b: 10px; }
-.ipad-portrait { --a: .75; --r: .045; --b: 13px; }
-.ipad-landscape { --a: 1.333; --r: .034; --b: 13px; }
-@media (prefers-color-scheme: dark) { .device { box-shadow: 0 0 0 1.5px #4a5a53, 0 22px 36px rgba(0, 0, 0, .5); } }
+.phone { --a: .46; --r: .125; }
+.duo-folded { --a: .687; --r: .08; --b: calc(var(--sw) * .018); }
+.duo-portrait { --a: .703; --r: .05; --b: calc(var(--sw) * .016); }
+.duo-landscape { --a: 1.42; --r: .036; --b: calc(var(--sw) * .0113); }
+.ipad-portrait { --a: .75; --r: .045; --b: calc(var(--sw) * .018); }
+.ipad-landscape { --a: 1.333; --r: .034; --b: calc(var(--sw) * .0135); }
+@media (prefers-color-scheme: dark) { .device { box-shadow: 0 0 0 1px #4a5a53, 0 22px 36px rgba(0, 0, 0, .5); } }
 
 /* Zoomed view: the framed screenshot as large as the window allows. */
 .lightbox {
@@ -312,9 +314,11 @@ footer p { margin-top: 20px; }
   .notes.across { grid-template-columns: minmax(0, 1fr); }
   .take .card { justify-self: start; }
   .viewer { --bhf: min(620px, calc(var(--vh) * .72)); grid-template-columns: minmax(0, 1fr); }
-  .viewer[data-set="duo"], .viewer[data-set="ipad"] { --bhf: min(560px, calc(var(--vh) * .64), calc((100vw - 2 * var(--m) - 28px) * 1.1)); }
+  .viewer[data-set="duo"], .viewer[data-set="ipad"] { --bhf: min(560px, calc(var(--vh) * .64), calc((100vw - 2 * var(--m)) * 1.05)); }
+  /* Step buttons come before the caption, whose height varies, so repeated taps always land on them. */
+  .side { display: flex; flex-direction: column; }
+  .steps { order: -1; margin-bottom: 20px; }
   .caption { min-height: 0; }
-  .steps { margin-top: 20px; }
   .closing { grid-template-columns: minmax(0, 1fr); }
 }
 @media (max-width: 759px) {
@@ -361,7 +365,7 @@ footer p { margin-top: 20px; }
   .answers summary { font-size: 18px; }
   .switch { width: 100%; justify-content: space-between; gap: 12px; }
   .viewer { margin-top: 28px; }
-  .lightbox { padding: 64px 12px 20px; --bwf: calc(100vw - 52px); --bhf: calc(var(--vh) - 190px); }
+  .lightbox { padding: 64px 12px 20px; --bwf: calc((100vw - 28px) / 1.04); --bhf: calc(var(--vh) - 190px); }
   .lb-prev, .lb-next { top: auto; bottom: 12px; transform: none; }
   footer { flex-direction: column; }
   footer p { margin: 0; }

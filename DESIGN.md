@@ -195,7 +195,7 @@ Bands are flat. Only physical objects cast a shadow: the rug, device frames, the
 
 Bands and the rug have square corners. Buttons are gently rounded (7px), the menu 10px, swatches and the Premium tag 4px. Gallery step buttons are circles.
 
-Device frames are drawn in CSS around raw captures. Each frame class sets the screen ratio (`--a`), corner radius (`--r`), and bezel (`--b`). iPhone bezels are 2.4% of the screen width, so the frame stays thin at every size. Corners on crops follow the app's own cards: the timeline crop uses `5.4% / 15.8%`, the share card 26px.
+Device frames are drawn in CSS around raw captures. Each frame class sets the screen ratio (`--a`), corner radius (`--r`), and bezel (`--b`). Bezels are a share of the screen, never fixed pixels, so frames stay equally thin at every size: 2% of the short side on iPhone, 1.8% on iPad and the folded iPhone Duo, 1.6% on the open iPhone Duo. Corners on crops follow the app's own cards: the timeline crop uses `5.4% / 15.8%`, the share card 26px.
 
 ## Components
 
@@ -232,7 +232,7 @@ Recheck every crop in every language when screenshots change. Content can sit lo
 Section links are plain text that underlines on hover. The language menu is a `<details>` element, so it opens without scripts; its rows are at least 44px high and the current language is bold.
 
 ### Gallery
-Device tabs, one framed screenshot, its caption, step buttons, and nine thumbnails. The selected tab has a 3px underline and the current thumbnail a 2px ink border. Clicking the screenshot opens a full-window dialog. Links such as `#duo` and `#ipad-3` must keep working.
+Device tabs, one framed screenshot, its caption, step buttons, and nine thumbnails. At 1000px and below the step buttons come before the caption. They must never move between screenshots, so nothing of varying height may stand above them. The selected tab has a 3px underline and the current thumbnail a 2px ink border. Clicking the screenshot opens a full-window dialog. Links such as `#duo` and `#ipad-3` must keep working.
 
 ### Lists and Questions
 Plans and questions are ruled lists with 1px lines, not cards. Questions are native `<details>` with a chevron that turns when open.
