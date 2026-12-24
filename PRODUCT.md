@@ -36,6 +36,7 @@ Pricing supports this but does not lead: core tracking is free, and Premium is a
 
 - Visitors arrive from the App Store listing, search, AI answers, and shared links, on phones and larger screens.
 - Links into the page are part of the product: section and question links (`#faq`, `#export`) and gallery links (`#duo`, `#ipad-3`) must keep working, and switching language keeps the visitor's place.
+- The main address opens in the browser's first supported language, else English. Addresses with a language (`/fi/`) never redirect, and the menu's English link (`?lang=en`) stays on English. Nothing is stored.
 - The site is updated with app releases. `tools/prepare-images.sh` builds the screenshots from the app repository's App Store captures.
 
 ## Capabilities and Constraints

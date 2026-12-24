@@ -3,6 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<script>
+// Open the page in the browser's first supported language, keeping any #section. Nothing is stored:
+// the language menu's English link says ?lang=en, and a visitor from another page of this site stays too.
+if (new URLSearchParams(location.search).get("lang") !== "en" &&
+    !document.referrer.startsWith(new URL("./", location.href).href)) {
+  const lang = navigator.languages.map(l => l.toLowerCase().split("-")[0])
+    .find(l => ["en", "fi", "sv", "de", "es"].includes(l));
+  if (lang && lang !== "en") location.replace(lang + "/" + location.search + location.hash);
+}
+</script>
 <title>AikaTrail – Private Offline Time Tracker for iPhone and iPad</title>
 <meta name="description" content="Track time offline for free with AikaTrail on iPhone and iPad. Try Premium free for 30 days, then unlock it with a one-time purchase. No ads or subscription.">
 <link rel="canonical" href="https://senichev.com/AikaTrail/">

@@ -14,7 +14,7 @@ AikaTrail helps you see where your time goes without accounts, ads, or clutter. 
 
 AikaTrail is available in English, Finnish, Swedish, German, and Spanish. In the app, go to **Settings › Language** to choose a language or select **System** to follow your device’s language.
 
-Browse the website, screenshots, and FAQs in [English](https://senichev.com/AikaTrail/), [Suomi](https://senichev.com/AikaTrail/fi/), [Svenska](https://senichev.com/AikaTrail/sv/), [Deutsch](https://senichev.com/AikaTrail/de/), or [Español](https://senichev.com/AikaTrail/es/).
+Browse the website, screenshots, and FAQs in [English](https://senichev.com/AikaTrail/?lang=en), [Suomi](https://senichev.com/AikaTrail/fi/), [Svenska](https://senichev.com/AikaTrail/sv/), [Deutsch](https://senichev.com/AikaTrail/de/), or [Español](https://senichev.com/AikaTrail/es/).
 
 <p align="center">
   <img src=".github/readme/iphone-screenshots.png" alt="AikaTrail on iPhone: the Today screen, the Sessions tab with its month calendar, weekly insights, and dark mode" width="100%">
