@@ -1,0 +1,415 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AikaTrail - 내 기기에만 남는 iPhone, iPad용 시간 기록 앱</title>
+<meta name="description" content="iPhone과 iPad에서 시간을 무료로 기록하세요. 오프라인에서도 측정할 수 있어요. Premium은 30일 무료 체험 후 한 번만 구입하면 돼요. 광고도 구독도 없어요.">
+<link rel="canonical" href="https://senichev.com/AikaTrail/ko/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AikaTrail">
+<meta property="og:title" content="AikaTrail - 내 기기에만 남는 iPhone, iPad용 시간 기록 앱">
+<meta property="og:description" content="iPhone과 iPad에서 시간을 무료로 기록하세요. 오프라인에서도 측정할 수 있어요. Premium은 30일 무료 체험 후 한 번만 구입하면 돼요. 광고도 구독도 없어요.">
+<meta property="og:url" content="https://senichev.com/AikaTrail/ko/">
+<meta property="og:image" content="https://senichev.com/AikaTrail/images/full/ipad-pro-13-ko-01-today.jpg">
+<meta property="og:image:width" content="2752">
+<meta property="og:image:height" content="2064">
+<meta property="og:image:alt" content="iPad의 AikaTrail: 활동과 진행 중인 타이머가 보이는 ‘오늘’ 화면">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="fi_FI">
+<meta property="og:locale:alternate" content="sv_SE">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta property="og:locale:alternate" content="zh_TW">
+<meta property="og:locale:alternate" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../images/favicon.png">
+<link rel="apple-touch-icon" href="../images/app-icon.png">
+<link rel="alternate" hreflang="en" href="https://senichev.com/AikaTrail/">
+<link rel="alternate" hreflang="fi" href="https://senichev.com/AikaTrail/fi/">
+<link rel="alternate" hreflang="sv" href="https://senichev.com/AikaTrail/sv/">
+<link rel="alternate" hreflang="de" href="https://senichev.com/AikaTrail/de/">
+<link rel="alternate" hreflang="es" href="https://senichev.com/AikaTrail/es/">
+<link rel="alternate" hreflang="zh-Hans" href="https://senichev.com/AikaTrail/zh-Hans/">
+<link rel="alternate" hreflang="zh-Hant" href="https://senichev.com/AikaTrail/zh-Hant/">
+<link rel="alternate" hreflang="ja" href="https://senichev.com/AikaTrail/ja/">
+<link rel="alternate" hreflang="ko" href="https://senichev.com/AikaTrail/ko/">
+<link rel="alternate" hreflang="x-default" href="https://senichev.com/AikaTrail/">
+<link rel="stylesheet" href="../assets/site.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "MobileApplication",
+ "name": "AikaTrail: 시간 기록·타임트래커",
+ "alternateName": "AikaTrail",
+ "url": "https://senichev.com/AikaTrail/ko/",
+ "description": "iPhone과 iPad에서 시간을 무료로 기록하세요. 오프라인에서도 측정할 수 있어요. Premium은 30일 무료 체험 후 한 번만 구입하면 돼요. 광고도 구독도 없어요.",
+ "operatingSystem": "iOS, iPadOS",
+ "applicationCategory": "BusinessApplication",
+ "applicationSubCategory": "시간 기록",
+ "inLanguage": [
+  "en",
+  "fi",
+  "sv",
+  "de",
+  "es",
+  "zh-Hans",
+  "zh-Hant",
+  "ja",
+  "ko"
+ ],
+ "installUrl": "https://apps.apple.com/app/id6830088450",
+ "sameAs": [
+  "https://apps.apple.com/app/id6830088450"
+ ],
+ "image": "https://senichev.com/AikaTrail/images/app-icon.png",
+ "screenshot": "https://senichev.com/AikaTrail/images/iphone-18-pro-max-ko-01-today.jpg",
+ "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+ "featureList": [
+  "탭 한 번으로 시작, 일시 정지, 재개, 종료",
+  "태그와 같은 이름의 활동 그룹",
+  "월 달력, 검색, 필터로 날짜별 기록 보기와 직접 추가",
+  "무료 일 및 주 통계와 이미지 공유",
+  "Premium에는 월, 연, 전체 통계, 통계 필터, CSV 내보내기, 측정 알림이 추가돼요. iPhone에서는 실시간 현황이 잠금 화면에 측정 시간을 보여 주고, 지원되는 모델에서는 Dynamic Island에도 표시돼요.",
+  "무료 JSON 내보내기, 백업과 복원",
+  "계정과 광고 없이 오프라인 측정",
+  "iPhone, iPhone Duo, iPad에 최적화"
+ ]
+}
+</script>
+</head>
+<body>
+
+<header class="top">
+  <a class="brand" href="./" aria-current="page"><img src="../images/app-icon.png" alt="" width="36" height="36"><span>AikaTrail: 시간 기록·타임트래커</span></a>
+  <nav class="sections" aria-label="이 페이지의 내용">
+  <a href="#screenshots">스크린샷</a>
+  <a href="#faq">자주 묻는 질문</a>
+  <a href="#contact">문의하기</a>
+  </nav>
+  <details class="lang">
+    <summary aria-label="언어: 한국어"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span>한국어</span></summary>
+    <ul>
+      <li><a href="../?lang=en" hreflang="en" lang="en">English</a></li>
+      <li><a href="../fi/" hreflang="fi" lang="fi">Suomi</a></li>
+      <li><a href="../sv/" hreflang="sv" lang="sv">Svenska</a></li>
+      <li><a href="../de/" hreflang="de" lang="de">Deutsch</a></li>
+      <li><a href="../es/" hreflang="es" lang="es">Español</a></li>
+      <li><a href="../zh-Hans/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li>
+      <li><a href="../zh-Hant/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li>
+      <li><a href="../ja/" hreflang="ja" lang="ja">日本語</a></li>
+      <li><a href="./" hreflang="ko" lang="ko" aria-current="page">한국어</a></li>
+    </ul>
+  </details>
+</header>
+
+<main>
+  <section class="opening">
+    <div class="pitch">
+      <h1>내 시간,<br>어디에 썼을까요?</h1>
+      <div class="offer">
+        <p>활동을 고르고 측정을 시작하세요. AikaTrail의 기록은 iPhone, iPhone&nbsp;Duo, iPad 안에 남고, 오프라인에서도 측정할 수 있어요.</p>
+        <a class="store" href="https://apps.apple.com/app/id6830088450"><img src="../images/app-store-badge-ko.svg" alt="App Store에서 다운로드하기" width="162" height="50"></a>
+        <p class="price">기본 측정 기능은 무료예요. Premium은 한 번만 구입하면 되고, 30일 동안 무료로 체험할 수 있어요.</p>
+      </div>
+    </div>
+
+    <!-- The week in this page's own screenshots, woven by tools/weave-rug.mjs. Each <i> covers one session's
+         band (start and size in percent), so choosing an activity can fade the others. Phones show the same rug
+         cut into one strip per day (.by-day) instead of the whole one (.loom). -->
+    <div class="week" id="week">
+      <div class="loom">
+        <div class="rug">
+          <picture>
+            <source media="(max-width: 759px)" srcset="../assets/rug/week-zh-2720.webp">
+            <img src="../assets/rug/week-zh-2720.webp" srcset="../assets/rug/week-zh-1360.webp 1360w, ../assets/rug/week-zh-2720.webp 2720w" sizes="80vw" alt="예시 주간의 기록을 하나씩 색 띠로 짠 러그" width="2720" height="720" fetchpriority="high">
+          </picture>
+          <div class="bands" aria-hidden="true"><i class="walk" style="--s:2.716%;--w:2.716%"></i><i class="read" style="--s:5.432%;--w:5.206%"></i><i class="yoga" style="--s:10.638%;--w:2.716%"></i><i class="guitar" style="--s:13.354%;--w:3.395%"></i><i class="read-work" style="--s:16.75%;--w:2.49%"></i><i class="read-work" style="--s:20.779%;--w:2.263%"></i><i class="write" style="--s:23.042%;--w:2.716%"></i><i class="write" style="--s:25.758%;--w:2.263%"></i><i class="yoga" style="--s:28.022%;--w:2.49%"></i><i class="read" style="--s:30.512%;--w:3.395%"></i><i class="guitar" style="--s:33.907%;--w:1.358%"></i><i class="read-work" style="--s:36.804%;--w:1.811%"></i><i class="write" style="--s:38.615%;--w:2.49%"></i><i class="write" style="--s:41.105%;--w:2.49%"></i><i class="walk" style="--s:43.594%;--w:1.584%"></i><i class="read" style="--s:45.179%;--w:2.943%"></i><i class="guitar" style="--s:48.121%;--w:1.132%"></i><i class="read-work" style="--s:50.792%;--w:0.905%"></i><i class="write" style="--s:51.698%;--w:2.716%"></i><i class="write" style="--s:54.414%;--w:2.49%"></i><i class="yoga" style="--s:56.904%;--w:2.49%"></i><i class="read" style="--s:59.393%;--w:2.943%"></i><i class="read-work" style="--s:63.875%;--w:1.811%"></i><i class="write" style="--s:65.686%;--w:3.169%"></i><i class="write" style="--s:68.855%;--w:2.263%"></i><i class="walk" style="--s:71.118%;--w:2.037%"></i><i class="guitar" style="--s:73.155%;--w:0.905%"></i><i class="read-work" style="--s:75.6%;--w:2.037%"></i><i class="write" style="--s:77.637%;--w:2.716%"></i><i class="write" style="--s:80.353%;--w:1.584%"></i><i class="yoga" style="--s:81.938%;--w:1.811%"></i><i class="read" style="--s:83.748%;--w:4.074%"></i><i class="read" style="--s:89.362%;--w:4.074%"></i><i class="guitar" style="--s:93.436%;--w:2.716%"></i><i class="read-work" style="--s:96.152%;--w:1.132%"></i></div>
+        </div>
+        <ol class="days" aria-hidden="true"><li style="--s:2.716%">13(일)</li><li style="--s:20.779%">14(월)</li><li style="--s:36.804%">15(화)</li><li style="--s:50.792%">16(수)</li><li style="--s:63.875%">17(목)</li><li style="--s:75.6%">18(금)</li><li style="--s:89.362%">19(토)</li></ol>
+      </div>
+      <div class="legend">
+        <div class="intro">
+          <h2>일주일의 기록을 하나씩</h2>
+          <p>띠 하나가 기록 하나예요. 오래 측정할수록 띠가 넓어져요. 활동을 고르면 그 활동의 기록만 볼 수 있어요.</p>
+        </div>
+        <div class="picks" id="picks" role="group" aria-label="활동 하나만 보기">
+          <button type="button" aria-pressed="false" data-activity="read" data-share="공부: 12시간 55분, 기록 시간의 41%"><span class="dye read"></span><b>공부</b> <span>12시간 55분</span></button>
+          <button type="button" aria-pressed="false" data-activity="write" data-share="문서 작업: 9시간 10분, 기록 시간의 29%"><span class="dye write"></span><b>문서 작업</b> <span>9시간 10분</span></button>
+          <button type="button" aria-pressed="false" data-activity="guitar" data-share="독서: 3시간 30분, 기록 시간의 11%"><span class="dye guitar"></span><b>독서</b> <span>3시간 30분</span></button>
+          <button type="button" aria-pressed="false" data-activity="yoga" data-share="헬스: 3시간 30분, 기록 시간의 11%"><span class="dye yoga"></span><b>헬스</b> <span>3시간 30분</span></button>
+          <button type="button" aria-pressed="false" data-activity="walk" data-share="러닝: 2시간 20분, 기록 시간의 8%"><span class="dye walk"></span><b>러닝</b> <span>2시간 20분</span></button>
+        </div>
+        <ol class="by-day" role="img" aria-label="예시 주간의 기록을 하나씩 색 띠로 짠 러그">
+          <li><span>일</span><span class="cloth" style="--d:1;--x:3.25%;--k:605.18%"><i class="walk" style="--s:0%;--w:16.44%"></i><i class="read" style="--s:16.44%;--w:31.51%"></i><i class="yoga" style="--s:47.94%;--w:16.44%"></i><i class="guitar" style="--s:64.38%;--w:20.55%"></i><i class="read-work" style="--s:84.93%;--w:15.07%"></i></span></li>
+          <li><span>월</span><span class="cloth" style="--d:0.88;--x:24.3%;--k:690.32%"><i class="read-work" style="--s:0%;--w:15.62%"></i><i class="write" style="--s:15.62%;--w:18.75%"></i><i class="write" style="--s:34.37%;--w:15.62%"></i><i class="yoga" style="--s:50%;--w:17.19%"></i><i class="read" style="--s:67.19%;--w:23.44%"></i><i class="guitar" style="--s:90.63%;--w:9.37%"></i></span></li>
+          <li><span>화</span><span class="cloth" style="--d:0.75;--x:42.04%;--k:803.28%"><i class="read-work" style="--s:0%;--w:14.55%"></i><i class="write" style="--s:14.55%;--w:20%"></i><i class="write" style="--s:34.55%;--w:20%"></i><i class="walk" style="--s:54.54%;--w:12.72%"></i><i class="read" style="--s:67.27%;--w:23.64%"></i><i class="guitar" style="--s:90.91%;--w:9.09%"></i></span></li>
+          <li><span>수</span><span class="cloth" style="--d:0.7;--x:57.42%;--k:866.25%"><i class="read-work" style="--s:0%;--w:7.84%"></i><i class="write" style="--s:7.85%;--w:23.53%"></i><i class="write" style="--s:31.38%;--w:21.57%"></i><i class="yoga" style="--s:52.95%;--w:21.57%"></i><i class="read" style="--s:74.51%;--w:25.49%"></i></span></li>
+          <li><span>목</span><span class="cloth" style="--d:0.62;--x:71.12%;--k:981.84%"><i class="read-work" style="--s:0%;--w:17.78%"></i><i class="write" style="--s:17.78%;--w:31.11%"></i><i class="write" style="--s:48.9%;--w:22.22%"></i><i class="walk" style="--s:71.11%;--w:20%"></i><i class="guitar" style="--s:91.11%;--w:8.89%"></i></span></li>
+          <li><span>금</span><span class="cloth" style="--d:0.74;--x:86.13%;--k:818.2%"><i class="read-work" style="--s:0%;--w:16.67%"></i><i class="write" style="--s:16.67%;--w:22.22%"></i><i class="write" style="--s:38.89%;--w:12.96%"></i><i class="yoga" style="--s:51.86%;--w:14.82%"></i><i class="read" style="--s:66.67%;--w:33.33%"></i></span></li>
+          <li><span>토</span><span class="cloth" style="--d:0.48;--x:97.05%;--k:1262.31%"><i class="read" style="--s:0%;--w:51.43%"></i><i class="guitar" style="--s:51.43%;--w:34.28%"></i><i class="read-work" style="--s:85.71%;--w:14.29%"></i></span></li>
+        </ol>
+        <p class="note" id="week-note" aria-live="polite">예시 주간: 기록 35개, 총 31시간 25분. <span class="how">띠 하나가 기록 하나예요. 오래 측정할수록 띠가 넓어져요. 활동을 고르면 그 활동의 기록만 볼 수 있어요.</span></p>
+      </div>
+      <div class="hero-phone"><span class="device phone"><img src="../images/iphone-18-pro-max-ko-03-week.jpg" srcset="../images/iphone-18-pro-max-ko-03-week.jpg 644w, ../images/full/iphone-18-pro-max-ko-03-week.jpg 1320w" sizes="300px" alt="iPhone의 ‘통계’: 같은 주의 활동별, 날짜별 시간" width="644" height="1400" decoding="async"></span></div>
+    </div>
+  </section>
+
+  <div id="features">
+    <section class="band track">
+      <span class="crop timer" style="--x: 92; --y: 400; --w: 1136; --h: 806"><img src="../images/iphone-18-pro-max-ko-01-today.jpg" srcset="../images/iphone-18-pro-max-ko-01-today.jpg 644w, ../images/full/iphone-18-pro-max-ko-01-today.jpg 1320w" sizes="(max-width: 520px) 100vw, 480px" alt="‘오늘’ 화면: ‘공부’를 24분째 측정 중이며 ‘일시 정지’와 ‘측정 종료’ 버튼이 있음" width="644" height="1400" decoding="async" loading="lazy"></span>
+      <div class="copy">
+        <h2>시간 기록을 간단하게</h2>
+        <p class="lead">활동을 고르고 <strong>측정 시작</strong>을 누르세요. 일시 정지, 재개, 종료도 탭 한 번이면 돼요. 일시 정지한 시간은 합계에서 빠져요.</p>
+        <dl class="notes">
+          <div><dt>시작을 잊었나요?</dt><dd>나중에 ‘기록’에서 직접 추가하세요. 종료를 잊었다면 종료 시간만 수정하면 돼요.</dd></div>
+          <div><dt>측정 알림 <span class="premium">Premium</span></dt><dd>원하는 시간을 정해 두면, 그만큼 측정했을 때 알려 드려요.</dd></div>
+          <div><dt>잠금 화면에서 확인 <span class="premium">Premium</span></dt><dd>iPhone에서는 실시간 현황이 잠금 화면에 측정 시간을 보여 줘요. 지원되는 모델에서는 Dynamic Island에도 표시돼요.</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="band rhythm">
+      <div class="copy">
+        <h2>하루의 흐름을 타임라인으로</h2>
+        <p class="lead">하루를 어떻게 보냈는지 돌아보세요. 모든 기록이 실제 시간대에 놓이고, 일시 정지는 빈 부분으로 표시돼요.</p>
+      </div>
+      <span class="crop timeline" style="--x: 82; --y: 1877; --w: 1156; --h: 396"><img src="../images/iphone-18-pro-max-ko-06-day.jpg" srcset="../images/iphone-18-pro-max-ko-06-day.jpg 644w, ../images/full/iphone-18-pro-max-ko-06-day.jpg 1320w" sizes="(max-width: 1100px) 100vw, 760px" alt="‘통계’의 ‘나의 리듬’: 하루의 기록이 색 블록으로 타임라인에 놓인 모습" width="644" height="1400" decoding="async" loading="lazy"></span>
+      <dl class="notes across">
+        <div><dt>일, 주 통계는 무료</dt><dd>활동별, 태그별로 시간을 확인하세요. Premium에서는 월, 연, 전체 통계와 필터도 사용할 수 있어요.</dd></div>
+        <div><dt>같은 이름, 다른 태그</dt><dd>자격증 공부와 영어 공부에 모두 ‘공부’라는 이름을 쓸 수 있어요. <a href="#tags">모아 보거나 따로 보세요</a>.</dd></div>
+        <div><dt>자정을 넘기는 날이 많나요?</dt><dd><a href="#day-start">하루 시작 시간</a>을 오전 11:59까지 원하는 시간으로 정하면, 새벽에 쓴 시간이 전날에 포함돼요.</dd></div>
+      </dl>
+    </section>
+
+    <section class="band take">
+      <div class="copy">
+        <h2>데이터는 언제든 내 손에</h2>
+        <dl class="notes">
+          <div><dt>공유</dt><dd>하루나 일주일 통계를 <a href="#share-insights">이미지로 공유</a>하세요. 세로, 스토리, 정사각형 중에서 고를 수 있어요. 이미지는 기기에서 만들어지고 AikaTrail 워터마크가 들어가요.</dd></div>
+          <div><dt>내보내기</dt><dd>완료된 모든 기록을 무료로 JSON으로 <a href="#export">내보내세요</a>. Premium에서는 날짜 범위를 골라 CSV로도 내보낼 수 있어요.</dd></div>
+          <div><dt>백업</dt><dd><a href="#backup">백업</a>을 ‘파일’에 저장하고 같은 기기나 다른 기기에서 복원하세요. 기기 간 동기화는 지원하지 않아요.</dd></div>
+        </dl>
+      </div>
+      <span class="crop card" style="--x: 62; --y: 514; --w: 1196; --h: 1496"><img src="../images/iphone-18-pro-max-ko-09-share.jpg" srcset="../images/iphone-18-pro-max-ko-09-share.jpg 644w, ../images/full/iphone-18-pro-max-ko-09-share.jpg 1320w" sizes="(max-width: 759px) 90vw, 480px" alt="‘통계 공유’로 만든 이미지: 일주일 합계와 활동별 세부 내역" width="644" height="1400" decoding="async" loading="lazy"></span>
+    </section>
+
+    <section class="band private">
+      <h2>내 기록은 내 기기에</h2>
+      <div>
+        <p class="lead">계정도, 광고도, 분석도 없어요. 직접 공유하거나 내보내거나 백업하지 않는 한 기록은 기기에만 남고 개발자에게 전송되지 않아요.</p>
+        <p><a href="../privacy.html" hreflang="en">개인정보 처리방침 읽기(영어)</a></p>
+      </div>
+    </section>
+  </div>
+
+  <section class="band plans">
+    <h2>무료 기능과 Premium</h2>
+    <div class="plan"><h3>계속 무료</h3>
+      <ul>
+        <li>시간 측정</li>
+        <li>활동, 태그, 그룹</li>
+        <li>‘기록’의 달력, 검색, 필터</li>
+        <li>일, 주 통계와 이미지 공유</li>
+        <li>JSON 내보내기</li>
+        <li>백업과 복원</li>
+        <li>하루 시작 시간 변경</li>
+      </ul>
+    </div>
+    <div class="plan"><h3>Premium</h3>
+      <ul>
+        <li>월, 연, 전체 통계</li>
+        <li>통계 필터</li>
+        <li>더 긴 기간과 필터를 적용한 통계 공유</li>
+        <li>날짜 범위를 골라 CSV로 내보내기</li>
+        <li>측정 알림</li>
+        <li>iPhone의 실시간 현황과 Dynamic Island</li>
+      </ul>
+    </div>
+    <div class="terms">
+      <p>Premium을 30일 동안 무료로 체험해 보세요. 체험이 끝나도 자동으로 결제되지 않고, 데이터와 설정은 그대로 남아요. 한 번만 구입하면 Premium을 계속 사용할 수 있고, 가족 공유도 지원해요. 구독은 없어요.</p>
+      <p>AikaTrail이 무료로 바뀌기 전에 구입했나요? <a href="#restore-purchases">이미 Premium을 사용할 수 있어요</a>.</p>
+    </div>
+  </section>
+
+  <section class="band gallery" id="screenshots" aria-labelledby="shots-title">
+    <div class="gallery-head">
+      <h2 id="shots-title">내 기기에서는 이렇게 보여요</h2>
+      <div class="switch" role="tablist" aria-label="기기">
+        <button role="tab" id="tab-iphone" aria-controls="viewer" aria-selected="true">iPhone</button>
+        <button role="tab" id="tab-duo" aria-controls="viewer" aria-selected="false" tabindex="-1">iPhone Duo</button>
+        <button role="tab" id="tab-ipad" aria-controls="viewer" aria-selected="false" tabindex="-1">iPad</button>
+      </div>
+    </div>
+    <div class="viewer" id="viewer" role="tabpanel" aria-labelledby="tab-iphone" data-set="iphone">
+      <div class="stage"><button type="button" class="zoom" id="zoom" aria-label="확대: iPhone의 AikaTrail: 시간 기록을 간단하게 - 활동을 고르고 측정 시작"><span class="device phone" id="device"><img id="shot" src="../images/iphone-18-pro-max-ko-01-today.jpg" alt="iPhone의 AikaTrail: 시간 기록을 간단하게 - 활동을 고르고 측정 시작" decoding="async"></span></button></div>
+      <div class="side">
+        <p class="caption" aria-live="polite"><strong id="cap-title">시간 기록을 간단하게</strong><span id="cap-sub">활동을 고르고 측정 시작</span><span class="count" id="cap-count">1 / 9</span></p>
+        <div class="steps">
+          <button type="button" class="nav" id="prev" aria-label="이전 스크린샷"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+          <button type="button" class="nav" id="next" aria-label="다음 스크린샷"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+        </div>
+        <div class="thumbs" id="thumbs" role="group" aria-label="스크린샷"></div>
+      </div>
+    </div>
+  </section>
+
+  <dialog class="lightbox" id="lightbox" aria-label="스크린샷">
+    <div class="device phone" id="lb-device"><img id="lb-img" alt=""></div>
+    <p class="lb-caption" id="lb-caption" aria-live="polite"></p>
+    <button type="button" class="lb-btn lb-close" id="lb-close" aria-label="닫기"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    <button type="button" class="lb-btn lb-prev" id="lb-prev" aria-label="이전 스크린샷"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <button type="button" class="lb-btn lb-next" id="lb-next" aria-label="다음 스크린샷"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+  </dialog>
+
+  <section class="band faq" id="faq">
+    <h2>자주 묻는 질문</h2>
+    <div class="topic">
+      <h3>Premium</h3>
+      <div class="answers">
+        <details id="premium">
+          <summary>무료 기능은 무엇이고, Premium에는 무엇이 더 있나요?</summary>
+          <p>시간 측정, 활동과 태그 정리, ‘기록’ 검색과 필터, 일 및 주 통계 확인과 이미지 공유는 무료예요. JSON 내보내기, 백업과 복원, 하루 시작 시간 변경도 계속 무료예요.</p>
+          <p>Premium에는 월, 연, 전체 통계, 통계 필터, CSV 내보내기, 측정 알림이 추가돼요. iPhone에서는 실시간 현황이 잠금 화면에 측정 시간을 보여 주고, 지원되는 모델에서는 Dynamic Island에도 표시돼요.</p>
+        </details>
+        <details>
+          <summary>30일 무료 체험은 어떻게 진행되나요?</summary>
+          <p id="trial">원한다면 <strong>설정 › Premium</strong>에서 무료 체험을 시작하세요. 30일이 지나면 자동으로 무료 기능으로 돌아가요. 요금은 청구되지 않고, 데이터와 설정은 그대로 남아요. 한 번만 구입하면 Premium을 계속 사용할 수 있고, 가족 공유도 지원해요. 가격은 App Store에서 확인할 수 있어요.</p>
+        </details>
+        <details id="restore-purchases">
+          <summary>AikaTrail을 이미 구입했어요. 다시 결제해야 하나요?</summary>
+          <p>아니요. AikaTrail이 무료로 바뀌기 전에 구입했다면 자동으로 Premium을 평생 사용할 수 있어요. 표시되지 않으면 <strong>설정 › Premium › 구입 항목 복원</strong>을 누르거나 <a href="#contact">문의해 주세요</a>.</p>
+        </details>
+      </div>
+    </div>
+    <div class="topic">
+      <h3>측정</h3>
+      <div class="answers">
+        <details id="start">
+          <summary>측정은 어떻게 시작하나요?</summary>
+          <p>‘오늘’에서 활동을 추가하세요. 이름을 입력하고, 원하면 태그, 아이콘, 색상도 고를 수 있어요. 활동을 선택하고 <strong>측정 시작</strong>을 누르세요. 쉴 때는 <strong>일시 정지</strong>와 <strong>재개</strong>를 사용하세요. 일시 정지한 시간은 세지 않아요. 다른 활동으로 바꾸기 전에 지금 측정을 종료하세요. 측정을 잊었다면 ‘기록’에서 <strong>+</strong>(iPad와 펼친 iPhone Duo에서는 달력 아래의 <strong>기록 추가</strong>)를 눌러 직접 추가할 수 있어요.</p>
+        </details>
+        <details id="tags">
+          <summary>태그와 활동 그룹은 어떻게 사용하나요?</summary>
+          <p>태그는 ‘공부’나 ‘업무’처럼 원할 때 붙이는 이름표예요. 태그가 다르면 여러 활동이 같은 이름을 쓸 수 있어요. 예를 들면 ‘독서’, ‘독서(공부)’, ‘독서(업무)’처럼요. ‘통계’에서는 활동별, 태그별로 시간을 보거나 이름이 같은 활동을 묶어서 볼 수 있어요. Premium에서는 활동과 태그로 필터링할 수 있어요. 선택한 태그가 모두 있는 기록만 포함되고, 활동도 선택했다면 그중 하나에 해당해야 해요. 또 Premium에서는 ‘통계’에서 그룹의 아이콘이나 이름을 눌러 그 안에 표시된 활동을 모두 선택할 수 있어요. ‘기록’에서는 같은 필터를 무료로 사용할 수 있고, 활동이나 태그 이름으로 기록을 검색할 수 있어요.</p>
+        </details>
+        <details id="day-start">
+          <summary>자정 넘어서까지 일해요. 하루를 더 늦게 시작할 수 있나요?</summary>
+          <p>네. ‘설정’에서 <strong>하루 시작 시간</strong>을 오전 11:59까지 원하는 시간으로 바꾸세요. 그 전에 측정한 시간은 ‘오늘’, ‘기록’, ‘통계’, 내보내기에서 전날에 포함돼요. ‘기록’에서는 각 기록이 시작한 날에 전체 길이로 표시돼요.</p>
+        </details>
+        <details id="reminders">
+          <summary>측정 알림은 어떻게 사용하나요?</summary>
+          <p>Premium에서는 ‘오늘’의 타이머 아래에 있는 알림을 누르고, 얼마나 측정하면 알려 줄지 고를 수 있어요. 알림은 기기에서 보내는 로컬 알림이에요. 일시 정지한 시간은 세지 않아요.</p>
+        </details>
+        <details id="archive">
+          <summary>기록은 남기고 활동만 숨길 수 있나요?</summary>
+          <p>네. <strong>관리</strong>에서 활동이나 태그를 보관하세요. ‘오늘’에서는 사라지지만 ‘통계’와 내보내기에는 계속 포함되고, 언제든지 복원할 수 있어요. 활동을 삭제하면 그 활동의 기록도 함께 삭제돼요.</p>
+        </details>
+      </div>
+    </div>
+    <div class="topic">
+      <h3>내 데이터</h3>
+      <div class="answers">
+        <details id="data">
+          <summary>데이터는 어디에 저장되나요? 계정이 필요한가요?</summary>
+          <p>AikaTrail은 시간 기록을 기기에 저장하고 개발자에게 전송하지 않아요. 계정 없이 오프라인에서도 측정할 수 있어요. 무료 체험과 구입은 App Store에서 처리해요. 기기의 iCloud 백업이나 컴퓨터 백업에는 앱 데이터가 포함될 수 있어요. 언제든지 데이터를 직접 백업하거나 복원하고, 내보내거나 공유할 수도 있어요. 자세한 내용은 <a href="../privacy.html" hreflang="en">개인정보 처리방침(영어)</a>에서 확인하세요.</p>
+        </details>
+        <details id="share-insights">
+          <summary>통계를 이미지로 공유할 수 있나요?</summary>
+          <p>네. ‘통계’에서 <strong>통계 공유</strong>를 누르고 개요나 세부 내역을 고르세요. 활동이 하나만 표시될 때는 활동 스포트라이트도 고를 수 있어요. 포맷은 세로, 스토리, 정사각형 중에서, 스타일은 클래식, 흰색, 짙은 남색 중에서 고르고, 날짜, 태그, 보조 통계를 표시할지 정할 수 있어요. 이미지는 기기에서 만들어지며, 공유하기 전에 미리 볼 수 있어요. 모든 이미지에는 AikaTrail 워터마크가 들어가요. 일 및 주 통계 공유는 무료예요. Premium에서는 월, 연, 전체 통계와 필터를 적용한 통계도 공유할 수 있어요.</p>
+        </details>
+        <details id="export">
+          <summary>데이터는 어떻게 내보내나요?</summary>
+          <p>‘통계’에서 <strong>데이터 내보내기</strong>를 누르세요. JSON을 고르면 완료된 모든 기록을 활동 이름, 태그, 일시 정지까지 포함해 무료로 내보낼 수 있어요. Premium에서는 CSV를 고르고 시작일과 종료일을 정한 다음 파일을 공유하거나 저장하세요. 시간은 현지 시간이나 UTC로, 태그는 한 열로 합치거나 태그마다 한 열씩, 행은 기록마다 한 행씩 또는 일시 정지 사이의 측정 구간마다 한 행씩 고를 수 있어요. 파일은 Numbers, Excel, Google 스프레드시트에서 열 수 있어요.</p>
+        </details>
+        <details id="backup">
+          <summary>데이터는 어떻게 백업하고 복원하나요?</summary>
+          <p><strong>설정 › 데이터 › 데이터 백업</strong>에서 활동, 태그, 기록을 <strong>하루 시작 시간</strong> 및 <strong>측정 알림</strong> 설정과 함께 ‘파일’에 저장하세요. 진행 중인 측정은 포함되지 않아요. 앱을 다시 설치하거나 새 iPhone으로 옮길 때처럼 같은 기기나 다른 기기에서 백업을 불러오려면 <strong>설정 › 데이터 › 백업에서 복원</strong>으로 이동하세요. 데이터를 바꾸기 전에 AikaTrail이 백업에 들어 있는 내용을 보여 줘요. 스타일, 언어, 실시간 현황, 통계 공유 설정은 기기마다 그대로 유지돼요.</p>
+        </details>
+        <details id="report">
+          <summary>문제가 생기면 어떻게 알리나요?</summary>
+          <p>‘설정’에서 <strong>진단 데이터 내보내기</strong>를 누르면 작은 오류 로그를 저장할 수 있어요. 오류 이벤트, 코드, 시간, 앱 버전과 빌드만 들어 있고, 활동 이름이나 기록은 절대 포함되지 않아요. 무슨 일이 있었는지 간단히 적고 이메일에 첨부해 주세요.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="band closing">
+    <div class="get-app">
+      <h2>AikaTrail을 사용해 볼까요?</h2>
+      <a class="store" href="https://apps.apple.com/app/id6830088450"><img src="../images/app-store-badge-ko.svg" alt="App Store에서 다운로드하기" width="162" height="50"></a>
+    </div>
+    <div class="contact" id="contact">
+      <h3>문의하기</h3>
+      <p>궁금한 점, 문제, 아이디어를 알려 주세요.</p>
+      <p>기기 모델과 iOS 버전도 함께 적어 주세요.</p>
+      <a class="button" href="mailto:konsta.support@gmail.com?subject=AikaTrail%20support">이메일 보내기</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="hem" aria-hidden="true"></div>
+  <p>AikaTrail은 시간 기록을 개발자에게 자동으로 전송하지 않아요.</p>
+  <p><a href="../privacy.html" hreflang="en">개인정보 처리방침(영어)</a></p>
+  <p>핀란드에서 개발 · iPhone과 iPad는 Apple Inc.의 상표예요.</p>
+</footer>
+
+<script>
+// The gallery's screenshots and texts. Each shot: [image name, frame class, title, subtitle, optional
+// description of the screen for its alt text].
+// Images come from tools/prepare-images.sh.
+window.GALLERY = {
+  base: "../images",
+  text: {
+    alt: (device, title, sub, desc) => desc ? `${device}의 AikaTrail: ${desc}` : `${device}의 AikaTrail: ${title} - ${sub}`,
+    zoom: alt => `확대: ${alt}`,
+    count: (n, total) => `${n} / ${total}`,
+    thumb: (n, title) => `스크린샷 ${n} 보기: ${title}`,
+  },
+  sets: {
+    iphone: { dir: "iphone-18-pro-max-ko", label: "iPhone", shots: [
+      ["01-today", "phone", "시간 기록을 간단하게", "활동을 고르고 측정 시작"],
+      ["02-sessions", "phone", "지난 기록을 달력에서 바로", "날짜를 눌러 확인하고, 활동과 태그로 필터링",
+        "‘기록’ 탭: 활동을 색 점으로 표시한 월 달력과 그 아래 그날의 기록"],
+      ["03-week", "phone", "내 시간, 어디에 썼을까요?", "일주일의 시간 사용을 한눈에"],
+      ["04-tags", "phone", "활동도 태그도 내 방식대로", "활동별, 태그별로 시간 확인"],
+      ["09-share", "phone", "통계를 이미지로 공유", "SNS에 올리거나 친구에게 보내기"],
+      ["05-groups", "phone", "같은 공부도 태그로 나눠서", "자격증도 영어도, 모아 보거나 따로 보기"],
+      ["06-day", "phone", "하루의 흐름을 타임라인으로", "날짜를 골라 하루가 어떻게 흘렀는지 확인"],
+      ["07-dark", "phone", "내 기록은 내 기기에", "오프라인 측정, 계정은 필요 없어요"],
+      ["08-export", "phone", "내 데이터 내보내기", "JSON은 무료, CSV는 Premium으로"],
+    ]},
+    duo: { dir: "iphone-duo-ko", label: "iPhone Duo", shots: [
+      ["01-today", "duo-folded", "시간 기록을 간단하게", "접은 채로 활동을 고르고 측정 시작"],
+      ["02-sessions", "duo-landscape", "지난 기록을 달력에서 바로", "날짜를 눌러 확인하고, 활동과 태그로 필터링",
+        "‘기록’ 탭: 활동을 색 점으로 표시한 월 달력과 그 옆 그날의 기록"],
+      ["03-week", "duo-landscape", "내 시간, 어디에 썼을까요?", "펼치면 기록 시간과 세부 내역을 나란히"],
+      ["04-tags", "duo-landscape", "활동도 태그도 내 방식대로", "활동별, 태그별로 시간 확인"],
+      ["09-share", "duo-portrait", "통계를 이미지로 공유", "SNS에 올리거나 친구에게 보내기"],
+      ["05-groups", "duo-landscape", "같은 공부도 태그로 나눠서", "자격증도 영어도, 모아 보거나 따로 보기"],
+      ["06-day", "duo-landscape", "하루의 흐름을 타임라인으로", "하루 타임라인과 세부 내역을 나란히"],
+      ["07-dark", "duo-portrait", "내 기록은 내 기기에", "오프라인 측정, 계정은 필요 없어요"],
+      ["08-export", "duo-portrait", "내 데이터 내보내기", "JSON은 무료, CSV는 Premium으로"],
+    ]},
+    ipad: { dir: "ipad-pro-13-ko", label: "iPad", shots: [
+      ["01-today", "ipad-landscape", "시간 기록을 간단하게", "활동을 고르고 측정 시작"],
+      ["02-sessions", "ipad-portrait", "지난 기록을 달력에서 바로", "날짜를 눌러 확인하고, 활동과 태그로 필터링",
+        "‘기록’ 탭: 활동을 색 점으로 표시한 월 달력과 그 옆 그날의 기록"],
+      ["03-week", "ipad-landscape", "내 시간, 어디에 썼을까요?", "일주일의 시간 사용을 한눈에"],
+      ["04-tags", "ipad-portrait", "활동도 태그도 내 방식대로", "활동별, 태그별로 시간 확인"],
+      ["09-share", "ipad-landscape", "통계를 이미지로 공유", "SNS에 올리거나 친구에게 보내기"],
+      ["05-groups", "ipad-landscape", "같은 공부도 태그로 나눠서", "자격증도 영어도, 모아 보거나 따로 보기"],
+      ["06-day", "ipad-portrait", "하루의 흐름을 타임라인으로", "날짜를 골라 하루가 어떻게 흘렀는지 확인"],
+      ["07-dark", "ipad-landscape", "내 기록은 내 기기에", "오프라인 측정, 계정은 필요 없어요"],
+      ["08-export", "ipad-portrait", "내 데이터 내보내기", "JSON은 무료, CSV는 Premium으로"],
+    ]},
+  },
+};
+</script>
+<script src="../assets/gallery.js"></script>
+<script src="../assets/week.js"></script>
+</body>
+</html>

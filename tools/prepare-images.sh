@@ -28,7 +28,7 @@ shrink() { # language device raw-file longest-edge; the JPEG is named device[-la
 }
 SHOTS="01-today 02-sessions 03-week 04-tags 05-groups 06-day 07-dark 08-export 09-share"
 # English filenames have no suffix. Other pages use their language code.
-for lang in en fi sv de es; do
+for lang in en fi sv de es zh-Hans zh-Hant ja ko; do
   for f in $SHOTS; do shrink "$lang" iphone-18-pro-max "$f.png" 1400; done
   shrink "$lang" iphone-duo 01-today.png 1400
   for f in 02-sessions 03-week 04-tags 05-groups 06-day 07-dark 08-export 09-share; do shrink "$lang" iphone-duo "$f.png" 1800; done

@@ -101,7 +101,7 @@ A tracked week is a Finnish rag rug on a painted floor. Every band is one sessio
 
 The page around the rug is plain: a pale green floor, deep spruce text, and sections that are broad flat bands across the page. Color comes from the app, and real app screens sit directly on the bands. In dark mode the floor turns deep green; the rug, screenshots, and colored bands stay the same.
 
-One stylesheet, `assets/site.css`, serves the five language pages and `privacy.html`. There is no build step.
+One stylesheet, `assets/site.css`, serves the nine language pages and `privacy.html`. There is no build step.
 
 **Key Characteristics:**
 - One woven image made from real sample data, not decoration.
@@ -166,6 +166,8 @@ One family throughout. Size, weight, and tight heading tracking make the hierarc
 
 **The System Font Rule.** System font only. No font files, no `@font-face`, no named webfonts.
 
+**The Full-Width Rule.** Chinese, Japanese, and Korean headings have no negative tracking and more line height (1.14 for the display size, 1.25 below it), because their letters already fill their boxes. Japanese and Korean display text is smaller: `clamp(42px, 5.9vw, 88px)`. Chinese and Japanese headings break only at a `<wbr>`, a space, or punctuation, so give a long one a `<wbr>` between phrases. Korean breaks only between words. The page's `lang` value picks the system font for each script.
+
 Times, totals, and counts use `tabular-nums`. Headings use `text-wrap: balance`, paragraphs `pretty`.
 
 ## Layout
@@ -179,7 +181,7 @@ Times, totals, and counts use `tabular-nums`. Headings use `text-wrap: balance`,
 - **759px and below:** the phone follows the offer at 78vw (up to 340px), cut off at a line below its summary card (`--cut`, set per language). Under the line the same week continues as cloth: heading and one-sentence explanation, activity buttons without totals, one horizontal strip per day (`.by-day`), then the week's totals. From 620px the phone (38vw) stands beside the headline and offer. Never put days and activities side by side: they read as one table.
 - **Always:** the phone is in view without scrolling at every width, so the page reads as a mobile app at once. Check this on a 390×664 view, about what a phone browser shows.
 
-The Finnish, Swedish, German, and Spanish texts are longer than the English. Check all five pages at desktop, tablet, and phone widths after a layout change.
+The Finnish, Swedish, German, and Spanish texts are longer than the English, and Chinese, Japanese, and Korean set headings differently. Check all nine pages at desktop, tablet, and phone widths after a layout change.
 
 ## Elevation & Depth
 
@@ -202,7 +204,7 @@ Device frames are drawn in CSS around raw captures. Each frame class sets the sc
 ### The Rug (signature)
 `tools/weave-rug.mjs` draws the images from `tools/rug-weeks.json`. Transparent overlays, one `<i>` per session, sit on top. Each has an activity class, a start (`--s`), and a size (`--w`) in percent of the rug's length. Choosing an activity covers the other bands with 86% floor color.
 
-There are three sample weeks: `en` for English, `fi` for Finnish and Swedish, `de` for German and Spanish. The footer hem reuses the English rug image on every page.
+There are three sample weeks: `en` for English, `fi` for Finnish and Swedish, `de` for German and Spanish, `ja` for Japanese, and `zh` for Korean and both Chinese pages. The Japanese, Korean, and Chinese weeks show other activities, which keep the class of the color they use: `read` and `read-work` are the two study activities, `write` is work documents, `guitar` reading, `yoga` the gym, and `walk` running or a walk. The footer hem reuses the English rug image on every page.
 
 **When the sample week in the screenshots changes:**
 1. Update `tools/rug-weeks.json`.
@@ -217,10 +219,10 @@ There are three sample weeks: `en` for English, `fi` for Finnish and Swedish, `d
 | Crop | Capture | x, y, w, h |
 |---|---|---|
 | `.timer` | `01-today` | 92, 400, 1136, 806 |
-| `.timeline` | `06-day` | 82, 1798, 1156, 396 (Spanish: y 2098) |
+| `.timeline` | `06-day` | 82, 1798, 1156, 396 (Spanish: y 2098; Chinese, Japanese, and Korean: y 1877) |
 | `.card` | `09-share` | 62, 514, 1196, 1496 |
 
-Recheck every crop in every language when screenshots change. Content can sit lower in one language, as it does in Spanish.
+Recheck every crop in every language when screenshots change. Content can sit lower in one language, as the timeline does in Spanish, Chinese, Japanese, and Korean.
 
 ### Buttons
 - **Email button:** solid ink, floor text, 600, at least 48px high. Hover underlines the text.
@@ -248,7 +250,7 @@ Keyboard focus is a 3px outline in `--focus`, offset 3px.
 ## Do's and Don'ts
 
 ### Do:
-- **Do** change all five language pages together, with the same structure, section IDs, and localized screenshots.
+- **Do** change all nine language pages together, with the same structure, section IDs, and localized screenshots.
 - **Do** check light and dark after any color change, and keep text at 4.5:1 or better.
 - **Do** keep the rug true to the data: one band per session, width from its minutes.
 - **Do** use real app captures, and recheck `.crop` numbers whenever they change.

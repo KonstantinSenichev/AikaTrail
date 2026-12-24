@@ -2,7 +2,10 @@
 // Every band is one session, as wide as its minutes; undyed cotton separates the days.
 // The sessions are in tools/rug-weeks.json: [day of December 2026, minutes, activity]. They come from the
 // app repository's app-store/tools/prepare_data.py, run as of the date each language's captures use
-// (English and Finnish/Swedish 2026-12-16, German/Spanish 2026-12-18; "--now ...T11:15 --finished").
+// (English and Finnish/Swedish 2026-12-16, German/Spanish 2026-12-18; "--now ...T11:15 --finished"). The Japanese,
+// Korean, and Chinese stories are their own ("--lang ja|ko|zh-Hans|zh-Hant --now 2026-12-24T20:08 --finished"); Korean and both
+// Chinese weeks have the same sessions, "zh" here. Their activities keep the names of the colors they use: "read" and
+// "read-work" are the two study activities, "write" documents, "guitar" reading, "yoga" the gym, and "walk" running or a walk.
 // Usage: node tools/weave-rug.mjs (needs cwebp). Writes assets/rug/ and prints the numbers the pages'
 // markup uses: the bands of the whole rug, and of the one-day strips phones show, in percent.
 import fs from "node:fs";

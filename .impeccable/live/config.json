@@ -1,5 +1,5 @@
 {
-  "files": ["index.html", "fi/index.html", "sv/index.html", "de/index.html", "es/index.html", "privacy.html"],
+  "files": ["index.html", "fi/index.html", "sv/index.html", "de/index.html", "es/index.html", "zh-Hans/index.html", "zh-Hant/index.html", "ja/index.html", "ko/index.html", "privacy.html"],
   "insertBefore": "</body>",
   "commentSyntax": "html",
   "cspChecked": true

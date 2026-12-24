@@ -363,6 +363,8 @@ footer p { margin-top: 20px; }
   .by-day { --rug-image: url("rug/week-en-2720.webp"); }
   :lang(fi) .by-day, :lang(sv) .by-day { --rug-image: url("rug/week-fi-2720.webp"); }
   :lang(de) .by-day, :lang(es) .by-day { --rug-image: url("rug/week-de-2720.webp"); }
+  :lang(zh) .by-day, :lang(ko) .by-day { --rug-image: url("rug/week-zh-2720.webp"); }
+  :lang(ja) .by-day { --rug-image: url("rug/week-ja-2720.webp"); }
   .cloth { position: relative; height: 38px; width: calc(var(--d) * 100%); background: var(--rug-image) var(--x) 0 / var(--k) 110px; filter: drop-shadow(0 3px 3px rgba(var(--shade), .28)); }
   .how { display: none; }
   .opening + #features { margin-top: 48px; }
@@ -385,3 +387,27 @@ footer p { margin-top: 20px; }
   .legend { grid-column: 1 / -1; }
 }
 @media (prefers-reduced-motion: reduce) { .week i, .answers summary::after { transition: none; } }
+
+/* Chinese, Japanese, and Korean: the full-width letters fill their boxes, so headings are not tightened, get more
+   room between lines, and are a little smaller. system-ui picks each language's own system font from the page's lang. */
+:is(:lang(zh), :lang(ja), :lang(ko)) :is(h1, h2, h3, dt, summary, .brand, .caption strong) { letter-spacing: 0; }
+:is(:lang(zh), :lang(ja), :lang(ko)) :is(h2, h3, .caption strong) { line-height: 1.25; }
+:is(:lang(zh), :lang(ja), :lang(ko)) h1 { line-height: 1.14; word-spacing: 0; }
+:is(:lang(ja), :lang(ko)) h1 { font-size: clamp(42px, 5.9vw, 88px); }
+:is(:lang(zh), :lang(ja), :lang(ko)) h2 { font-size: clamp(30px, 3.8vw, 52px); }
+/* Chinese and Japanese headings break only at the <wbr>s, spaces, and punctuation in the text; Korean text only between words. */
+:is(:lang(zh), :lang(ja)) :is(h1, h2, .brand), :lang(ko) { word-break: keep-all; overflow-wrap: break-word; }
+:is(:lang(zh), :lang(ja)) .sections { flex-wrap: wrap; }
+:is(:lang(zh), :lang(ja)) .sections a { white-space: nowrap; }
+/* A Chinese question that needs two lines does not leave one letter on the second. */
+:lang(zh) summary { text-wrap: balance; }
+/* No Japanese line starts with a small kana or a long-vowel mark. Where the browser can, short lines break between phrases. */
+:lang(ja) { line-break: strict; }
+:lang(ja) :is(h3, dt, summary, .caption) { word-break: auto-phrase; }
+@media (max-width: 759px) {
+  :is(:lang(ja), :lang(ko)) h1 { font-size: clamp(34px, 11.4vw, 70px); }
+  :is(:lang(zh), :lang(ja), :lang(ko)) .intro h2 { font-size: 26px; }
+}
+@media (min-width: 620px) and (max-width: 759px) {
+  :is(:lang(ja), :lang(ko)) h1 { font-size: 6vw; }
+}

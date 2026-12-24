@@ -25,5 +25,23 @@
     [11, 35, "walk"], [11, 85, "write"], [11, 60, "read-work"], [11, 73, "write"], [11, 55, "read-work"], [11, 40, "yoga"], [11, 45, "guitar"], [11, 25, "read"],
     [12, 75, "walk"], [12, 55, "yoga"], [12, 60, "read"], [12, 60, "write"], [12, 40, "guitar"], [12, 40, "read"],
     [13, 45, "yoga"], [13, 64, "read"], [13, 40, "write"], [13, 35, "guitar"], [13, 50, "read"]
+  ],
+  "ja": [
+    [13, 45, "walk"], [13, 105, "read"], [13, 70, "yoga"], [13, 60, "guitar"], [13, 45, "read-work"],
+    [14, 45, "read-work"], [14, 60, "write"], [14, 20, "walk"], [14, 75, "write"], [14, 25, "yoga"], [14, 68, "read"], [14, 40, "guitar"],
+    [15, 50, "read-work"], [15, 65, "write"], [15, 65, "write"], [15, 90, "read"], [15, 35, "guitar"],
+    [16, 20, "read-work"], [16, 90, "write"], [16, 40, "walk"], [16, 60, "write"], [16, 30, "yoga"], [16, 75, "read"], [16, 15, "guitar"],
+    [17, 45, "read-work"], [17, 75, "write"], [17, 20, "walk"], [17, 80, "read"], [17, 25, "guitar"],
+    [18, 35, "read-work"], [18, 65, "write"], [18, 55, "yoga"], [18, 69, "read"], [18, 40, "guitar"],
+    [19, 91, "read"], [19, 56, "guitar"], [19, 30, "read-work"]
+  ],
+  "zh": [
+    [13, 60, "walk"], [13, 115, "read"], [13, 60, "yoga"], [13, 75, "guitar"], [13, 55, "read-work"],
+    [14, 50, "read-work"], [14, 60, "write"], [14, 50, "write"], [14, 55, "yoga"], [14, 75, "read"], [14, 30, "guitar"],
+    [15, 40, "read-work"], [15, 55, "write"], [15, 55, "write"], [15, 35, "walk"], [15, 65, "read"], [15, 25, "guitar"],
+    [16, 20, "read-work"], [16, 60, "write"], [16, 55, "write"], [16, 55, "yoga"], [16, 65, "read"],
+    [17, 40, "read-work"], [17, 70, "write"], [17, 50, "write"], [17, 45, "walk"], [17, 20, "guitar"],
+    [18, 45, "read-work"], [18, 60, "write"], [18, 35, "write"], [18, 40, "yoga"], [18, 90, "read"],
+    [19, 90, "read"], [19, 60, "guitar"], [19, 25, "read-work"]
   ]
 }

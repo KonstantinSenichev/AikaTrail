@@ -5,7 +5,7 @@
 Key facts:
 
 - Platforms: iPhone and iPad only.
-- Languages: English, Finnish, Swedish, German, and Spanish.
+- Languages: English, Finnish, Swedish, German, Spanish, Simplified Chinese, Traditional Chinese, Japanese, and Korean.
 - Free: time tracking; activities, tags, and groups; Sessions with calendar, search, filters, and sessions added by hand; Day and Week insights, also as images; JSON export; backup and restore; custom day start.
 - Premium: Month, Year, and All time insights; Insights filters; sharing longer periods and filtered views; CSV export for any date range; session reminders; and, on iPhone, a Live Activity on the Lock Screen and in the Dynamic Island on supported models.
 - Trial: optional and free for 30 days. When it ends, nothing is charged, the free features remain, and data and settings stay.
@@ -27,3 +27,7 @@ Key facts:
 - [Svenska](https://senichev.com/AikaTrail/sv/): the website in Swedish
 - [Deutsch](https://senichev.com/AikaTrail/de/): the website in German
 - [Español](https://senichev.com/AikaTrail/es/): the website in Spanish
+- [简体中文](https://senichev.com/AikaTrail/zh-Hans/): the website in Simplified Chinese
+- [繁體中文](https://senichev.com/AikaTrail/zh-Hant/): the website in Traditional Chinese
+- [日本語](https://senichev.com/AikaTrail/ja/): the website in Japanese
+- [한국어](https://senichev.com/AikaTrail/ko/): the website in Korean

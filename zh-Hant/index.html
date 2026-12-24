@@ -1,0 +1,415 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AikaTrail - 重視隱私的 iPhone 與 iPad 時間記錄 App</title>
+<meta name="description" content="在 iPhone 和 iPad 上免費記錄時間，離線也能計時。Premium 可免費試用 30 天，之後單次購買即可解鎖。沒有廣告，也沒有訂閱。">
+<link rel="canonical" href="https://senichev.com/AikaTrail/zh-Hant/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AikaTrail">
+<meta property="og:title" content="AikaTrail - 重視隱私的 iPhone 與 iPad 時間記錄 App">
+<meta property="og:description" content="在 iPhone 和 iPad 上免費記錄時間，離線也能計時。Premium 可免費試用 30 天，之後單次購買即可解鎖。沒有廣告，也沒有訂閱。">
+<meta property="og:url" content="https://senichev.com/AikaTrail/zh-Hant/">
+<meta property="og:image" content="https://senichev.com/AikaTrail/images/full/ipad-pro-13-zh-Hant-01-today.jpg">
+<meta property="og:image:width" content="2752">
+<meta property="og:image:height" content="2064">
+<meta property="og:image:alt" content="iPad 上的 AikaTrail：「今天」畫面，顯示活動和正在進行的計時">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="fi_FI">
+<meta property="og:locale:alternate" content="sv_SE">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta property="og:locale:alternate" content="ja_JP">
+<meta property="og:locale:alternate" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../images/favicon.png">
+<link rel="apple-touch-icon" href="../images/app-icon.png">
+<link rel="alternate" hreflang="en" href="https://senichev.com/AikaTrail/">
+<link rel="alternate" hreflang="fi" href="https://senichev.com/AikaTrail/fi/">
+<link rel="alternate" hreflang="sv" href="https://senichev.com/AikaTrail/sv/">
+<link rel="alternate" hreflang="de" href="https://senichev.com/AikaTrail/de/">
+<link rel="alternate" hreflang="es" href="https://senichev.com/AikaTrail/es/">
+<link rel="alternate" hreflang="zh-Hans" href="https://senichev.com/AikaTrail/zh-Hans/">
+<link rel="alternate" hreflang="zh-Hant" href="https://senichev.com/AikaTrail/zh-Hant/">
+<link rel="alternate" hreflang="ja" href="https://senichev.com/AikaTrail/ja/">
+<link rel="alternate" hreflang="ko" href="https://senichev.com/AikaTrail/ko/">
+<link rel="alternate" hreflang="x-default" href="https://senichev.com/AikaTrail/">
+<link rel="stylesheet" href="../assets/site.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "MobileApplication",
+ "name": "AikaTrail: 時間記錄",
+ "alternateName": "AikaTrail",
+ "url": "https://senichev.com/AikaTrail/zh-Hant/",
+ "description": "在 iPhone 和 iPad 上免費記錄時間，離線也能計時。Premium 可免費試用 30 天，之後單次購買即可解鎖。沒有廣告，也沒有訂閱。",
+ "operatingSystem": "iOS, iPadOS",
+ "applicationCategory": "BusinessApplication",
+ "applicationSubCategory": "時間記錄",
+ "inLanguage": [
+  "en",
+  "fi",
+  "sv",
+  "de",
+  "es",
+  "zh-Hans",
+  "zh-Hant",
+  "ja",
+  "ko"
+ ],
+ "installUrl": "https://apps.apple.com/app/id6830088450",
+ "sameAs": [
+  "https://apps.apple.com/app/id6830088450"
+ ],
+ "image": "https://senichev.com/AikaTrail/images/app-icon.png",
+ "screenshot": "https://senichev.com/AikaTrail/images/iphone-18-pro-max-zh-Hant-01-today.jpg",
+ "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+ "featureList": [
+  "點一下就能開始、暫停、繼續和停止計時",
+  "標籤和同名活動分組",
+  "依日期查看紀錄，提供月曆、搜尋和篩選，也可手動補記",
+  "免費的「日」和「週」統計，可分享成圖片",
+  "Premium 增加「月」、「年」和「全部」統計、統計篩選、CSV 輸出和計時提醒。在 iPhone 上，即時動態會在鎖定畫面顯示計時，支援的機型也會顯示在動態島。",
+  "免費輸出 JSON、備份與回復",
+  "離線計時，不需要帳號，沒有廣告",
+  "針對 iPhone、iPhone Duo 和 iPad 最佳化"
+ ]
+}
+</script>
+</head>
+<body>
+
+<header class="top">
+  <a class="brand" href="./" aria-current="page"><img src="../images/app-icon.png" alt="" width="36" height="36"><span>AikaTrail: 時間記錄</span></a>
+  <nav class="sections" aria-label="本頁內容">
+  <a href="#screenshots">截圖</a>
+  <a href="#faq">常見問題</a>
+  <a href="#contact">聯絡我們</a>
+  </nav>
+  <details class="lang">
+    <summary aria-label="語言：繁體中文"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span>繁體中文</span></summary>
+    <ul>
+      <li><a href="../?lang=en" hreflang="en" lang="en">English</a></li>
+      <li><a href="../fi/" hreflang="fi" lang="fi">Suomi</a></li>
+      <li><a href="../sv/" hreflang="sv" lang="sv">Svenska</a></li>
+      <li><a href="../de/" hreflang="de" lang="de">Deutsch</a></li>
+      <li><a href="../es/" hreflang="es" lang="es">Español</a></li>
+      <li><a href="../zh-Hans/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li>
+      <li><a href="./" hreflang="zh-Hant" lang="zh-Hant" aria-current="page">繁體中文</a></li>
+      <li><a href="../ja/" hreflang="ja" lang="ja">日本語</a></li>
+      <li><a href="../ko/" hreflang="ko" lang="ko">한국어</a></li>
+    </ul>
+  </details>
+</header>
+
+<main>
+  <section class="opening">
+    <div class="pitch">
+      <h1>看看時間<br>花在哪裡</h1>
+      <div class="offer">
+        <p>選個活動，就能開始計時。AikaTrail 在 iPhone、iPhone&nbsp;Duo 和 iPad 上記錄你的時間，資料留在裝置上，離線也能計時。</p>
+        <a class="store" href="https://apps.apple.com/app/id6830088450"><img src="../images/app-store-badge-zh-Hant.svg" alt="在 App Store 下載" width="136" height="50"></a>
+        <p class="price">基本計時功能免費。Premium 為單次購買，可先免費試用 30 天。</p>
+      </div>
+    </div>
+
+    <!-- The week in this page's own screenshots, woven by tools/weave-rug.mjs. Each <i> covers one session's
+         band (start and size in percent), so choosing an activity can fade the others. Phones show the same rug
+         cut into one strip per day (.by-day) instead of the whole one (.loom). -->
+    <div class="week" id="week">
+      <div class="loom">
+        <div class="rug">
+          <picture>
+            <source media="(max-width: 759px)" srcset="../assets/rug/week-zh-2720.webp">
+            <img src="../assets/rug/week-zh-2720.webp" srcset="../assets/rug/week-zh-1360.webp 1360w, ../assets/rug/week-zh-2720.webp 2720w" sizes="80vw" alt="編織地毯，每條色帶代表範例週裡的一筆紀錄" width="2720" height="720" fetchpriority="high">
+          </picture>
+          <div class="bands" aria-hidden="true"><i class="walk" style="--s:2.716%;--w:2.716%"></i><i class="read" style="--s:5.432%;--w:5.206%"></i><i class="yoga" style="--s:10.638%;--w:2.716%"></i><i class="guitar" style="--s:13.354%;--w:3.395%"></i><i class="read-work" style="--s:16.75%;--w:2.49%"></i><i class="read-work" style="--s:20.779%;--w:2.263%"></i><i class="write" style="--s:23.042%;--w:2.716%"></i><i class="write" style="--s:25.758%;--w:2.263%"></i><i class="yoga" style="--s:28.022%;--w:2.49%"></i><i class="read" style="--s:30.512%;--w:3.395%"></i><i class="guitar" style="--s:33.907%;--w:1.358%"></i><i class="read-work" style="--s:36.804%;--w:1.811%"></i><i class="write" style="--s:38.615%;--w:2.49%"></i><i class="write" style="--s:41.105%;--w:2.49%"></i><i class="walk" style="--s:43.594%;--w:1.584%"></i><i class="read" style="--s:45.179%;--w:2.943%"></i><i class="guitar" style="--s:48.121%;--w:1.132%"></i><i class="read-work" style="--s:50.792%;--w:0.905%"></i><i class="write" style="--s:51.698%;--w:2.716%"></i><i class="write" style="--s:54.414%;--w:2.49%"></i><i class="yoga" style="--s:56.904%;--w:2.49%"></i><i class="read" style="--s:59.393%;--w:2.943%"></i><i class="read-work" style="--s:63.875%;--w:1.811%"></i><i class="write" style="--s:65.686%;--w:3.169%"></i><i class="write" style="--s:68.855%;--w:2.263%"></i><i class="walk" style="--s:71.118%;--w:2.037%"></i><i class="guitar" style="--s:73.155%;--w:0.905%"></i><i class="read-work" style="--s:75.6%;--w:2.037%"></i><i class="write" style="--s:77.637%;--w:2.716%"></i><i class="write" style="--s:80.353%;--w:1.584%"></i><i class="yoga" style="--s:81.938%;--w:1.811%"></i><i class="read" style="--s:83.748%;--w:4.074%"></i><i class="read" style="--s:89.362%;--w:4.074%"></i><i class="guitar" style="--s:93.436%;--w:2.716%"></i><i class="read-work" style="--s:96.152%;--w:1.132%"></i></div>
+        </div>
+        <ol class="days" aria-hidden="true"><li style="--s:2.716%">週日 13</li><li style="--s:20.779%">週一 14</li><li style="--s:36.804%">週二 15</li><li style="--s:50.792%">週三 16</li><li style="--s:63.875%">週四 17</li><li style="--s:75.6%">週五 18</li><li style="--s:89.362%">週六 19</li></ol>
+      </div>
+      <div class="legend">
+        <div class="intro">
+          <h2>一週時間，<wbr>逐筆呈現</h2>
+          <p>每條色帶代表一筆紀錄：時間越長，色帶越寬。點選一個活動，就只看它的紀錄。</p>
+        </div>
+        <div class="picks" id="picks" role="group" aria-label="只看一個活動">
+          <button type="button" aria-pressed="false" data-activity="read" data-share="學習：12&nbsp;小時 55&nbsp;分鐘，占記錄時間的 41%"><span class="dye read"></span><b>學習</b> <span>12&nbsp;小時 55&nbsp;分鐘</span></button>
+          <button type="button" aria-pressed="false" data-activity="write" data-share="寫報告：9&nbsp;小時 10&nbsp;分鐘，占記錄時間的 29%"><span class="dye write"></span><b>寫報告</b> <span>9&nbsp;小時 10&nbsp;分鐘</span></button>
+          <button type="button" aria-pressed="false" data-activity="yoga" data-share="健身：3&nbsp;小時 30&nbsp;分鐘，占記錄時間的 11%"><span class="dye yoga"></span><b>健身</b> <span>3&nbsp;小時 30&nbsp;分鐘</span></button>
+          <button type="button" aria-pressed="false" data-activity="guitar" data-share="閱讀：3&nbsp;小時 30&nbsp;分鐘，占記錄時間的 11%"><span class="dye guitar"></span><b>閱讀</b> <span>3&nbsp;小時 30&nbsp;分鐘</span></button>
+          <button type="button" aria-pressed="false" data-activity="walk" data-share="跑步：2&nbsp;小時 20&nbsp;分鐘，占記錄時間的 8%"><span class="dye walk"></span><b>跑步</b> <span>2&nbsp;小時 20&nbsp;分鐘</span></button>
+        </div>
+        <ol class="by-day" role="img" aria-label="編織地毯，每條色帶代表範例週裡的一筆紀錄">
+          <li><span>週日</span><span class="cloth" style="--d:1;--x:3.25%;--k:605.18%"><i class="walk" style="--s:0%;--w:16.44%"></i><i class="read" style="--s:16.44%;--w:31.51%"></i><i class="yoga" style="--s:47.94%;--w:16.44%"></i><i class="guitar" style="--s:64.38%;--w:20.55%"></i><i class="read-work" style="--s:84.93%;--w:15.07%"></i></span></li>
+          <li><span>週一</span><span class="cloth" style="--d:0.88;--x:24.3%;--k:690.32%"><i class="read-work" style="--s:0%;--w:15.62%"></i><i class="write" style="--s:15.62%;--w:18.75%"></i><i class="write" style="--s:34.37%;--w:15.62%"></i><i class="yoga" style="--s:50%;--w:17.19%"></i><i class="read" style="--s:67.19%;--w:23.44%"></i><i class="guitar" style="--s:90.63%;--w:9.37%"></i></span></li>
+          <li><span>週二</span><span class="cloth" style="--d:0.75;--x:42.04%;--k:803.28%"><i class="read-work" style="--s:0%;--w:14.55%"></i><i class="write" style="--s:14.55%;--w:20%"></i><i class="write" style="--s:34.55%;--w:20%"></i><i class="walk" style="--s:54.54%;--w:12.72%"></i><i class="read" style="--s:67.27%;--w:23.64%"></i><i class="guitar" style="--s:90.91%;--w:9.09%"></i></span></li>
+          <li><span>週三</span><span class="cloth" style="--d:0.7;--x:57.42%;--k:866.25%"><i class="read-work" style="--s:0%;--w:7.84%"></i><i class="write" style="--s:7.85%;--w:23.53%"></i><i class="write" style="--s:31.38%;--w:21.57%"></i><i class="yoga" style="--s:52.95%;--w:21.57%"></i><i class="read" style="--s:74.51%;--w:25.49%"></i></span></li>
+          <li><span>週四</span><span class="cloth" style="--d:0.62;--x:71.12%;--k:981.84%"><i class="read-work" style="--s:0%;--w:17.78%"></i><i class="write" style="--s:17.78%;--w:31.11%"></i><i class="write" style="--s:48.9%;--w:22.22%"></i><i class="walk" style="--s:71.11%;--w:20%"></i><i class="guitar" style="--s:91.11%;--w:8.89%"></i></span></li>
+          <li><span>週五</span><span class="cloth" style="--d:0.74;--x:86.13%;--k:818.2%"><i class="read-work" style="--s:0%;--w:16.67%"></i><i class="write" style="--s:16.67%;--w:22.22%"></i><i class="write" style="--s:38.89%;--w:12.96%"></i><i class="yoga" style="--s:51.86%;--w:14.82%"></i><i class="read" style="--s:66.67%;--w:33.33%"></i></span></li>
+          <li><span>週六</span><span class="cloth" style="--d:0.48;--x:97.05%;--k:1262.31%"><i class="read" style="--s:0%;--w:51.43%"></i><i class="guitar" style="--s:51.43%;--w:34.28%"></i><i class="read-work" style="--s:85.71%;--w:14.29%"></i></span></li>
+        </ol>
+        <p class="note" id="week-note" aria-live="polite">範例週：35 筆紀錄，共 31&nbsp;小時 25&nbsp;分鐘。 <span class="how">每條色帶代表一筆紀錄，時間越長，色帶越寬。點選一個活動，就只看它的紀錄。</span></p>
+      </div>
+      <div class="hero-phone"><span class="device phone"><img src="../images/iphone-18-pro-max-zh-Hant-03-week.jpg" srcset="../images/iphone-18-pro-max-zh-Hant-03-week.jpg 644w, ../images/full/iphone-18-pro-max-zh-Hant-03-week.jpg 1320w" sizes="300px" alt="iPhone 上的「統計」：同一週依活動和依日期的時間" width="644" height="1400" decoding="async"></span></div>
+    </div>
+  </section>
+
+  <div id="features">
+    <section class="band track">
+      <span class="crop timer" style="--x: 92; --y: 400; --w: 1136; --h: 806"><img src="../images/iphone-18-pro-max-zh-Hant-01-today.jpg" srcset="../images/iphone-18-pro-max-zh-Hant-01-today.jpg 644w, ../images/full/iphone-18-pro-max-zh-Hant-01-today.jpg 1320w" sizes="(max-width: 520px) 100vw, 480px" alt="「今天」畫面：「學習」已計時 24 分鐘，下方是「暫停」和「停止計時」按鈕" width="644" height="1400" decoding="async" loading="lazy"></span>
+      <div class="copy">
+        <h2>記錄時間，<wbr>簡單就好</h2>
+        <p class="lead">選個活動，點一下<strong>開始計時</strong>。暫停、繼續或停止，也只要點一下。暫停的時間不會計入總時間。</p>
+        <dl class="notes">
+          <div><dt>忘了開始？</dt><dd>事後在「紀錄」手動補上就好。忘了停止？修改結束時間即可。</dd></div>
+          <div><dt>計時提醒 <span class="premium">Premium</span></dt><dd>設定一段時間，計時達到後就會提醒你。</dd></div>
+          <div><dt>在鎖定畫面查看 <span class="premium">Premium</span></dt><dd>在 iPhone 上，即時動態會在鎖定畫面顯示計時，支援的機型也會顯示在動態島。</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="band rhythm">
+      <div class="copy">
+        <h2>找出你的節奏</h2>
+        <p class="lead">看看一天是怎麼過的。每筆紀錄都排在它發生的時間，暫停的地方則是空白。</p>
+      </div>
+      <span class="crop timeline" style="--x: 82; --y: 1877; --w: 1156; --h: 396"><img src="../images/iphone-18-pro-max-zh-Hant-06-day.jpg" srcset="../images/iphone-18-pro-max-zh-Hant-06-day.jpg 644w, ../images/full/iphone-18-pro-max-zh-Hant-06-day.jpg 1320w" sizes="(max-width: 1100px) 100vw, 760px" alt="「統計」中的「你的節奏」：一天的紀錄以彩色方塊排在時間軸上" width="644" height="1400" decoding="async" loading="lazy"></span>
+      <dl class="notes across">
+        <div><dt>「日」和「週」統計免費</dt><dd>依活動或標籤查看時間。Premium 增加「月」、「年」和「全部」統計，以及篩選。</dd></div>
+        <div><dt>名稱相同，標籤不同</dt><dd>準備證照和學英文，可以共用「學習」這個名稱。<a href="#tags">合併或分開查看</a>都可以。</dd></div>
+        <div><dt>常常過了午夜才睡？</dt><dd><a href="#day-start">每日開始時間</a>最晚可設為上午 11:59，凌晨的時間會算在前一天。</dd></div>
+      </dl>
+    </section>
+
+    <section class="band take">
+      <div class="copy">
+        <h2>帶走你的資料</h2>
+        <dl class="notes">
+          <div><dt>分享</dt><dd>把一天或一週的統計做成<a href="#share-insights">圖片分享</a>，可選直式、限時動態或方形。圖片在你的裝置上製作，並帶有 AikaTrail 浮水印。</dd></div>
+          <div><dt>輸出</dt><dd>免費將所有已完成的紀錄<a href="#export">輸出</a>為 JSON。使用 Premium，還能將任何日期範圍輸出為 CSV。</dd></div>
+          <div><dt>備份</dt><dd>將<a href="#backup">備份</a>儲存到「檔案」，並在這部或另一部裝置上回復。不提供裝置間同步。</dd></div>
+        </dl>
+      </div>
+      <span class="crop card" style="--x: 62; --y: 514; --w: 1196; --h: 1496"><img src="../images/iphone-18-pro-max-zh-Hant-09-share.jpg" srcset="../images/iphone-18-pro-max-zh-Hant-09-share.jpg 644w, ../images/full/iphone-18-pro-max-zh-Hant-09-share.jpg 1320w" sizes="(max-width: 759px) 90vw, 480px" alt="用「分享統計」製作的圖片：一週總時間和各活動明細" width="644" height="1400" decoding="async" loading="lazy"></span>
+    </section>
+
+    <section class="band private">
+      <h2>你的時間紀錄，<wbr>留在裝置上</h2>
+      <div>
+        <p class="lead">不需要帳號，沒有廣告，也沒有分析。除非你自己分享、輸出或備份，歷史紀錄只會留在你的裝置上，不會傳送給開發者。</p>
+        <p><a href="../privacy.html" hreflang="en">閱讀隱私權政策（英文）</a></p>
+      </div>
+    </section>
+  </div>
+
+  <section class="band plans">
+    <h2>免費功能與 <wbr>Premium</h2>
+    <div class="plan"><h3>永久免費</h3>
+      <ul>
+        <li>計時</li>
+        <li>活動、標籤和分組</li>
+        <li>「紀錄」，含月曆、搜尋和篩選</li>
+        <li>「日」和「週」統計，可分享成圖片</li>
+        <li>JSON 輸出</li>
+        <li>備份與回復</li>
+        <li>自訂每日開始時間</li>
+      </ul>
+    </div>
+    <div class="plan"><h3>Premium</h3>
+      <ul>
+        <li>「月」、「年」和「全部」統計</li>
+        <li>統計篩選</li>
+        <li>分享更長期間和篩選後的統計</li>
+        <li>將任何日期範圍輸出為 CSV</li>
+        <li>計時提醒</li>
+        <li>iPhone 上的即時動態與動態島</li>
+      </ul>
+    </div>
+    <div class="terms">
+      <p>免費試用 Premium 30 天。到期不會自動扣款，資料和設定都會保留。單次購買即可永久解鎖 Premium，支援「家人共享」，無需訂閱。</p>
+      <p>在 AikaTrail 改為免費之前就已購買？<a href="#restore-purchases">你已經擁有 Premium</a>。</p>
+    </div>
+  </section>
+
+  <section class="band gallery" id="screenshots" aria-labelledby="shots-title">
+    <div class="gallery-head">
+      <h2 id="shots-title">在你的裝置上<wbr>看看效果</h2>
+      <div class="switch" role="tablist" aria-label="裝置">
+        <button role="tab" id="tab-iphone" aria-controls="viewer" aria-selected="true">iPhone</button>
+        <button role="tab" id="tab-duo" aria-controls="viewer" aria-selected="false" tabindex="-1">iPhone Duo</button>
+        <button role="tab" id="tab-ipad" aria-controls="viewer" aria-selected="false" tabindex="-1">iPad</button>
+      </div>
+    </div>
+    <div class="viewer" id="viewer" role="tabpanel" aria-labelledby="tab-iphone" data-set="iphone">
+      <div class="stage"><button type="button" class="zoom" id="zoom" aria-label="放大：iPhone 上的 AikaTrail：記錄時間，簡單就好。選個活動，開始計時"><span class="device phone" id="device"><img id="shot" src="../images/iphone-18-pro-max-zh-Hant-01-today.jpg" alt="iPhone 上的 AikaTrail：記錄時間，簡單就好。選個活動，開始計時" decoding="async"></span></button></div>
+      <div class="side">
+        <p class="caption" aria-live="polite"><strong id="cap-title">記錄時間，簡單就好</strong><span id="cap-sub">選個活動，開始計時</span><span class="count" id="cap-count">1 / 9</span></p>
+        <div class="steps">
+          <button type="button" class="nav" id="prev" aria-label="上一張截圖"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+          <button type="button" class="nav" id="next" aria-label="下一張截圖"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+        </div>
+        <div class="thumbs" id="thumbs" role="group" aria-label="截圖"></div>
+      </div>
+    </div>
+  </section>
+
+  <dialog class="lightbox" id="lightbox" aria-label="截圖">
+    <div class="device phone" id="lb-device"><img id="lb-img" alt=""></div>
+    <p class="lb-caption" id="lb-caption" aria-live="polite"></p>
+    <button type="button" class="lb-btn lb-close" id="lb-close" aria-label="關閉"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    <button type="button" class="lb-btn lb-prev" id="lb-prev" aria-label="上一張截圖"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <button type="button" class="lb-btn lb-next" id="lb-next" aria-label="下一張截圖"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+  </dialog>
+
+  <section class="band faq" id="faq">
+    <h2>常見問題</h2>
+    <div class="topic">
+      <h3>Premium</h3>
+      <div class="answers">
+        <details id="premium">
+          <summary>哪些功能免費？Premium 多了什麼？</summary>
+          <p>計時、整理活動和標籤、搜尋和篩選「紀錄」、查看「日」和「週」統計並分享成圖片，全部免費。JSON 輸出、備份與回復，以及自訂每日開始時間也一直免費。</p>
+          <p>Premium 增加「月」、「年」和「全部」統計、統計篩選、CSV 輸出和計時提醒。在 iPhone 上，即時動態會在鎖定畫面顯示計時，支援的機型也會顯示在動態島。</p>
+        </details>
+        <details>
+          <summary>30 天免費試用怎麼進行？</summary>
+          <p id="trial">在<strong>設定 › Premium</strong> 開始免費試用，要不要試用由你決定。30 天後會自動回到免費功能，不會扣款，資料和設定都會保留。單次購買即可永久解鎖 Premium，並支援「家人共享」。App Store 會顯示當地價格。</p>
+        </details>
+        <details id="restore-purchases">
+          <summary>我已經買過 AikaTrail，還要再付費嗎？</summary>
+          <p>不用。如果你在 AikaTrail 改為免費之前就已購買，會自動永久擁有 Premium。如果沒有顯示，請點一下<strong>設定 › Premium › 回復購買項目</strong>，或<a href="#contact">聯絡我們</a>。</p>
+        </details>
+      </div>
+    </div>
+    <div class="topic">
+      <h3>計時</h3>
+      <div class="answers">
+        <details id="start">
+          <summary>要怎麼開始計時？</summary>
+          <p>在「今天」新增一個活動：輸入名稱，也可以加上標籤、圖像和顏色。選取活動後，點一下<strong>開始計時</strong>。休息時使用<strong>暫停</strong>和<strong>繼續</strong>，暫停的時間不會計入。切換到其他活動前，請先停止目前的計時。忘了計時？在「紀錄」點一下 <strong>+</strong>（在 iPad 和展開的 iPhone Duo 上，是月曆下方的<strong>新增紀錄</strong>），就能手動補記。</p>
+        </details>
+        <details id="tags">
+          <summary>標籤和活動分組怎麼用？</summary>
+          <p>標籤可加可不加，例如「學習」或「工作」。只要標籤不同，好幾個活動可以用同一個名稱，例如「閱讀」、「閱讀（學習）」和「閱讀（工作）」。在「統計」中，你可以依活動或標籤查看時間，也可以把同名活動合併顯示。使用 Premium，還能依活動和標籤篩選：紀錄必須包含你選的所有標籤；如果也選了活動，則必須屬於其中之一。使用 Premium 時，在「統計」點一下分組的圖像或名稱，就能選取該組列出的所有活動。「紀錄」的同樣篩選是免費的，也可以用活動或標籤名稱搜尋紀錄。</p>
+        </details>
+        <details id="day-start">
+          <summary>我常常忙到午夜以後，一天可以晚一點開始嗎？</summary>
+          <p>可以。在「設定」調整<strong>每日開始時間</strong>，最晚可設為上午 11:59。在此之前記錄的時間，在「今天」、「紀錄」、「統計」和輸出中都會算在前一天。在「紀錄」中，每筆紀錄會以完整時間列在它開始的那一天。</p>
+        </details>
+        <details id="reminders">
+          <summary>計時提醒怎麼用？</summary>
+          <p>使用 Premium 時，在「今天」點一下計時下方的提醒，選擇計時多久後提醒你。提醒是裝置上的本機通知，暫停的時間不計算在內。</p>
+        </details>
+        <details id="archive">
+          <summary>可以隱藏活動，但保留歷史紀錄嗎？</summary>
+          <p>可以。在<strong>管理</strong>中封存活動或標籤。它不再顯示在「今天」，但仍會計入「統計」和輸出，你可以隨時還原。刪除活動則會連同它的紀錄一起刪除。</p>
+        </details>
+      </div>
+    </div>
+    <div class="topic">
+      <h3>你的資料</h3>
+      <div class="answers">
+        <details id="data">
+          <summary>資料存放在哪裡？AikaTrail 需要帳號嗎？</summary>
+          <p>AikaTrail 將你的時間紀錄儲存在你的裝置上，不會傳送給開發者。計時可離線使用，不需要帳號。試用和購買由 App Store 處理。裝置的 iCloud 備份或電腦備份可能包含 App 資料，你也可以隨時備份、回復、輸出或分享自己的資料。詳情請閱讀<a href="../privacy.html" hreflang="en">隱私權政策（英文）</a>。</p>
+        </details>
+        <details id="share-insights">
+          <summary>可以把統計分享成圖片嗎？</summary>
+          <p>可以。在「統計」點一下<strong>分享統計</strong>，選擇概覽或明細。只顯示一個活動時，還可以選擇活動焦點。格式可選直式、限時動態或方形，外觀可選經典、白色或午夜，也能決定是否顯示日期、標籤和次要統計。圖片在你的裝置上製作，分享前可以預覽。每張圖片都帶有 AikaTrail 浮水印。分享「日」或「週」統計免費。使用 Premium，還能分享「月」、「年」、「全部」以及篩選後的統計。</p>
+        </details>
+        <details id="export">
+          <summary>要怎麼輸出資料？</summary>
+          <p>在「統計」點一下<strong>輸出資料</strong>。選擇 JSON，可免費輸出所有已完成的紀錄，包含活動名稱、標籤和暫停時間。使用 Premium，可選擇 CSV，設定開始日期和結束日期，然後分享或儲存 CSV 檔案。時間可選當地時間或 UTC；標籤可合併為一欄，也可每個標籤一欄；可以每筆紀錄一列，也可以依暫停分段，每段計時一列。檔案可用 Numbers、Excel 或 Google 試算表開啟。</p>
+        </details>
+        <details id="backup">
+          <summary>要怎麼備份和回復資料？</summary>
+          <p>在<strong>設定 › 資料 › 備份資料</strong>，將活動、標籤和紀錄連同<strong>每日開始時間</strong>和<strong>計時提醒</strong>設定一起儲存到「檔案」。進行中的計時不會包含在內。需要在這部或另一部裝置上回復時，例如重新安裝 App 或換新手機後，請前往<strong>設定 › 資料 › 從備份回復</strong>。取代任何內容之前，AikaTrail 會先顯示備份裡有什麼。每部裝置上的外觀、語言、即時動態和分享統計設定都維持不變。</p>
+        </details>
+        <details id="report">
+          <summary>遇到問題時，要怎麼回報？</summary>
+          <p>在「設定」點一下<strong>輸出診斷資訊</strong>，儲存一份小型錯誤記錄檔。其中包含錯誤事件、代碼、時間戳記，以及 App 的版本和建置編號，絕不包含活動名稱或歷史紀錄。請將它附在郵件中，並簡單說明發生了什麼事。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="band closing">
+    <div class="get-app">
+      <h2>試試 AikaTrail 吧</h2>
+      <a class="store" href="https://apps.apple.com/app/id6830088450"><img src="../images/app-store-badge-zh-Hant.svg" alt="在 App Store 下載" width="136" height="50"></a>
+    </div>
+    <div class="contact" id="contact">
+      <h3>聯絡我們</h3>
+      <p>歡迎提問、回報問題或分享想法。</p>
+      <p>請註明你的裝置型號和 iOS 版本。</p>
+      <a class="button" href="mailto:konsta.support@gmail.com?subject=AikaTrail%20support">寄送電子郵件</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="hem" aria-hidden="true"></div>
+  <p>AikaTrail 不會自動將你的時間紀錄傳送給開發者。</p>
+  <p><a href="../privacy.html" hreflang="en">隱私權政策（英文）</a></p>
+  <p>芬蘭開發 · iPhone 和 iPad 是 Apple Inc. 的商標。</p>
+</footer>
+
+<script>
+// The gallery's screenshots and texts. Each shot: [image name, frame class, title, subtitle, optional
+// description of the screen for its alt text].
+// Images come from tools/prepare-images.sh.
+window.GALLERY = {
+  base: "../images",
+  text: {
+    alt: (device, title, sub, desc) => desc ? `${device} 上的 AikaTrail：${desc}` : `${device} 上的 AikaTrail：${title}。${sub}`,
+    zoom: alt => `放大：${alt}`,
+    count: (n, total) => `${n} / ${total}`,
+    thumb: (n, title) => `查看截圖 ${n}：${title}`,
+  },
+  sets: {
+    iphone: { dir: "iphone-18-pro-max-zh-Hant", label: "iPhone", shots: [
+      ["01-today", "phone", "記錄時間，簡單就好", "選個活動，開始計時"],
+      ["02-sessions", "phone", "每筆紀錄，一目瞭然", "點一下日期查看，依活動或標籤篩選",
+        "「紀錄」分頁：月曆用彩色圓點標出活動，下方是當天的紀錄"],
+      ["03-week", "phone", "看看時間花在哪裡", "了解每週哪些活動花最多時間"],
+      ["04-tags", "phone", "你的活動，你的標籤", "依活動或標籤查看時間"],
+      ["09-share", "phone", "把統計分享成圖片", "發佈到社群媒體，或傳給朋友"],
+      ["05-groups", "phone", "名稱相同，標籤不同", "同名活動，可以合併或分開查看"],
+      ["06-day", "phone", "找出你的節奏", "選一天，看看時間是怎麼過的"],
+      ["07-dark", "phone", "你的時間紀錄，留在裝置上", "離線也能計時，不需要帳號"],
+      ["08-export", "phone", "帶走你的資料", "免費輸出 JSON，使用 Premium 還能輸出 CSV"],
+    ]},
+    duo: { dir: "iphone-duo-zh-Hant", label: "iPhone Duo", shots: [
+      ["01-today", "duo-folded", "記錄時間，簡單就好", "摺疊時：選個活動，開始計時"],
+      ["02-sessions", "duo-landscape", "每筆紀錄，一目瞭然", "點一下日期查看，依活動或標籤篩選",
+        "「紀錄」分頁：月曆用彩色圓點標出活動，旁邊是當天的紀錄"],
+      ["03-week", "duo-landscape", "看看時間花在哪裡", "展開後，時間和明細並排顯示"],
+      ["04-tags", "duo-landscape", "你的活動，你的標籤", "依活動或標籤查看時間"],
+      ["09-share", "duo-portrait", "把統計分享成圖片", "發佈到社群媒體，或傳給朋友"],
+      ["05-groups", "duo-landscape", "名稱相同，標籤不同", "同名活動，可以合併或分開查看"],
+      ["06-day", "duo-landscape", "找出你的節奏", "當天的時間軸與明細並排顯示"],
+      ["07-dark", "duo-portrait", "你的時間紀錄，留在裝置上", "離線也能計時，不需要帳號"],
+      ["08-export", "duo-portrait", "帶走你的資料", "免費輸出 JSON，使用 Premium 還能輸出 CSV"],
+    ]},
+    ipad: { dir: "ipad-pro-13-zh-Hant", label: "iPad", shots: [
+      ["01-today", "ipad-landscape", "記錄時間，簡單就好", "選個活動，開始計時"],
+      ["02-sessions", "ipad-portrait", "每筆紀錄，一目瞭然", "點一下日期查看，依活動或標籤篩選",
+        "「紀錄」分頁：月曆用彩色圓點標出活動，旁邊是當天的紀錄"],
+      ["03-week", "ipad-landscape", "看看時間花在哪裡", "了解每週哪些活動花最多時間"],
+      ["04-tags", "ipad-portrait", "你的活動，你的標籤", "依活動或標籤查看時間"],
+      ["09-share", "ipad-landscape", "把統計分享成圖片", "發佈到社群媒體，或傳給朋友"],
+      ["05-groups", "ipad-landscape", "名稱相同，標籤不同", "同名活動，可以合併或分開查看"],
+      ["06-day", "ipad-portrait", "找出你的節奏", "選一天，看看時間是怎麼過的"],
+      ["07-dark", "ipad-landscape", "你的時間紀錄，留在裝置上", "離線也能計時，不需要帳號"],
+      ["08-export", "ipad-portrait", "帶走你的資料", "免費輸出 JSON，使用 Premium 還能輸出 CSV"],
+    ]},
+  },
+};
+</script>
+<script src="../assets/gallery.js"></script>
+<script src="../assets/week.js"></script>
+</body>
+</html>

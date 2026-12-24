@@ -2,12 +2,12 @@
 version: 1
 slug: "index-html"
 primary_target: "index.html"
-related_targets: ["fi/index.html","sv/index.html","de/index.html","es/index.html","privacy.html"]
+related_targets: ["fi/index.html","sv/index.html","de/index.html","es/index.html","zh-Hans/index.html","zh-Hant/index.html","ja/index.html","ko/index.html","privacy.html"]
 ---
 
 # AikaTrail website
 
-**Scope:** `index.html` and its Finnish, Swedish, German, and Spanish versions; `privacy.html` shares the look. **Mode:** persuade.
+**Scope:** `index.html` and its Finnish, Swedish, German, Spanish, Simplified Chinese, Traditional Chinese, Japanese, and Korean versions; `privacy.html` shares the look. **Mode:** persuade.
 **Audience and job:** an everyday self-tracker deciding whether to get the app; existing users finding an answer.
 **Proof:** real app screens, and the sample week behind them.
 **Constraints:** system font only; full screenshot gallery; one page per language; existing section links keep working; no third-party requests; WCAG 2.2 AA. Facts stay exact; wording may change.

@@ -36,7 +36,7 @@ Pricing supports this but does not lead: core tracking is free, and Premium is a
 
 - Visitors arrive from the App Store listing, search, AI answers, and shared links, on phones and larger screens.
 - Links into the page are part of the product: section and question links (`#faq`, `#export`) and gallery links (`#duo`, `#ipad-3`) must keep working, and switching language keeps the visitor's place.
-- The main address opens in the browser's first supported language, else English. Addresses with a language (`/fi/`) never redirect, and the menu's English link (`?lang=en`) stays on English. Nothing is stored.
+- The main address opens in the browser's first supported language, else English. Chinese opens in Traditional for Taiwan, Hong Kong, and Macau, otherwise in Simplified. Addresses with a language (`/fi/`) never redirect, and the menu's English link (`?lang=en`) stays on English. Nothing is stored.
 - The site is updated with app releases. `tools/prepare-images.sh` builds the screenshots from the app repository's App Store captures.
 
 ## Capabilities and Constraints
@@ -53,7 +53,7 @@ Pricing supports this but does not lead: core tracking is free, and Premium is a
 
 - Static HTML, CSS, and JavaScript on GitHub Pages, with no build step.
 - No third-party requests: no external fonts, scripts, styles, or analytics.
-- English, Finnish, Swedish, German, and Spanish pages stay in step, with the same content and localized screenshots. The privacy policy is currently in English only, and the other pages say so where they link to it in the footer.
+- English, Finnish, Swedish, German, Spanish, Simplified Chinese, Traditional Chinese, Japanese, and Korean pages stay in step, with the same content and localized screenshots. Simplified and Traditional Chinese are two separate translations, never converted from each other. The privacy policy is currently in English only, and the other pages say so where they link to it in the footer.
 
 **Wording rules (confirmed for price):**
 
@@ -84,9 +84,9 @@ There are no testimonials, ratings, download numbers, press quotes, or case stud
 1. **Simplicity comes first.** Lead with how little it takes to track time, then privacy and offline use.
 2. **The site keeps the app's promise.** A page about a private app makes no third-party requests and collects nothing.
 3. **Be exact about what is free.** A visitor should never be surprised by what needs Premium.
-4. **Every language is a first-class page.** A change is finished when all five languages have it.
+4. **Every language is a first-class page.** A change is finished when all nine languages have it.
 5. **Show the real app.** Use real screens and true behavior, and claim nothing that is not on hand.
 
 ## Accessibility & Inclusion
 
-The target is WCAG 2.2 AA in both light and dark appearance, in all five languages. This is a target: the current site has not been audited against it.
+The target is WCAG 2.2 AA in both light and dark appearance, in all nine languages. This is a target: the current site has not been audited against it.

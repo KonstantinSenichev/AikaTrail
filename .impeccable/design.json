@@ -484,7 +484,7 @@
       }
     ],
     "dos": [
-      "Do change all five language pages together, with the same structure, section IDs, and localized screenshots.",
+      "Do change all nine language pages together, with the same structure, section IDs, and localized screenshots.",
       "Do check light and dark after any color change, and keep text at 4.5:1 or better.",
       "Do keep the rug true to the data: one band per session, width from its minutes.",
       "Do use real app captures, and recheck `.crop` numbers whenever they change.",
