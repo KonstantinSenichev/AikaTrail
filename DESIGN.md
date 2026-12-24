@@ -166,7 +166,7 @@ One family throughout. Size, weight, and tight heading tracking make the hierarc
 
 **The System Font Rule.** System font only. No font files, no `@font-face`, no named webfonts.
 
-**The Full-Width Rule.** Chinese, Japanese, and Korean headings have no negative tracking and more line height (1.14 for the display size, 1.25 below it), because their letters already fill their boxes. Japanese and Korean display text is smaller: `clamp(42px, 5.9vw, 88px)`. Chinese and Japanese headings break only at a `<wbr>`, a space, or punctuation, so give a long one a `<wbr>` between phrases. Korean breaks only between words. The page's `lang` value picks the system font for each script.
+**The Full-Width Rule.** Chinese, Japanese, and Korean headings have no negative tracking and more line height (1.14 for the display size, 1.25 below it), because their letters already fill their boxes. Japanese and Korean display text is smaller: `clamp(42px, 5.9vw, 88px)`. Section headings in all three are `clamp(30px, 3.8vw, 52px)`. Chinese and Japanese headings break only at a `<wbr>`, a space, or punctuation, so give a long one a `<wbr>` between phrases. Korean breaks only between words. The page's `lang` value picks the system font for each script.
 
 Times, totals, and counts use `tabular-nums`. Headings use `text-wrap: balance`, paragraphs `pretty`.
 
@@ -204,7 +204,7 @@ Device frames are drawn in CSS around raw captures. Each frame class sets the sc
 ### The Rug (signature)
 `tools/weave-rug.mjs` draws the images from `tools/rug-weeks.json`. Transparent overlays, one `<i>` per session, sit on top. Each has an activity class, a start (`--s`), and a size (`--w`) in percent of the rug's length. Choosing an activity covers the other bands with 86% floor color.
 
-There are three sample weeks: `en` for English, `fi` for Finnish and Swedish, `de` for German and Spanish, `ja` for Japanese, and `zh` for Korean and both Chinese pages. The Japanese, Korean, and Chinese weeks show other activities, which keep the class of the color they use: `read` and `read-work` are the two study activities, `write` is work documents, `guitar` reading, `yoga` the gym, and `walk` running or a walk. The footer hem reuses the English rug image on every page.
+There are five sample weeks: `en` for English, `fi` for Finnish and Swedish, `de` for German and Spanish, `ja` for Japanese, and `zh` for Korean and both Chinese pages. The Japanese, Korean, and Chinese weeks show other activities, which keep the class of the color they use: `read` and `read-work` are the two study activities, `write` is work documents, `guitar` reading, `yoga` the gym, and `walk` running or a walk. The footer hem reuses the English rug image on every page.
 
 **When the sample week in the screenshots changes:**
 1. Update `tools/rug-weeks.json`.

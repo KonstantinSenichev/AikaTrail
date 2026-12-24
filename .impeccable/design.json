@@ -454,7 +454,7 @@
   ],
   "narrative": {
     "northStar": "A woven week",
-    "overview": "A tracked week is a Finnish rag rug on a painted floor. Every band is one session, as wide as its minutes. Undyed cotton separates the days, and loose warp threads run on where the week ends.\n\nThe page around the rug is plain: a pale green floor, deep spruce text, and sections that are broad flat bands across the page. Color comes from the app, and real app screens sit directly on the bands. In dark mode the floor turns deep green; the rug, screenshots, and colored bands stay the same.\n\nOne stylesheet, `assets/site.css`, serves the five language pages and `privacy.html`. There is no build step.",
+    "overview": "A tracked week is a Finnish rag rug on a painted floor. Every band is one session, as wide as its minutes. Undyed cotton separates the days, and loose warp threads run on where the week ends.\n\nThe page around the rug is plain: a pale green floor, deep spruce text, and sections that are broad flat bands across the page. Color comes from the app, and real app screens sit directly on the bands. In dark mode the floor turns deep green; the rug, screenshots, and colored bands stay the same.\n\nOne stylesheet, `assets/site.css`, serves the nine language pages and `privacy.html`. There is no build step.",
     "keyCharacteristics": [
       "One woven image made from real sample data, not decoration.",
       "Full-width color bands instead of card grids.",
@@ -475,6 +475,11 @@
       {
         "name": "The System Font Rule",
         "body": "System font only. No font files, no `@font-face`, no named webfonts.",
+        "section": "typography"
+      },
+      {
+        "name": "The Full-Width Rule",
+        "body": "Chinese, Japanese, and Korean headings have no negative tracking and more line height (1.14 for the display size, 1.25 below it), because their letters already fill their boxes. Japanese and Korean display text is smaller: `clamp(42px, 5.9vw, 88px)`. Section headings in all three are `clamp(30px, 3.8vw, 52px)`. Chinese and Japanese headings break only at a `<wbr>`, a space, or punctuation, so give a long one a `<wbr>` between phrases. Korean breaks only between words. The page's `lang` value picks the system font for each script.",
         "section": "typography"
       },
       {
