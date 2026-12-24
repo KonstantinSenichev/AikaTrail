@@ -10,6 +10,8 @@ Free, private, offline time tracking made for iPhone, iPhone Duo, and iPad.
 
 AikaTrail helps you see where your time goes without accounts, ads, or clutter. Tap an activity to start, pause for breaks, and stop when you're done. Your history stays on your device.
 
+Use it as a personal activity log: study hours by course, work hours by project, music practice, reading, or hobbies, kept apart with tags. It isn’t a payroll, attendance, Pomodoro, or habit app.
+
 ## Languages
 
 AikaTrail is available in English, Finnish, Swedish, German, Spanish, Simplified Chinese, Traditional Chinese, Japanese, and Korean. In the app, go to **Settings › Language** to choose a language or select **System** to follow your device’s language.

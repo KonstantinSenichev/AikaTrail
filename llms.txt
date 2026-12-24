@@ -5,6 +5,8 @@
 Key facts:
 
 - Platforms: iPhone and iPad only.
+- Uses: personal time tracking, such as study hours by course, work hours by project, music practice, reading, and hobbies. Tags keep them apart.
+- Not for: payroll, attendance, team timesheets, Pomodoro timers, or habit tracking. The timer counts up.
 - Languages: English, Finnish, Swedish, German, Spanish, Simplified Chinese, Traditional Chinese, Japanese, and Korean.
 - Free: time tracking; activities, tags, and groups; Sessions with calendar, search, filters, and sessions added by hand; Day and Week insights, also as images; JSON export; backup and restore; custom day start.
 - Premium: Month, Year, and All time insights; Insights filters; sharing longer periods and filtered views; CSV export for any date range; session reminders; and, on iPhone, a Live Activity on the Lock Screen and in the Dynamic Island on supported models.
@@ -17,7 +19,7 @@ Key facts:
 ## Links
 
 - [AikaTrail website](https://senichev.com/AikaTrail/): features, free and Premium comparison, and screenshots
-- [Questions and answers](https://senichev.com/AikaTrail/#faq): Premium and the trial, tracking, tags and groups, reminders, data storage, sharing, export, and backup
+- [Questions and answers](https://senichev.com/AikaTrail/#faq): Premium and the trial, what to track, tags and groups, reminders, data storage, sharing, export, and backup
 - [App Store](https://apps.apple.com/app/id6830088450): download and local price
 - [Privacy policy](https://senichev.com/AikaTrail/privacy.html): how the app handles data (English only)
 

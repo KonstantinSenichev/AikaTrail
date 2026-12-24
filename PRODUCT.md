@@ -41,6 +41,8 @@ Pricing supports this but does not lead: core tracking is free, and Premium is a
 
 ## Capabilities and Constraints
 
+**For personal use:** study hours, work hours by project, practice, reading, and hobbies. It is not a payroll, attendance, Pomodoro, or habit app, and the timer only counts up. Each page title starts with the app's name in that language's App Store listing.
+
 **Free:** tracking, activities, tags, and same-name activity groups; Sessions with calendar, search, filters, and sessions added by hand; Day and Week insights and sharing them as images; JSON export; backup and restore; custom day start.
 
 **Premium:** Month, Year, and All time insights; Insights filters; sharing longer periods and filtered views; CSV export; session reminders; and, on iPhone, a Live Activity on the Lock Screen and in the Dynamic Island on supported models.
