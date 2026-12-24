@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Every page of the site. Add a line for each new page. The robots.txt in the KonstantinSenichev.github.io repository points here. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://senichev.com/AikaTrail/</loc></url>
+  <url><loc>https://senichev.com/AikaTrail/fi/</loc></url>
+  <url><loc>https://senichev.com/AikaTrail/sv/</loc></url>
+  <url><loc>https://senichev.com/AikaTrail/de/</loc></url>
+  <url><loc>https://senichev.com/AikaTrail/es/</loc></url>
+  <url><loc>https://senichev.com/AikaTrail/zh-Hans/</loc></url>
+  <url><loc>https://senichev.com/AikaTrail/zh-Hant/</loc></url>
+  <url><loc>https://senichev.com/AikaTrail/ja/</loc></url>
+  <url><loc>https://senichev.com/AikaTrail/ko/</loc></url>
+  <url><loc>https://senichev.com/AikaTrail/privacy.html</loc></url>
+</urlset>

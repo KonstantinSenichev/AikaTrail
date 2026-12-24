@@ -86,7 +86,7 @@ There are no testimonials, ratings, download numbers, press quotes, or case stud
 1. **Simplicity comes first.** Lead with how little it takes to track time, then privacy and offline use.
 2. **The site keeps the app's promise.** A page about a private app makes no third-party requests and collects nothing.
 3. **Be exact about what is free.** A visitor should never be surprised by what needs Premium.
-4. **Every language is a first-class page.** A change is finished when all nine languages have it.
+4. **Every language is a first-class page.** A change is finished when all nine languages have it. A new page also gets a line in `sitemap.xml`.
 5. **Show the real app.** Use real screens and true behavior, and claim nothing that is not on hand.
 
 ## Accessibility & Inclusion
