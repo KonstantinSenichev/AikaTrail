@@ -1,6 +1,7 @@
 #!/bin/bash
 # Makes the site's web-sized screenshots from the raw App Store captures in the app repository.
-# The Lock Screen shot (10-reminder) is left out: it shows Apple's wallpaper.
+# The Lock Screen shot (10-reminder) is not made here: the App Store capture shows Apple's
+# wallpaper, so the site's own is captured on a plain one. Its images are carried over.
 # Usage: tools/prepare-images.sh [path to the app repository] (from anywhere; the default is
 # ../productivity-tracker next to this repository). Frames are drawn by CSS in assets/site.css.
 # Everything is built in a temporary folder first and replaces images/ only when every
@@ -40,6 +41,8 @@ swift "$SITE/tools/round-icon.swift" "$TMP/app-icon.png" "$TMP/favicon.png"
 
 # The App Store badges (one per language) are not made here: carry them over.
 cp "$OUT"/app-store-badge*.svg "$TMP/"
+# So are the Lock Screen shots (see the top).
+for dir in . full thumbs; do cp "$OUT/$dir"/*-10-reminder.jpg "$TMP/$dir/"; done
 # Swap in the new set; renamed or dropped captures don't linger and get published. The copy goes
 # next to images/ first, so a failed copy leaves the published images (and badges) untouched.
 rm -rf "$OUT.new" "$OUT.old"

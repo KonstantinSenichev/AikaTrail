@@ -234,7 +234,7 @@ Recheck every crop in every language when screenshots change. Content can sit lo
 Section links are plain text that underlines on hover. The language menu is a `<details>` element, so it opens without scripts; its rows are at least 44px high and the current language is bold.
 
 ### Gallery
-Device tabs, one framed screenshot, its caption, step buttons, and nine thumbnails. At 1000px and below the step buttons come before the caption. They must never move between screenshots, so nothing of varying height may stand above them. The selected tab has a 3px underline and the current thumbnail a 2px ink border. Clicking the screenshot opens a full-window dialog. There the step buttons stand beside the shot, or on upright phones in a bottom row of their own; the caption never shares space with them. Links such as `#duo` and `#ipad-3` must keep working.
+Device tabs, one framed screenshot, its caption, step buttons, and ten thumbnails. At 1000px and below the step buttons come before the caption. They must never move between screenshots, so nothing of varying height may stand above them. The selected tab has a 3px underline and the current thumbnail a 2px ink border. Clicking the screenshot opens a full-window dialog. There the step buttons stand beside the shot, or on upright phones in a bottom row of their own; the caption never shares space with them. Links such as `#duo` and `#ipad-3` must keep working.
 
 ### Lists and Questions
 Plans and questions are ruled lists with 1px lines, not cards. Questions are native `<details>` with a chevron that turns when open.
